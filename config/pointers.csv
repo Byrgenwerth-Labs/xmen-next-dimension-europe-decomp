@@ -1,0 +1,19 @@
+class,member,parameters,evidence
+T_Menu,init,T_Menu *,"both calls put the menu into a0: frontend (Frontend.cpp) curr_menu, menu_init (fe_menu.cpp) pmm. Every menu has NULL there"
+_GameTask,fnUpdateHandler,_GameTask *,"UpdateGameTasks passes the task in a0; AddGameTask stores its parameter there, whose mangled name says PFP9_GameTask_v"
+_GameTask,fnDestroyHandler,_GameTask *,"UpdateGameTasks passes the task in a0"
+funcDataRoutine,,"char *pInfo, void *pPassthru","MC_InitiateLoad__FiPFPcPv_vPv: its parameter pDataRtn has this type in the records, and the mangled name says what it takes; the names are those of cbLoad and cbSave"
+GS_OBJECT_STRUCT,UpdateRoutine,GS_OBJECT_STRUCT *,Update_All_GSObjects passes the object in a0 (0x165B00); all functions set there take one
+PHYSICS_MODEL,fnFloorCollisionHandler,PHYSICS_MODEL *,PhysicsModelsUpdate passes the model in a0 (0x172AE0); FX_StartBomb takes one
+PHYSICS_MODEL,fnCollisionHandler,PHYSICS_MODEL *,"CollisionCheck and PhysicsModelCheckCollision pass the model in a0 (0x1E18F0, 0x173890); FX_EndParticleProjectile takes one"
+PHYSICS_MODEL,fnBehaviourHandler,PHYSICS_MODEL *,PhysicsModelsUpdate passes the model in a0 (0x172A70)
+PHYSICS_MODEL,fnFrameHandler,PHYSICS_MODEL *,PhysicsModelsUpdate passes the model in a0 (0x172A84)
+PHYSICS_MODEL,fnDestroyHandler,PHYSICS_MODEL *,PhysicsModelDestroy leaves its own parameter in a0 (0x1729C0)
+effectdesc_s,EffectCallback,effectdesc_s *,EffectSystem_Update passes &pFX->effect; GamCardMinorEffectCallback and GamDomeEffectCallback take one
+_ARENA_PARTICLE_GEN,fnUpdateHandler,_ARENA_PARTICLE_GEN *,"ArenaParticles_StartEffect stores its parameter there, whose mangled name says so; ArenaParticles_UpdateGenerators passes the generator"
+_ARENA_PARTICLE_GEN,fnRemoveHandler,_ARENA_PARTICLE_GEN *,the same
+fx_process_control,,GS_OBJECT_STRUCT *,EffectSystem_ProcessDefault passes its pObject. The table is empty
+sceMpegCallback,,"sceMpeg *, sceMpegCbData *, void *",videoDecSetStream__FP8VideoDeciiPFP7sceMpegP13sceMpegCbDataPv_iPv: its parameter cb has this type in the records
+ASYNC_FILE_DEF_tag,func,ASYNC_FILE_DEF_tag *,"Async_Manager.cpp calls it with the structure in a0; the functions that Async.cpp gives it take one, as their mangled names say"
+ARRAY_HEADER,destructor,void *,Array_Manager.cpp calls it with a member of the array in a0
+MEMBER_HEADER,destructor,void *,the same

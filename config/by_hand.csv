@@ -1,0 +1,13 @@
+form,class,name,evidence
+packed,TIMfile_s,,"ReadTIMFile reads the bits of Flag byte by byte (lbu), as this compiler does only for a packed structure"
+packed,PNG_CHUNK_TOP_s,,"ReadPNGFile reads nChunkLength with lwl and lwr. BMPFILE and PNG_CHUNK_IHDR_s are packed as well, which their recorded layout shows"
+type,VIF_PACKET_STATUS,VifPacketStatus,"the variable of ps2render.cpp has a type without a name, and ps2Setup.cpp uses it, too"
+volatile,VoBuf,write,"vblankHandler, an interrupt handler, reads it (voBufGetTag). Without it voBufIncCount loads count and write in another order: 16 of 29 instructions differ"
+volatile,VoBuf,count,"handler_endimage, an interrupt handler, counts it down. Without it the loop of videoDecMain that waits for 0 doesn't load it again: 14 of 31 instructions differ"
+volatile,,isCountVblank,"vblankHandler, an interrupt handler, reads it. Without it startDisplay stores it behind vblankCount: 3 of 21 instructions differ"
+volatile,,vblankCount,"vblankHandler, an interrupt handler, counts it; startDisplay stores it in the order of the source, see isCountVblank"
+volatile,,oddeven,"vblankHandler sets it, and loads it again for its second test"
+volatile,,handler_error,"vblankHandler stores it, and loads it again at once for its test"
+constructor,PhysicsGroupArray,,"the debug info of GamePhysic::GamePhysic, which has a member of this class, has the block of an inlined constructor in front of the function's own; no instruction belongs to it, so it is empty (src/XMen3/SOURCE/Gamecode/PhysicsGroup.h). The class has a destructor of the same kind, which the records list although no member needs one"
+friend,CParticleGenerator,CParticleSystem,"m_pfLocation is protected, and two methods of CParticleSystem read it: MakePacketBlock and ModifySparkGeometry"
+aligned,,local2light,"ps2DrawBasicModel copies 64 bytes into it with lq and sq, which this compiler does only for a variable whose declaration says that it is aligned to 16 bytes"

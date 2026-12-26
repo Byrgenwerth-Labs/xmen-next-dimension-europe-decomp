@@ -1,0 +1,127 @@
+# X-Men: Next Dimension decompilation (USA, build of 2002-07-07)
+
+A byte-matching decompilation of **X-Men: Next Dimension**, PlayStation 2, a build of the American version of 2002-07-07.
+Its executable still has the debug info, so types, names, source files and lines are the originals. The game is written in C++, most of it in the style of C: 86% plain functions, 23 classes with methods, 4 with virtual functions. 56 of its files aren't optimised, 128 are.
+
+**Progress: 2,278 of 2,325 functions** of the game's own code compile to the original's bytes, 99.29% of 1,099,288 bytes. 40 more (3,152 bytes) are assembly in the original, for the vector unit; they stand in `src/` as assembly, are identical, and aren't counted. 178 of the 184 files with functions are complete, constants included, but for one text that nothing reads (see "Not done yet").
+Seven functions are open: `notes/open/` has the best version of each, and "Not done yet" below lists them.
+
+NOTES.md says how the compiler was found, which odd forms the source has and why, which mistakes the original has, and what is still open.
+
+No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game's executable. The texts that stand in the code are here, because the source doesn't match without them. They belong to their owners.
+This is an unofficial project, not connected with the game's developer or publishers.
+
+## Setup
+
+1. Put the build's executable in `orig/` as `SLUS_000.00` (22,282,123 bytes). SHA-1: `f718b407f480f8d576518ac96160c9a3dd8aa6c4`. The game as it was sold is another one, without debug info, and doesn't do.
+2. Get `ee-gcc2.95.3-114` and `ee-gcc2.9-991111` from the release "compilers" of [decompme/compilers](https://github.com/decompme/compilers), each in a folder of its name under `~/ps2-compilers` in WSL:
+
+   | Folder | |
+   |---|---|
+   | `ee-gcc2.95.3-114` | SN Systems' GCC, for Windows: the compiler, `lib/gcc-lib/ee/2.95.3/cc1plus.exe` (SHA-1 `17519b301da3cb84c38ad5e03c93113dd7a6a5ae`), and the assembler, `ps2eeas.exe` beside it (`74d8d0752c323e6a81217dbfc7f61f226e83d919`) |
+   | `ee-gcc2.9-991111` | Sony's GCC, for Linux: only its preprocessor is used, `bin/ee-gcc`. It is the archive that ends in `.tar.xz`; the `.tar.gz` of the same name is SN's for Windows |
+
+   For another place, change "compilers" in `config/toolchain.json`, or set `HH_COMPILERS` in both Windows and WSL. The scripts are written for Windows and run the compilers in WSL, which starts SN's Windows programs as they are; plain Linux isn't tested.
+3. `python tools/extract.py`, then `python tools/build.py --types`: all 6,051 layout checks must pass, and 2,236 of 2,236 functions must get their mangled name.
+4. Build the C tools with the host `gcc` in WSL: `wsl.exe -e make -C tools`. They go to `build/bin/`.
+5. `python tools/compare.py` (one to two minutes) must say `2278 of 2325 functions match` and `40 more are assembly in the original, and identical`, and end with exit code 0. `wsl.exe -e build/bin/rules` must report 0 [match] findings.
+
+You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
+
+## Working on a function
+
+```
+python tools/show.py PhysicsGroupArray::GetGroupNode    # instructions with source lines, blocks, variables with registers
+python tools/show.py XMen3/SOURCE/Gamecode/arcade.cpp   # a file's functions, in order
+python tools/compare.py --todo 20                       # the smallest functions still to do
+python tools/compare.py                                 # the gate: build what changed and compare everything
+python tools/records.py arcade.cpp                      # variables and blocks in the debug info, ours against the original's (no file: all of src/)
+```
+
+The C tools run in WSL. From PowerShell, put `wsl.exe -e` in front:
+
+```
+build/bin/match PhysicsGroupArray::GetGroupNode         # compile, compare, and show what differs by statement (-a: every instruction)
+build/bin/match XMen3/SOURCE/Gamecode/arcade.cpp        # one line for each function in the file
+build/bin/draft navi_character_list                     # a first version, for the 56 files that aren't optimised
+build/bin/near NAME                                     # near-twins of a function in this game
+build/bin/rules                                         # check src/ against the source rules (exit code 1: a [match] rule is broken)
+```
+
+- A function has two names: the readable one, `VarLink::DistributeVarLists`, and the compiler's mangled one, `DistributeVarLists__7VarLinki`. The tools take both.
+- Below a MATCH, `structure:` means that the bytes are right but the records of the lines suggest another form of source.
+- `CONSTANTS`, `ORDER` and `DECLARE` lines are about the constants and variables of a file as a whole.
+- To try an open function, copy its code from `notes/open/NAME.cpp` into its file, behind the function that the first line names.
+- To use another source folder: `match -s DIR`; `HH_SRC` for `near` and `rules`; `HH_SRC` and `HH_BUILD` for `compare.py`. `HH_JOBS` limits the parallel jobs.
+
+A function counts as matched when its length and every instruction are identical, every address points at the same function, variable or constant as in the original, and it declares the same static variables. It must also pass the [match] rules (`rules`); until then it stands in `notes/open/`, not in `src/`.
+In a few places the original only shows that something stood there, not what: a comment that begins with `guess` says so, and NOTES.md, "Accepted forms", lists these functions.
+
+## Which files
+
+`src/` is the original's `C:/Projects/`: `XMen3/SOURCE/Gamecode/arcade.cpp`, `PS2/Renderer/Character/ps2render.cpp`. `XMen3` is the game's own folder; `PS2`, `Paradox` and `Tools` have what draws, plays and loads. The files keep the spelling of the debug info. An inline function of a header stands in that header; its class stands in `include/types.h`.
+Ten more files hold only variables.
+
+**Left out:** minilzo, which is public source. Sony's and the C library have no debug info.
+
+## Compiler
+
+| | |
+|---|---|
+| Compiler | SN Systems' ProDG for PS2, `ee-gcc2.95.3-114` (`cc1plus.exe`), C++ |
+| Assembler | SN's own, `ps2eeas.exe` of the same release |
+| Preprocessor | Sony's `2.9-ee-991111` |
+| Flags | `-g -G0 -fno-exceptions`, with `-O2` for 128 files and `-O0` for 56 (`config/files.csv`); assembler `-g -G0` |
+
+NOTES.md has the evidence. There are no workarounds in the compiler.
+
+## Layout
+
+| Path | |
+|---|---|
+| `src/` | the decompiled C++ and the headers with inline functions, in the original's folders |
+| `include/types.h`, `functions.h`, `globals.h` | generated from the debug info; don't edit |
+| `include/library.h` | our macros, and what the game uses of other people's libraries: functions, registers and values. Written by hand |
+| `include/names.h` | constants that no debug record has; the first part has names from the texts of the game's asserts. Written by hand |
+| `include/header_inline.h` | stands for an inline function that the original had in a header, Sony's libvu0.h or one near it; why 20 files need it is in NOTES.md |
+| `include/common.h`, `wad.h` | the compiler's 128-bit types, and the constants of the game's archive files. Written by hand |
+| `config/functions.csv`, `files.csv`, `variables.csv`, `symbols.csv` | generated by `extract.py` |
+| `config/original_asm.csv`, `accepted.csv` | functions that were assembly in the original; single places with a form that a rule forbids, each with its evidence. `rules` and `compare.py` check them |
+| `config/by_hand.csv`, `pointers.csv` | what the debug info doesn't say about types, with the evidence; `extract.py` reads them |
+| `config/toolchain.json`, `game.json` | compiler and flags; the executable |
+| `docs/idioms.md` | which C++ gives which instructions, compiled with this compiler |
+| `notes/open/` | the best version of each function that isn't in `src/`, `NAME.cpp` |
+| `NOTES.md` | what is known about the game's source and the compiler, and what is open |
+| `AGENTS.md` | the source rules |
+
+## Is the comparison to be trusted?
+
+`build/bin/mutate` plants a mistake in every matching function and compares again. One round over the source (`mutate -s src -n 1 -r 7`) and forty over the eight functions that came last planted 1,951 mistakes. 1,517 of them compiled, and 13 of these still matched. All were read, and none is a hole: they compile to the same code. NOTES.md, "Tests of the tools", names them.
+
+`bash tools/selftest.sh`, in WSL (`wsl.exe -e bash tools/selftest.sh`, about two minutes), tests the tools: the rule checker must give exactly the 175 findings that the examples in `tools/tests/rules` ask for, and `compare.py` and `match` must accept the right examples of the other folders and report each planted mistake.
+The examples have the names and types of the game, but most of their function bodies are made up; they aren't its source.
+
+## Not done yet
+
+- Seven functions are open. NOTES.md, "The open functions", says what is known about each.
+
+  | function | file | instructions that differ | why it is open |
+  |---|---|---|---|
+  | tgtDetect_Alpha | ps2render.cpp | 15 of 25 | the original fills the slots behind two jumps in another way, as if a label had been made later than ours |
+  | Memory_Debug_Diagnostic | Memory_Manager.cpp | 3 of 3 | everything in it was compiled away but the space on the stack for a call; its text is still in the executable, its condition isn't |
+  | GetOpponentDirection | control.cpp | 2 of 82 | an address was used once more, by something that left no code |
+  | Update_Nightcrawler_Level_4_Super | anim_nig.cpp | 2 of 303 | two instructions stand the other way round |
+  | do_combo | control.cpp | 0 of 697 | matches with an `if` for which only the choice of the registers speaks |
+  | StormAnimControl | Anim_sto.cpp | 0 of 35 | matches with an `if` whose contents are made up |
+  | FXGambit_ProcessDefault | newfx_gambit.cpp | 0 of 22 | matches with cases of a `switch` that are made up |
+
+- Three files, Main.cpp, PS2Main.cpp and ps2render.cpp, have a text of 16 bytes among their constants, "m_Ticks == %i\n", that `src/` lacks. It comes from a header with a class CTimer that isn't known, and nothing reads it. Main.cpp also stands without the five texts of `PxDebug.h` for that reason.
+  When tgtDetect_Alpha is found, `compare.py` will report the difference in ps2render.cpp.
+- The game was never run for this project. What the comments say about it comes from reading the code.
+- There is no link step: functions are compared one by one, and no complete executable is built.
+- The names of some locals, inline functions and constants are ours, because the debug info doesn't have them. They say `// our name`.
+- Several forms of source can give the same optimised code. In 40 of the functions the debug info lists other blocks than ours, and in 5 of them another variable. `python tools/records.py` lists all.
+
+## Credits
+
+The tools come from the decompilations of [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp), Go Go Golf and [XGRA](https://github.com/lemiur/xgra-usa-decomp). The compilers are kept by [decompme](https://github.com/decompme/compilers).
