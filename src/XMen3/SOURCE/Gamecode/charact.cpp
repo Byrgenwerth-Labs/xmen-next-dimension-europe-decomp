@@ -1204,15 +1204,11 @@ void Init_moves_to_anims()
 {
     memset(moves_to_anims, 0, sizeof(moves_to_anims));
 
-    // guess: each of the first 19 fighters had one more statement, whose value the next one overwrote. The compiler leaves such a statement out, but it
-    // still counts it, and that shows in the code. What it assigned isn't known, so the first line stands there twice
-
     // cyclops
     moves_to_anims[0][INTRO_MOVE] = CYCLOPS_T00_NTRO_ANIM;
-    moves_to_anims[0][INTRO_MOVE] = CYCLOPS_T00_NTRO_ANIM;
     moves_to_anims[0][IDLE_MOVE] = CYCLOPS_A00_STND_ANIM;
-    moves_to_anims[0][WALK_MOVE] = CYCLOPS_A00_STND_ANIM;
-    moves_to_anims[0][EVADE_MOVE] = CYCLOPS_A00_STND_ANIM;
+    moves_to_anims[0][WALK_MOVE] = moves_to_anims[0][IDLE_MOVE];
+    moves_to_anims[0][EVADE_MOVE] = moves_to_anims[0][IDLE_MOVE];
     moves_to_anims[0][CROUCH_MOVE] = CYCLOPS_A10_CRCH_ANIM;
     moves_to_anims[0][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[0][JUMP_MOVE] = CYCLOPS_F00_JMPU_ANIM;
@@ -1304,10 +1300,9 @@ void Init_moves_to_anims()
 
     // wolverine
     moves_to_anims[1][INTRO_MOVE] = WOLVERI_T00_NTRO_ANIM;
-    moves_to_anims[1][INTRO_MOVE] = WOLVERI_T00_NTRO_ANIM;
     moves_to_anims[1][IDLE_MOVE] = WOLVERI_A00_STND_ANIM;
-    moves_to_anims[1][WALK_MOVE] = WOLVERI_A00_STND_ANIM;
-    moves_to_anims[1][EVADE_MOVE] = WOLVERI_A00_STND_ANIM;
+    moves_to_anims[1][WALK_MOVE] = moves_to_anims[1][IDLE_MOVE];
+    moves_to_anims[1][EVADE_MOVE] = moves_to_anims[1][IDLE_MOVE];
     moves_to_anims[1][CROUCH_MOVE] = WOLVERI_A10_CRCH_ANIM;
     moves_to_anims[1][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[1][JUMP_MOVE] = WOLVERI_F00_JMPU_ANIM;
@@ -1399,10 +1394,9 @@ void Init_moves_to_anims()
 
     // gambit
     moves_to_anims[2][INTRO_MOVE] = GAMBIT_T00_NTRO_ANIM;
-    moves_to_anims[2][INTRO_MOVE] = GAMBIT_T00_NTRO_ANIM;
     moves_to_anims[2][IDLE_MOVE] = GAMBIT_A00_STND_ANIM;
-    moves_to_anims[2][WALK_MOVE] = GAMBIT_A00_STND_ANIM;
-    moves_to_anims[2][EVADE_MOVE] = GAMBIT_A00_STND_ANIM;
+    moves_to_anims[2][WALK_MOVE] = moves_to_anims[2][IDLE_MOVE];
+    moves_to_anims[2][EVADE_MOVE] = moves_to_anims[2][IDLE_MOVE];
     moves_to_anims[2][CROUCH_MOVE] = GAMBIT_A10_CRCH_ANIM;
     moves_to_anims[2][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[2][JUMP_MOVE] = GAMBIT_F00_JMPU_ANIM;
@@ -1489,10 +1483,9 @@ void Init_moves_to_anims()
 
     // storm
     moves_to_anims[3][INTRO_MOVE] = STORM_T00_NTRO_ANIM;
-    moves_to_anims[3][INTRO_MOVE] = STORM_T00_NTRO_ANIM;
     moves_to_anims[3][IDLE_MOVE] = STORM_A00_STND_ANIM;
-    moves_to_anims[3][WALK_MOVE] = STORM_A00_STND_ANIM;
-    moves_to_anims[3][EVADE_MOVE] = STORM_A00_STND_ANIM;
+    moves_to_anims[3][WALK_MOVE] = moves_to_anims[3][IDLE_MOVE];
+    moves_to_anims[3][EVADE_MOVE] = moves_to_anims[3][IDLE_MOVE];
     moves_to_anims[3][CROUCH_MOVE] = STORM_A10_CRCH_ANIM;
     moves_to_anims[3][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[3][JUMP_MOVE] = STORM_F00_JMPU_ANIM;
@@ -1579,10 +1572,9 @@ void Init_moves_to_anims()
 
     // beast
     moves_to_anims[4][INTRO_MOVE] = BEAST_T00_NTRO_ANIM;
-    moves_to_anims[4][INTRO_MOVE] = BEAST_T00_NTRO_ANIM;
     moves_to_anims[4][IDLE_MOVE] = BEAST_A00_STND_ANIM;
-    moves_to_anims[4][WALK_MOVE] = BEAST_A00_STND_ANIM;
-    moves_to_anims[4][EVADE_MOVE] = BEAST_A00_STND_ANIM;
+    moves_to_anims[4][WALK_MOVE] = moves_to_anims[4][IDLE_MOVE];
+    moves_to_anims[4][EVADE_MOVE] = moves_to_anims[4][IDLE_MOVE];
     moves_to_anims[4][CROUCH_MOVE] = BEAST_A10_CRCH_ANIM;
     moves_to_anims[4][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[4][JUMP_MOVE] = BEAST_F00_JMPU_ANIM;
@@ -1674,10 +1666,9 @@ void Init_moves_to_anims()
 
     // phoenix
     moves_to_anims[5][INTRO_MOVE] = PHOENIX_T00_NTRO_ANIM;
-    moves_to_anims[5][INTRO_MOVE] = PHOENIX_T00_NTRO_ANIM;
     moves_to_anims[5][IDLE_MOVE] = PHOENIX_A00_STND_ANIM;
-    moves_to_anims[5][WALK_MOVE] = PHOENIX_A00_STND_ANIM;
-    moves_to_anims[5][EVADE_MOVE] = PHOENIX_A00_STND_ANIM;
+    moves_to_anims[5][WALK_MOVE] = moves_to_anims[5][IDLE_MOVE];
+    moves_to_anims[5][EVADE_MOVE] = moves_to_anims[5][IDLE_MOVE];
     moves_to_anims[5][CROUCH_MOVE] = PHOENIX_A10_CRCH_ANIM;
     moves_to_anims[5][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[5][JUMP_MOVE] = PHOENIX_F00_JMPU_ANIM;
@@ -1766,10 +1757,9 @@ void Init_moves_to_anims()
 
     // toad
     moves_to_anims[6][INTRO_MOVE] = TOAD_T00_NTRO_ANIM;
-    moves_to_anims[6][INTRO_MOVE] = TOAD_T00_NTRO_ANIM;
     moves_to_anims[6][IDLE_MOVE] = TOAD_A00_STND_ANIM;
-    moves_to_anims[6][WALK_MOVE] = TOAD_A00_STND_ANIM;
-    moves_to_anims[6][EVADE_MOVE] = TOAD_A00_STND_ANIM;
+    moves_to_anims[6][WALK_MOVE] = moves_to_anims[6][IDLE_MOVE];
+    moves_to_anims[6][EVADE_MOVE] = moves_to_anims[6][IDLE_MOVE];
     moves_to_anims[6][CROUCH_MOVE] = TOAD_A10_CRCH_ANIM;
     moves_to_anims[6][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[6][JUMP_MOVE] = TOAD_F00_JMPU_ANIM;
@@ -1856,10 +1846,9 @@ void Init_moves_to_anims()
 
     // mystique
     moves_to_anims[7][INTRO_MOVE] = MYSTIQU_T00_NTRO_ANIM;
-    moves_to_anims[7][INTRO_MOVE] = MYSTIQU_T00_NTRO_ANIM;
     moves_to_anims[7][IDLE_MOVE] = MYSTIQU_A00_STND_ANIM;
-    moves_to_anims[7][WALK_MOVE] = MYSTIQU_A00_STND_ANIM;
-    moves_to_anims[7][EVADE_MOVE] = MYSTIQU_A00_STND_ANIM;
+    moves_to_anims[7][WALK_MOVE] = moves_to_anims[7][IDLE_MOVE];
+    moves_to_anims[7][EVADE_MOVE] = moves_to_anims[7][IDLE_MOVE];
     moves_to_anims[7][CROUCH_MOVE] = MYSTIQU_A10_CRCH_ANIM;
     moves_to_anims[7][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[7][JUMP_MOVE] = MYSTIQU_F00_JMPU_ANIM;
@@ -1946,10 +1935,9 @@ void Init_moves_to_anims()
 
     // sabretooth
     moves_to_anims[8][INTRO_MOVE] = SABRETO_T00_NTRO_ANIM;
-    moves_to_anims[8][INTRO_MOVE] = SABRETO_T00_NTRO_ANIM;
     moves_to_anims[8][IDLE_MOVE] = SABRETO_A00_STND_ANIM;
-    moves_to_anims[8][WALK_MOVE] = SABRETO_A00_STND_ANIM;
-    moves_to_anims[8][EVADE_MOVE] = SABRETO_A00_STND_ANIM;
+    moves_to_anims[8][WALK_MOVE] = moves_to_anims[8][IDLE_MOVE];
+    moves_to_anims[8][EVADE_MOVE] = moves_to_anims[8][IDLE_MOVE];
     moves_to_anims[8][CROUCH_MOVE] = SABRETO_A10_CRCH_ANIM;
     moves_to_anims[8][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[8][JUMP_MOVE] = SABRETO_F00_JMPU_ANIM;
@@ -2037,10 +2025,9 @@ void Init_moves_to_anims()
 
     // magneto
     moves_to_anims[9][INTRO_MOVE] = MAGNETO_T00_NTRO_ANIM;
-    moves_to_anims[9][INTRO_MOVE] = MAGNETO_T00_NTRO_ANIM;
     moves_to_anims[9][IDLE_MOVE] = MAGNETO_A00_STND_ANIM;
-    moves_to_anims[9][WALK_MOVE] = MAGNETO_A00_STND_ANIM;
-    moves_to_anims[9][EVADE_MOVE] = MAGNETO_A00_STND_ANIM;
+    moves_to_anims[9][WALK_MOVE] = moves_to_anims[9][IDLE_MOVE];
+    moves_to_anims[9][EVADE_MOVE] = moves_to_anims[9][IDLE_MOVE];
     moves_to_anims[9][CROUCH_MOVE] = MAGNETO_A10_CRCH_ANIM;
     moves_to_anims[9][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[9][JUMP_MOVE] = MAGNETO_F00_JMPU_ANIM;
@@ -2127,10 +2114,9 @@ void Init_moves_to_anims()
 
     // nightcrawler
     moves_to_anims[10][INTRO_MOVE] = NIGHTCR_T00_NTRO_ANIM;
-    moves_to_anims[10][INTRO_MOVE] = NIGHTCR_T00_NTRO_ANIM;
     moves_to_anims[10][IDLE_MOVE] = NIGHTCR_A00_STND_ANIM;
-    moves_to_anims[10][WALK_MOVE] = NIGHTCR_A00_STND_ANIM;
-    moves_to_anims[10][EVADE_MOVE] = NIGHTCR_A00_STND_ANIM;
+    moves_to_anims[10][WALK_MOVE] = moves_to_anims[10][IDLE_MOVE];
+    moves_to_anims[10][EVADE_MOVE] = moves_to_anims[10][IDLE_MOVE];
     moves_to_anims[10][CROUCH_MOVE] = NIGHTCR_A10_CRCH_ANIM;
     moves_to_anims[10][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[10][JUMP_MOVE] = NIGHTCR_F00_JMPU_ANIM;
@@ -2218,10 +2204,9 @@ void Init_moves_to_anims()
 
     // rogue
     moves_to_anims[11][INTRO_MOVE] = ROGUE_T00_NTRO_ANIM;
-    moves_to_anims[11][INTRO_MOVE] = ROGUE_T00_NTRO_ANIM;
     moves_to_anims[11][IDLE_MOVE] = ROGUE_A00_STND_ANIM;
-    moves_to_anims[11][WALK_MOVE] = ROGUE_A00_STND_ANIM;
-    moves_to_anims[11][EVADE_MOVE] = ROGUE_A00_STND_ANIM;
+    moves_to_anims[11][WALK_MOVE] = moves_to_anims[11][IDLE_MOVE];
+    moves_to_anims[11][EVADE_MOVE] = moves_to_anims[11][IDLE_MOVE];
     moves_to_anims[11][CROUCH_MOVE] = ROGUE_A10_CRCH_ANIM;
     moves_to_anims[11][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[11][JUMP_MOVE] = ROGUE_F00_JMPU_ANIM;
@@ -2309,10 +2294,9 @@ void Init_moves_to_anims()
 
     // forge
     moves_to_anims[12][INTRO_MOVE] = FORGE_T00_NTRO_ANIM;
-    moves_to_anims[12][INTRO_MOVE] = FORGE_T00_NTRO_ANIM;
     moves_to_anims[12][IDLE_MOVE] = FORGE_A00_STND_ANIM;
-    moves_to_anims[12][WALK_MOVE] = FORGE_A00_STND_ANIM;
-    moves_to_anims[12][EVADE_MOVE] = FORGE_A00_STND_ANIM;
+    moves_to_anims[12][WALK_MOVE] = moves_to_anims[12][IDLE_MOVE];
+    moves_to_anims[12][EVADE_MOVE] = moves_to_anims[12][IDLE_MOVE];
     moves_to_anims[12][CROUCH_MOVE] = FORGE_A10_CRCH_ANIM;
     moves_to_anims[12][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[12][JUMP_MOVE] = FORGE_F00_JMPU_ANIM;
@@ -2400,10 +2384,9 @@ void Init_moves_to_anims()
 
     // juggernaut
     moves_to_anims[13][INTRO_MOVE] = JUGGERN_T00_NTRO_ANIM;
-    moves_to_anims[13][INTRO_MOVE] = JUGGERN_T00_NTRO_ANIM;
     moves_to_anims[13][IDLE_MOVE] = JUGGERN_A00_STND_ANIM;
-    moves_to_anims[13][WALK_MOVE] = JUGGERN_A00_STND_ANIM;
-    moves_to_anims[13][EVADE_MOVE] = JUGGERN_A00_STND_ANIM;
+    moves_to_anims[13][WALK_MOVE] = moves_to_anims[13][IDLE_MOVE];
+    moves_to_anims[13][EVADE_MOVE] = moves_to_anims[13][IDLE_MOVE];
     moves_to_anims[13][CROUCH_MOVE] = JUGGERN_A10_CRCH_ANIM;
     moves_to_anims[13][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[13][JUMP_MOVE] = JUGGERN_F00_JMPU_ANIM;
@@ -2491,10 +2474,9 @@ void Init_moves_to_anims()
 
     // psylocke
     moves_to_anims[14][INTRO_MOVE] = PSYLOCK_T00_NTRO_ANIM;
-    moves_to_anims[14][INTRO_MOVE] = PSYLOCK_T00_NTRO_ANIM;
     moves_to_anims[14][IDLE_MOVE] = PSYLOCK_A00_STND_ANIM;
-    moves_to_anims[14][WALK_MOVE] = PSYLOCK_A00_STND_ANIM;
-    moves_to_anims[14][EVADE_MOVE] = PSYLOCK_A00_STND_ANIM;
+    moves_to_anims[14][WALK_MOVE] = moves_to_anims[14][IDLE_MOVE];
+    moves_to_anims[14][EVADE_MOVE] = moves_to_anims[14][IDLE_MOVE];
     moves_to_anims[14][CROUCH_MOVE] = PSYLOCK_A10_CRCH_ANIM;
     moves_to_anims[14][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[14][JUMP_MOVE] = PSYLOCK_F00_JMPU_ANIM;
@@ -2582,10 +2564,9 @@ void Init_moves_to_anims()
 
     // havok
     moves_to_anims[15][INTRO_MOVE] = HAVOK_T00_NTRO_ANIM;
-    moves_to_anims[15][INTRO_MOVE] = HAVOK_T00_NTRO_ANIM;
     moves_to_anims[15][IDLE_MOVE] = HAVOK_A00_STND_ANIM;
-    moves_to_anims[15][WALK_MOVE] = HAVOK_A00_STND_ANIM;
-    moves_to_anims[15][EVADE_MOVE] = HAVOK_A00_STND_ANIM;
+    moves_to_anims[15][WALK_MOVE] = moves_to_anims[15][IDLE_MOVE];
+    moves_to_anims[15][EVADE_MOVE] = moves_to_anims[15][IDLE_MOVE];
     moves_to_anims[15][CROUCH_MOVE] = HAVOK_A10_CRCH_ANIM;
     moves_to_anims[15][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[15][JUMP_MOVE] = HAVOK_F00_JMPU_ANIM;
@@ -2673,10 +2654,9 @@ void Init_moves_to_anims()
 
     // lady deathstrike
     moves_to_anims[16][INTRO_MOVE] = LADYDEA_T00_NTRO_ANIM;
-    moves_to_anims[16][INTRO_MOVE] = LADYDEA_T00_NTRO_ANIM;
     moves_to_anims[16][IDLE_MOVE] = LADYDEA_A00_STND_ANIM;
-    moves_to_anims[16][WALK_MOVE] = LADYDEA_A00_STND_ANIM;
-    moves_to_anims[16][EVADE_MOVE] = LADYDEA_A00_STND_ANIM;
+    moves_to_anims[16][WALK_MOVE] = moves_to_anims[16][IDLE_MOVE];
+    moves_to_anims[16][EVADE_MOVE] = moves_to_anims[16][IDLE_MOVE];
     moves_to_anims[16][CROUCH_MOVE] = LADYDEA_A10_CRCH_ANIM;
     moves_to_anims[16][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[16][JUMP_MOVE] = LADYDEA_F00_JMPU_ANIM;
@@ -2764,10 +2744,9 @@ void Init_moves_to_anims()
 
     // psylocke in black
     moves_to_anims[17][INTRO_MOVE] = BPSYLOC_T00_NTRO_ANIM;
-    moves_to_anims[17][INTRO_MOVE] = BPSYLOC_T00_NTRO_ANIM;
     moves_to_anims[17][IDLE_MOVE] = BPSYLOC_A00_STND_ANIM;
-    moves_to_anims[17][WALK_MOVE] = BPSYLOC_A00_STND_ANIM;
-    moves_to_anims[17][EVADE_MOVE] = BPSYLOC_A00_STND_ANIM;
+    moves_to_anims[17][WALK_MOVE] = moves_to_anims[17][IDLE_MOVE];
+    moves_to_anims[17][EVADE_MOVE] = moves_to_anims[17][IDLE_MOVE];
     moves_to_anims[17][CROUCH_MOVE] = BPSYLOC_A10_CRCH_ANIM;
     moves_to_anims[17][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[17][JUMP_MOVE] = BPSYLOC_F00_JMPU_ANIM;
@@ -2854,10 +2833,9 @@ void Init_moves_to_anims()
 
     // bishop
     moves_to_anims[18][INTRO_MOVE] = BISHOP_T00_NTRO_ANIM;
-    moves_to_anims[18][INTRO_MOVE] = BISHOP_T00_NTRO_ANIM;
     moves_to_anims[18][IDLE_MOVE] = BISHOP_A00_STND_ANIM;
-    moves_to_anims[18][WALK_MOVE] = BISHOP_A00_STND_ANIM;
-    moves_to_anims[18][EVADE_MOVE] = BISHOP_A00_STND_ANIM;
+    moves_to_anims[18][WALK_MOVE] = moves_to_anims[18][IDLE_MOVE];
+    moves_to_anims[18][EVADE_MOVE] = moves_to_anims[18][IDLE_MOVE];
     moves_to_anims[18][CROUCH_MOVE] = BISHOP_A10_CRCH_ANIM;
     moves_to_anims[18][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[18][JUMP_MOVE] = BISHOP_F00_JMPU_ANIM;
@@ -2946,8 +2924,8 @@ void Init_moves_to_anims()
     // dark phoenix
     moves_to_anims[19][INTRO_MOVE] = DARKPHO_T00_NTRO_ANIM;
     moves_to_anims[19][IDLE_MOVE] = DARKPHO_A00_STND_ANIM;
-    moves_to_anims[19][WALK_MOVE] = DARKPHO_A00_STND_ANIM;
-    moves_to_anims[19][EVADE_MOVE] = DARKPHO_A00_STND_ANIM;
+    moves_to_anims[19][WALK_MOVE] = moves_to_anims[19][IDLE_MOVE];
+    moves_to_anims[19][EVADE_MOVE] = moves_to_anims[19][IDLE_MOVE];
     moves_to_anims[19][CROUCH_MOVE] = DARKPHO_A10_CRCH_ANIM;
     moves_to_anims[19][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[19][JUMP_MOVE] = DARKPHO_F00_JMPU_ANIM;
@@ -3036,8 +3014,8 @@ void Init_moves_to_anims()
     // sentinel a
     moves_to_anims[20][INTRO_MOVE] = SENTINA_T00_NTRO_ANIM;
     moves_to_anims[20][IDLE_MOVE] = SENTINA_A00_STND_ANIM;
-    moves_to_anims[20][WALK_MOVE] = SENTINA_A00_STND_ANIM;
-    moves_to_anims[20][EVADE_MOVE] = SENTINA_A00_STND_ANIM;
+    moves_to_anims[20][WALK_MOVE] = moves_to_anims[20][IDLE_MOVE];
+    moves_to_anims[20][EVADE_MOVE] = moves_to_anims[20][IDLE_MOVE];
     moves_to_anims[20][CROUCH_MOVE] = SENTINA_A10_CRCH_ANIM;
     moves_to_anims[20][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[20][JUMP_MOVE] = SENTINA_F00_JMPU_ANIM;
@@ -3126,8 +3104,8 @@ void Init_moves_to_anims()
     // sentinel b
     moves_to_anims[21][INTRO_MOVE] = SENTINB_T00_NTRO_ANIM;
     moves_to_anims[21][IDLE_MOVE] = SENTINB_A00_STND_ANIM;
-    moves_to_anims[21][WALK_MOVE] = SENTINB_A00_STND_ANIM;
-    moves_to_anims[21][EVADE_MOVE] = SENTINB_A00_STND_ANIM;
+    moves_to_anims[21][WALK_MOVE] = moves_to_anims[21][IDLE_MOVE];
+    moves_to_anims[21][EVADE_MOVE] = moves_to_anims[21][IDLE_MOVE];
     moves_to_anims[21][CROUCH_MOVE] = SENTINB_A10_CRCH_ANIM;
     moves_to_anims[21][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[21][JUMP_MOVE] = SENTINB_F00_JMPU_ANIM;
@@ -3216,8 +3194,8 @@ void Init_moves_to_anims()
     // bastion
     moves_to_anims[22][INTRO_MOVE] = BASTION_T00_NTRO_ANIM;
     moves_to_anims[22][IDLE_MOVE] = BASTION_A00_STND_ANIM;
-    moves_to_anims[22][WALK_MOVE] = BASTION_A00_STND_ANIM;
-    moves_to_anims[22][EVADE_MOVE] = BASTION_A00_STND_ANIM;
+    moves_to_anims[22][WALK_MOVE] = moves_to_anims[22][IDLE_MOVE];
+    moves_to_anims[22][EVADE_MOVE] = moves_to_anims[22][IDLE_MOVE];
     moves_to_anims[22][CROUCH_MOVE] = BASTION_A10_CRCH_ANIM;
     moves_to_anims[22][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[22][JUMP_MOVE] = BASTION_F00_JMPU_ANIM;
@@ -3306,8 +3284,8 @@ void Init_moves_to_anims()
     // blob
     moves_to_anims[23][INTRO_MOVE] = BLOB_T00_NTRO_ANIM;
     moves_to_anims[23][IDLE_MOVE] = BLOB_A00_STND_ANIM;
-    moves_to_anims[23][WALK_MOVE] = BLOB_A00_STND_ANIM;
-    moves_to_anims[23][EVADE_MOVE] = BLOB_A00_STND_ANIM;
+    moves_to_anims[23][WALK_MOVE] = moves_to_anims[23][IDLE_MOVE];
+    moves_to_anims[23][EVADE_MOVE] = moves_to_anims[23][IDLE_MOVE];
     moves_to_anims[23][CROUCH_MOVE] = BLOB_A10_CRCH_ANIM;
     moves_to_anims[23][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[23][JUMP_MOVE] = BLOB_F00_JMPU_ANIM;
@@ -3396,8 +3374,8 @@ void Init_moves_to_anims()
     // pyro
     moves_to_anims[24][INTRO_MOVE] = PYRO_T00_NTRO_ANIM;
     moves_to_anims[24][IDLE_MOVE] = PYRO_A00_STND_ANIM;
-    moves_to_anims[24][WALK_MOVE] = PYRO_A00_STND_ANIM;
-    moves_to_anims[24][EVADE_MOVE] = PYRO_A00_STND_ANIM;
+    moves_to_anims[24][WALK_MOVE] = moves_to_anims[24][IDLE_MOVE];
+    moves_to_anims[24][EVADE_MOVE] = moves_to_anims[24][IDLE_MOVE];
     moves_to_anims[24][CROUCH_MOVE] = PYRO_A10_CRCH_ANIM;
     moves_to_anims[24][GET_UP_MOVE] = SHARED_SB40_GUP_ANIM;
     moves_to_anims[24][JUMP_MOVE] = PYRO_F00_JMPU_ANIM;

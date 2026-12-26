@@ -3462,7 +3462,7 @@ void Draw2DLinesRGBA(float *linesf_p, int *rgba_p, int npoints)
 ================
 DrawLinesRGBA
 
-Does nothing
+Does nothing. In the original its body has 82 lines, which left only the two arrays and the name of the function for an assert (config/lost_texts.csv)
 ================
 */
 void DrawLinesRGBA(float *linesf_p, int *rgba_p, int npoints)
@@ -6381,6 +6381,37 @@ tgtDraw_All_Beams
 void tgtDraw_All_Beams()
 {
     g_pBeamDraw->DrawAllBeams();
+}
+
+/*
+================
+tgtDetect_Alpha
+
+Tells how transparent an object is: 4 it is so itself, 2 its texture may be, 0 not at all
+================
+*/
+int tgtDetect_Alpha(tgt_Object_Type *object_p, MODEL_STRUCT *model_p, char *instance_p, int nType)
+{
+    texturecontainer_t *pTex;
+    int alpha;                                  // our name
+
+    if (object_p->alpha_type)
+    {
+        return 4;
+    }
+    if (object_p->alpha && object_p->alpha < 128)
+    {
+        return 4;
+    }
+
+    pTex = g_pTextureManager->GetTextureInfo(object_p->nTex);
+    alpha = 0;
+    if (pTex)
+    {
+        alpha = pTex->nFlags & 1;
+        alpha *= 2;
+    }
+    return alpha;
 }
 
 /*

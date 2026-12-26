@@ -18,7 +18,8 @@ CONSTANTS lines are about a file's constants as a whole, its .rodata: every byte
 missing between two files. They count for the exit code. Code that can't be reached leaves no instructions, so its texts
 have no reader; only this shows whether they are there. A file is checked when all its functions are written, and what stands
 between the files when all files are complete, but for places where the linker put a library between them. Constants that nothing in
-the file refers to, such as the texts of a header's inline functions, only have to be in the game.
+the file refers to, such as the texts of a header's inline functions, only have to be in the game. config/lost_texts.csv lists texts whose code is lost, so
+that src/ can't have them: they have to stand in the original where the list says.
 
 Functions go by their mangled names, so a wrong parameter type, a missing `const` or another class is a function that the original doesn't have. An inline
 function of a header and a class's virtual table are weak: every file that uses them has a copy, and the linker kept the first. Such a function is compared
@@ -70,6 +71,7 @@ class Retail:
         self.elf = stabs.Elf(retail_path())
         self.funcs = table("functions.csv")
         self.by_unit = {(f["file"], f["name"]): f for f in self.funcs}
+        self.lost_texts = table("lost_texts.csv")
         self.home = {(v["file"], v["name"]) for v in table("variables.csv") + self.funcs}
         self.addr, self.at, self.local, self.size, self.globals = {}, {}, {}, {}, {}
         self.anywhere = {}                                    # a function of a header: the linker kept the copy of one file
@@ -422,10 +424,20 @@ class Obj:
             self.unread = ours                                # only texts of a header's inline functions that this file doesn't call
             return None, "" if ours in self.r.constants else "nothing in the file refers to them, and the game has no such constants"
         base = min(self.place, key=self.place.get)            # where they disagree, something is missing or too much between them
-        self.end = base + len(ours)
-        theirs, rel, i = self.r.bytes(base, len(ours)), self.named.rel.get(".rodata", {}), 0
+        texts = [(int(t["address"], 16), t["text"].replace("\\n", "\n").encode("latin-1")) for t in self.r.lost_texts if t["file"] == self.unit]
+        read = base + self.place[base]                        # the first constant that the code reads: what is lost in front of it has moved it
+        base -= sum((len(text) + 8) // 8 * 8 for address, text in texts if address < read)
+        lost = [(address - base, text) for address, text in texts]
+        size = len(ours) + sum((len(text) + 8) // 8 * 8 for _at, text in lost)          # each text starts at a multiple of 8
+        self.end = base + size
+        theirs, rel, i = self.r.bytes(base, size), self.named.rel.get(".rodata", {}), 0
         if theirs is None:
             return base, f"0x{base:X} is not in the game"
+        for at, text in sorted(lost, reverse=True):           # the original without the texts whose code is lost
+            text = text.ljust((len(text) + 8) // 8 * 8, b"\0")
+            if at < 0 or at % 8 or theirs[at:at + len(text)] != text:
+                return base, f"config/lost_texts.csv has {show_bytes(text, 'text')} at 0x{base + at:X}, and the original hasn't"
+            theirs = theirs[:at] + theirs[at + len(text):]
         while i < len(ours):
             if i not in rel:
                 if ours[i] != theirs[i]:

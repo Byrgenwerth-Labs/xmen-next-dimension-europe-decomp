@@ -171,7 +171,7 @@ At `-O0` and at `-O2` alike. The code can't tell them apart, so AGENTS.md decide
 - Two flags of a structure whose alignment is 16 are tested together, `ld; ori; dsll32; and`, and two neighbouring chars with one `lhu`: `(p->flags & A) || (p->flags & B)` and `!p->a && !p->b` as written. No assembly (CheckObjectLineOfSight).
 - A table with a variable in it is filled by `__static_initialization_and_destruction_0`: such an element is built on the stack and copied, the constant ones are copied from `.rodata`. In the source it is a plain table (fe_spr_lst.cpp). `static const float LOG_2 = logf(2.0f);` is a global that is
   loaded once and kept over calls.
-- The compiler forgets the constants that it knows after every 1,000 instructions, thrown away ones included. In a long function the places where they are loaded again count the statements (Init_moves_to_anims).
+- The compiler forgets the constants that it knows after every 1,000 instructions, thrown away ones included. In a long function the places where they are loaded again count the statements. In Init_moves_to_anims they showed that `t[c][WALK_MOVE] = t[c][IDLE_MOVE];` stood where the same constant gives the same stores.
 
 **Dead code that leaves a trace**
 

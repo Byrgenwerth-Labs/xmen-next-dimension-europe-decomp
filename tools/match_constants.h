@@ -1,6 +1,7 @@
 // match_constants.h -- a file's constants as a whole, its .rodata: every byte, in its order, and nothing missing between two files
 //
 // Code that can't be reached leaves no instructions, so its texts have no reader; only this shows whether they are there. The rules are compare.py's.
+// config/lost_texts.csv lists texts whose code is lost, so that src/ can't have them: they have to stand in the original where the list says.
 
 #ifndef MATCH_CONSTANTS_H
 #define MATCH_CONSTANTS_H
@@ -74,6 +75,81 @@ static void other_constant(const Unit *u, int section, uint32_t i, const uint8_t
 // differ: the functions that don't match; the arms of their switches may well stand elsewhere, so they are left out. 1 when *where was filled in,
 // and the first thing that is wrong goes to note. Constants that nothing in the file refers to, such as the texts of a header's inline functions,
 // only have to be in the game.
+typedef struct {
+    uint32_t addr, size;                                     // size: with the zeros behind it, up to a multiple of 8
+    const char *file, *text;
+} LostText;
+
+static LostText *lost_texts;
+static int nlost_texts;
+
+static void read_lost_texts(void)
+{
+    static int done;
+    char *text = done ? NULL : read_file(hh_path("config/lost_texts.csv"), NULL), *f[4];
+    if (!text) {
+        return;
+    }
+    done = 1;
+    csv_next(&text, f, 4);                                   // file,address,text,evidence
+    for (int got; (got = csv_next(&text, f, 4)) > 0;) {
+        if (got == 4) {
+            char *to = f[2];
+            for (char *from = f[2]; *from; from++) {
+                *to++ = from[0] == '\\' && from[1] == 'n' ? (from++, '\n') : *from;
+            }
+            *to = 0;
+            lost_texts = grow(lost_texts, nlost_texts, sizeof *lost_texts);
+            lost_texts[nlost_texts++] = (LostText) {(uint32_t) strtoul(f[1], NULL, 16), (uint32_t) (strlen(f[2]) + 8) / 8 * 8, f[0], f[2]};
+        }
+    }
+}
+
+// The bytes of this file's lost texts in front of an address: the first constant that the code reads has moved by them
+static uint32_t lost_in_front(const Unit *u, uint32_t addr)
+{
+    uint32_t n = 0;
+    read_lost_texts();
+    for (int i = 0; i < nlost_texts; i++) {
+        n += !strcmp(lost_texts[i].file, u->unit) && lost_texts[i].addr < addr ? lost_texts[i].size : 0;
+    }
+    return n;
+}
+
+// The original's constants from `base` on without the texts of this file whose code is lost. -> how many bytes were left out, or -1, and then the note says what is wrong
+static int without_lost_texts(const Unit *u, uint32_t base, uint32_t size, const uint8_t **theirs, char *note, size_t room)
+{
+    uint32_t out = 0;
+    read_lost_texts();
+    for (int i = 0; i < nlost_texts; i++) {
+        out += strcmp(lost_texts[i].file, u->unit) ? 0 : lost_texts[i].size;
+    }
+    if (!out || !game_bytes(base, size + out)) {
+        return 0;
+    }
+    uint8_t *b = xalloc(size + out);
+    uint32_t n = size + out;
+    memcpy(b, game_bytes(base, n), n);
+    for (int i = nlost_texts - 1; i >= 0; i--) {             // from the last one on: the list has them in their order
+        const LostText *t = &lost_texts[i];
+        if (strcmp(t->file, u->unit)) {
+            continue;
+        }
+        uint32_t at = t->addr - base, length = (uint32_t) strlen(t->text), good = t->addr >= base && at % 8 == 0 && at + t->size <= n && !memcmp(b + at, t->text, length);
+        for (uint32_t k = length; good && k < t->size; k++) {
+            good = !b[at + k];
+        }
+        if (!good) {
+            snprintf(note, room, "config/lost_texts.csv has \"%.200s\" at 0x%X, and the original hasn't", t->text, t->addr);
+            return -1;
+        }
+        memmove(b + at, b + at + t->size, n - at - t->size);
+        n -= t->size;
+    }
+    *theirs = b;
+    return (int) out;
+}
+
 static int check_constants(const Unit *u, const char *const *differ, int ndiffer, Constants *where, char *note, size_t room)
 {
     const ElfSection *real = elf_section(&u->real, ".rodata"), *named = elf_section(&u->named, ".rodata");
@@ -108,13 +184,18 @@ static int check_constants(const Unit *u, const char *const *differ, int ndiffer
         best = u->place[i].offset < best->offset ? &u->place[i] : best;
     }
     int section = (int) (named - u->named.sections);
-    uint32_t base = best->base, size = real->size;
+    uint32_t base = best->base - lost_in_front(u, best->base + (uint32_t) best->offset), size = real->size;
     const uint8_t *ours = u->real.data + real->offset, *theirs = game_bytes(base, size);
     *where = (Constants) {base, base + size, real->align ? real->align : 1, u->unit, NULL};
     if (!theirs) {
         snprintf(note, room, "0x%X is not in the game", base);
         return 1;
     }
+    int lost = without_lost_texts(u, base, size, &theirs, note, room);
+    if (lost < 0) {
+        return 1;
+    }
+    where->end += (uint32_t) lost;
     for (uint32_t i = 0; i < size; i++) {
         const Reloc *r = reloc_at(u, section, i);
         if (!r) {

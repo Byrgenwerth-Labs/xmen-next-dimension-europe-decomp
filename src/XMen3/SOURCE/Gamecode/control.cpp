@@ -2178,6 +2178,47 @@ float GetFaceCharacterAngle(int charac, int opponent)
 
 /*
 ================
+GetOpponentDirection
+
+Returns the direction from fighter opponent to fighter charac (both numbers from 1 on), from -2048 to 2048, measured from pelvis to pelvis
+================
+*/
+float GetOpponentDirection(int charac, int opponent)
+{
+    float x1;
+    float x2;
+    float z1;
+    float z2;
+    float ang;
+    int pelvis;                                 // our name
+    GS_Object_Type pelvis_info;
+
+    pelvis = body_part[charac - 1][0];
+    tgtGet_Sub_Object_Position(&G_Objects[charac], &pelvis_info, pelvis, 0, 0, 0);
+    x1 = pelvis_info.x;
+    z1 = pelvis_info.z;
+
+    pelvis = body_part[opponent - 1][0];
+    tgtGet_Sub_Object_Position(&G_Objects[opponent], &pelvis_info, pelvis, 0, 0, 0);
+    x2 = pelvis_info.x;
+    z2 = pelvis_info.z;
+
+    ang = ratan2(x1 - x2, z1 - z2);
+
+    if (ang > 2048.0f)
+    {
+        ang -= 4096.0f;
+    }
+    else if (ang < -2048.0f)
+    {
+        ang += 4096.0f;
+    }
+
+    return ang;
+}
+
+/*
+================
 CalculateSeperation
 
 Returns the horizontal distance between the two fighters' pelvis positions after shifting the first fighter by dx and dz. Uses the shared
