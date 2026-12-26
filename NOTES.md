@@ -4,10 +4,10 @@ X-Men: Next Dimension (USA), PlayStation 2, a build of 2002-07-07 whose executab
 
 ## State (2026-12-26)
 
-- **2,278 of 2,325 functions match,** 1,091,468 of 1,099,288 bytes (99.29%).
+- **2,279 of 2,325 functions match,** 1,092,680 of 1,099,288 bytes (99.40%).
 - **40 more are assembly in the original,** 3,152 bytes: 35 functions of ps2math.cpp and 5 of ps2render.cpp, for vector unit 0. `src/` has them as assembly, they are identical, and they aren't counted (`config/original_asm.csv`).
-- **Seven are open,** 4,668 bytes: "The open functions" lists them, and `notes/open/` has the best version of each.
-- 178 of the 184 files with functions are complete, constants included, but for a text that nothing reads ("Headers of the original"). `src/` also has the ten files that hold only variables (Filename.cpp, movelst.cpp, ingame_text.cpp and others) and nine headers with inline functions.
+- **Six are open,** 3,456 bytes: "The open functions" lists them, and `notes/open/` has the best version of each.
+- 179 of the 184 files with functions are complete, constants included, but for a text that nothing reads ("Headers of the original"). `src/` also has the ten files that hold only variables (Filename.cpp, movelst.cpp, ingame_text.cpp and others) and nine headers with inline functions.
 - `extract.py`: 1,457 types, 2,325 functions, 2,105 variables. `build.py --types`: all 6,051 checks of sizes and offsets pass, and 2,236 of 2,236 functions get the original's mangled name from our headers. `rules`: no [match] finding.
 - Left out: minilzo (public source, version 1.04 by its own check, compiled as C++; 25 functions, 5,140 bytes), and everything without debug info: Sony's libraries, the C library, the compiler's own.
 
@@ -173,7 +173,6 @@ The numbers are the instructions that differ from the original with the version 
 | tgtDetect_Alpha | ps2render.cpp | 15 of 25 | the original fills the slots behind two jumps in another way, as if a label had been made later than ours |
 | Memory_Debug_Diagnostic | Memory_Manager.cpp | 3 of 3 | everything in it was compiled away but the space on the stack for a call; its text is still in the executable, its condition isn't |
 | GetOpponentDirection | control.cpp | 2 of 82 | an address was used once more, by something that left no code |
-| Update_Nightcrawler_Level_4_Super | anim_nig.cpp | 2 of 303 | two instructions stand the other way round |
 | do_combo | control.cpp | 0 of 697 | matches with an `if` for which only the choice of the registers speaks |
 | StormAnimControl | Anim_sto.cpp | 0 of 35 | matches with an `if` whose contents are made up |
 | FXGambit_ProcessDefault | newfx_gambit.cpp | 0 of 22 | matches with cases of a `switch` that are made up |
@@ -240,7 +239,7 @@ several functions lists them.
 
 - **The game was never run.** Comments that say what something is for, names of ours and the mistakes of the original come from reading the code.
 - There is no link step: functions are compared one by one, and no complete executable is built.
-- **What the records show and `src/` lacks.** `python tools/records.py` compares the recorded variables and blocks: of 2,318 functions, those in assembly included, 2,278 agree. In 35 of the other 40 only blocks differ, mostly empty ones that ours lack: a variable that the compiler removed, or an inline function without effect.
+- **What the records show and `src/` lacks.** `python tools/records.py` compares the recorded variables and blocks: of 2,319 functions, those in assembly included, 2,278 agree. In 36 of the other 41 only blocks differ, mostly empty ones that ours lack: a variable that the compiler removed, or an inline function without effect.
   In ReadTGAFile, setImageTag and DustSystem::TriggerDust the records of a variable differ as well, though the code is the same, and in test_param_is_G_Object and test_param_is_GS_Object, whose records in GameEvents.cpp take in blocks of other functions.
 - The prototypes of the library functions in `include/library.h` are from general knowledge. The calls confirm how many parameters there are and which are floats, nothing more. The parameters of function pointers are known for 11 types, from tables; the others are `()` in types.h until a call or an assignment proves more.
 - The names MEMORY_ALLOC, FIRST_ARENA and NUM_ARCADE_MATCHES and the file names wad.h, names.h and header_inline.h are ours, like everything that says `// our name`.
@@ -256,4 +255,4 @@ several functions lists them.
   (MemCardAccept, check_perimeter2, GetCharParticleFXContainer), another index inside a `sizeof` (SetSubsHiddenFlag), and two of the accepted guesses, `t = 1.0f` in SphereToLineIntersection and the condition in CheckForTransition. A change that doesn't compile takes the other functions of its file with it, so each round covers other ones.
   Eight functions came later (RenderMesh, SetShadowVIFPkt, GS_Callback, DrawLines, Draw2DLinesRGBA, Draw_2D_Bar_RGBA, Vu0ClipBBoxFast, Uncollide) and had 40 rounds of their own (`-r 26`): 177 of 277 changes compile, and 5 weren't noticed, at three places: the widths of two bit fields that nothing uses, and the test above flags_changed, which nothing reads.
 - **Drafts:** when `src/` was still empty, both comparison programs gave the same verdict for all 811 drafts and for 706 mistakes planted in them.
-- **A clean copy** without `build/`, with only the executable in `orig/`, followed the steps of README.md: `extract.py` wrote the same generated files, all 6,051 layout checks passed, `compare.py` gave 2,278 of 2,325 with exit code 0, and `rules` 0 [match] findings and 138 advisories.
+- **A clean copy** without `build/`, with only the executable in `orig/`, followed the steps of README.md: `extract.py` wrote the same generated files, all 6,051 layout checks passed, `compare.py` gave 2,279 of 2,325 with exit code 0, and `rules` 0 [match] findings and 138 advisories.

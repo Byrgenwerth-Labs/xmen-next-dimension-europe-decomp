@@ -225,6 +225,7 @@ From `docs/idioms.md` of XGRA (USA), `-O2`, and of its prototype, `-O0`. The fun
 - `time = n + time % n;` and the same in two statements add in another order. `slt` between an unsigned and an `int`: one side has a cast.
 - A chain of ORs takes its constant where the source has it.
 - **Equal ends of two arms are merged after scheduling.** Signs that a statement stood in both arms: code behind the `if` doesn't mix with it, or a member is stored and loaded again in the next instruction.
+- **A store to a member and `move a0,pointer` in front of a call, the other way round:** look at whether the pointer is still needed behind the call. The compiler puts the `move` first when it is the pointer's last use, and the store first when it isn't. In Update_Nightcrawler_Level_4_Super the arm ends with `return 0;` where an `else` differed in these two instructions.
 - `if (x >= 10 && x <= 25) { return true; } return false;` is `li 1; sltu; movn`, `return x >= 10 && x <= 25;` a `sltiu`.
 - `beq 1; bnez end` in place of `beqz; beq 1`: a third `case` with only `break`.
 - A pointer to the element, `p = &table[n]; p->a = ...`, and `table[n].a = ...` differ in the register that a loop's address gets.

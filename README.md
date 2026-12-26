@@ -3,8 +3,8 @@
 A byte-matching decompilation of **X-Men: Next Dimension**, PlayStation 2, a build of the American version of 2002-07-07.
 Its executable still has the debug info, so types, names, source files and lines are the originals. The game is written in C++, most of it in the style of C: 86% plain functions, 23 classes with methods, 4 with virtual functions. 56 of its files aren't optimised, 128 are.
 
-**Progress: 2,278 of 2,325 functions** of the game's own code compile to the original's bytes, 99.29% of 1,099,288 bytes. 40 more (3,152 bytes) are assembly in the original, for the vector unit; they stand in `src/` as assembly, are identical, and aren't counted. 178 of the 184 files with functions are complete, constants included, but for one text that nothing reads (see "Not done yet").
-Seven functions are open: `notes/open/` has the best version of each, and "Not done yet" below lists them.
+**Progress: 2,279 of 2,325 functions** of the game's own code compile to the original's bytes, 99.40% of 1,099,288 bytes. 40 more (3,152 bytes) are assembly in the original, for the vector unit; they stand in `src/` as assembly, are identical, and aren't counted. 178 of the 184 files with functions are complete, constants included, but for one text that nothing reads (see "Not done yet").
+Six functions are open: `notes/open/` has the best version of each, and "Not done yet" below lists them.
 
 NOTES.md says how the compiler was found, which odd forms the source has and why, which mistakes the original has, and what is still open.
 
@@ -24,7 +24,7 @@ This is an unofficial project, not connected with the game's developer or publis
    For another place, change "compilers" in `config/toolchain.json`, or set `HH_COMPILERS` in both Windows and WSL. The scripts are written for Windows and run the compilers in WSL, which starts SN's Windows programs as they are; plain Linux isn't tested.
 3. `python tools/extract.py`, then `python tools/build.py --types`: all 6,051 layout checks must pass, and 2,236 of 2,236 functions must get their mangled name.
 4. Build the C tools with the host `gcc` in WSL: `wsl.exe -e make -C tools`. They go to `build/bin/`.
-5. `python tools/compare.py` (one to two minutes) must say `2278 of 2325 functions match` and `40 more are assembly in the original, and identical`, and end with exit code 0. `wsl.exe -e build/bin/rules` must report 0 [match] findings.
+5. `python tools/compare.py` (one to two minutes) must say `2279 of 2325 functions match` and `40 more are assembly in the original, and identical`, and end with exit code 0. `wsl.exe -e build/bin/rules` must report 0 [match] findings.
 
 You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
 
@@ -103,14 +103,13 @@ The examples have the names and types of the game, but most of their function bo
 
 ## Not done yet
 
-- Seven functions are open. NOTES.md, "The open functions", says what is known about each.
+- Six functions are open. NOTES.md, "The open functions", says what is known about each.
 
   | function | file | instructions that differ | why it is open |
   |---|---|---|---|
   | tgtDetect_Alpha | ps2render.cpp | 15 of 25 | the original fills the slots behind two jumps in another way, as if a label had been made later than ours |
   | Memory_Debug_Diagnostic | Memory_Manager.cpp | 3 of 3 | everything in it was compiled away but the space on the stack for a call; its text is still in the executable, its condition isn't |
   | GetOpponentDirection | control.cpp | 2 of 82 | an address was used once more, by something that left no code |
-  | Update_Nightcrawler_Level_4_Super | anim_nig.cpp | 2 of 303 | two instructions stand the other way round |
   | do_combo | control.cpp | 0 of 697 | matches with an `if` for which only the choice of the registers speaks |
   | StormAnimControl | Anim_sto.cpp | 0 of 35 | matches with an `if` whose contents are made up |
   | FXGambit_ProcessDefault | newfx_gambit.cpp | 0 of 22 | matches with cases of a `switch` that are made up |
