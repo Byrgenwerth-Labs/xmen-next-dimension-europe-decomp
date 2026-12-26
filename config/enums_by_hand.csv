@@ -1,0 +1,14 @@
+enumeration,constant,value,evidence
+MEM_BLOCKS,VTX1_MEM,,"PROTECTED_LOW_MEM follows on USER3_MEM directly (Memory_CurrentBlock and 3 others), so the six for the vertices are gone"
+MEM_BLOCKS,VTX2_MEM,,see VTX1_MEM
+MEM_BLOCKS,VTX3_MEM,,see VTX1_MEM
+MEM_BLOCKS,VTX4_MEM,,see VTX1_MEM
+MEM_BLOCKS,VTX5_MEM,,see VTX1_MEM
+MEM_BLOCKS,VTX6_MEM,,see VTX1_MEM
+MEM_BLOCKS,MAX_MEM_BLOCKS,32,nothing shows it; kept
+MASTER_ENUM,MENU_SPRITE,262423,"new, with a name of ours: between LOADING_SPRITE and ARENA_SPRITE in g_eaFeSprites, and the sprite_id of more than 100 entries of the menus tables"
+ANIM_ENUM,SHARED_SA20_THW_ANIM,38,"check_throw starts 38 for a fighter on the ground and 39 for one in the air when a throw is broken (0x0012B894, 0x0012B8A8), where the American one has this constant for both. The numbers follow the names, and a second animation of a kind stands behind the first (SHARED_SA40_WAL_ANIM, SHARED_SA41_WAL_ANIM), so 39 is the new one. guess"
+_ME_CHUNK_TYPE,ME_CHUNK_27,27,"a new type of chunk: ChunkContainer::Initialise counts 28 (0x0011E7C0), gpChunkHoldsDataTbl has 28 entries up to 0x0022CFC8, and so has MEFile::m_iChunkTypeCount"
+_ME_CHUNK_TYPE,ME_CHUNK_MAX,28,see ME_CHUNK_27
+_PARTICLE_FLGS,PART_FLG_USE_LIGHT,,gone: see PART_FLG_SORT_BEHIND
+_PARTICLE_FLGS,PART_FLG_SORT_BEHIND,32768,"0x001C7978 to 0x001C7998, 0x001C8238 to 0x001C825C"

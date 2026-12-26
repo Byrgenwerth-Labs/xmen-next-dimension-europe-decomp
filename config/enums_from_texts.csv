@@ -1,0 +1,4 @@
+enumeration,address,count,evidence
+SOUND_ENUM,0x002352A8,700,"the names of the sounds that the sound menu shows. In the American build the same table has the name of every constant at its place, 654 of 654"
+triggers,0x00236288,230,"the names of the triggers. In the American build the same table has the name of every constant at its place, 215 of 215"
+FILE_ENUM,0x0022F928,1625,"hd_file_names: the constant of a file is its path. In the American build the same rule gives the name of every constant at its place, 1,267 of 1,272; the other five are listed in tools/enums.py"

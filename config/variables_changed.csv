@@ -1,0 +1,80 @@
+name,file,declaration,to,evidence
+process_result,PS2/MemoryCard/Memcard.cpp,int process_result,,"MC_ProcessTask, MemCardFormat, MC_CardSpaceAvailable and MC_Initialize store 32 bits (sw) where the American build stores 64 (sd)"
+hd_file_names,XMen3/SOURCE/Gamecode/Filename.cpp,char *hd_file_names[1626],,"1626 instead of 1272: the same variable follows as in the American build, and there is room for 1626"
+sound_names,XMen3/SOURCE/Gamecode/Menu.cpp,char *sound_names[701],,"701 instead of 654: the next known variable follows there, and there is room for 701"
+InGame_Text,XMen3/SOURCE/Gamecode/ingame_text.cpp,char *InGame_Text[188],,"188 instead of 168: the same variable follows as in the American build, and there is room for 188"
+event_strings,XMen3/SOURCE/Gamecode/Menu.cpp,char *event_strings[230],,"230 instead of 215: the same variable follows as in the American build, and there is room for 230"
+pal_movie_list,XMen3/SOURCE/Gamecode/fmv_play.cpp,StrInfo *pal_movie_list[48],,"48 instead of 44: the same variable follows as in the American build, and there is room for 48"
+action_map,XMen3/SOURCE/Gamecode/fe_menu.cpp,"struct {
+    int action_id;                                  // 0x0
+    void *action;                                   // 0x4
+} action_map[21]",,"21 instead of 29: the same variable follows as in the American build, and there is room for 21"
+gRenderModels,PS2/Renderer/Character/ps2Setup.cpp,"struct {
+    void *data;                                     // 0x0
+    int group;                                      // 0x4
+} gRenderModels[320]",,"8 bytes for each: tgtGetAssociation, tgtLoadModel and 5 others multiply by 8, read the data at 0 and the group at 4; 320 end where the next file's variables begin, on a multiple of 16"
+animation_order_standard,XMen3/SOURCE/Gamecode/Gameload.cpp,char *animation_order_standard[42],,"42 instead of 38: the same variable follows as in the American build, and there is room for 42"
+ingame_text,XMen3/SOURCE/Gamecode/ingame_text.cpp,char *ingame_text[64],,"64 instead of 52: the same variable follows as in the American build, and there is room for 64"
+g_FeMenuMeshes,XMen3/SOURCE/Gamecode/feMeshProc.cpp,_FE_MENU_MESHES g_FeMenuMeshes[21],,"21 instead of 20: the same variable follows as in the American build, and there is room for 21"
+use_animation_part,PS2/Renderer/Character/ps2Setup.cpp,int use_animation_part[3][1825],,"3 instead of 2: the same variable follows as in the American build, and there is room for 3"
+movie_list,XMen3/SOURCE/Gamecode/fmv_play.cpp,StrInfo *movie_list[48],,"48 instead of 44: each of the 48 points at a film, like pal_movie_list"
+fe_text,XMen3/SOURCE/Gamecode/fe_draw.cpp,char *fe_text[520],,"520 instead of 341: 520 pointers to texts from 0x00270610 to 0x00270E30, where G_err_msg_id begins; the numbers in the menus fit these texts"
+texture_info,XMen3/SOURCE/Gamecode/spritesUtil.cpp,FE_TEXTURE_INFO texture_info[16],,"16 instead of 86: MAX_TEX_FILES, which follows directly, is 16"
+textureNum,XMen3/SOURCE/Gamecode/spritesUtil.cpp,int textureNum[253],,"253 instead of 226: the counts of texture_info add up to 253, and LoadFrontendTexture prints this number"
+main_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,SPRITE_INFO main_spr_lst[23],,23 instead of 24: the entry with sprite_id -1 that ends the table is number 23
+audio_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,SPRITE_INFO audio_spr_lst[20],,20 instead of 18: the entry with sprite_id -1 that ends the table is number 20
+ccfg_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,SPRITE_INFO ccfg_spr_lst[18],,18 instead of 16: the entry with sprite_id -1 that ends the table is number 18
+option_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,SPRITE_INFO option_spr_lst[18],,18 instead of 21: the entry with sprite_id -1 that ends the table is number 18
+vers_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,SPRITE_INFO vers_spr_lst[58],,58 instead of 46: the entry with sprite_id -1 that ends the table is number 58
+arena_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,SPRITE_INFO arena_spr_lst[39],,39 instead of 41: the entry with sprite_id -1 that ends the table is number 39
+mem_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,SPRITE_INFO mem_spr_lst[17],,17 instead of 16: the entry with sprite_id -1 that ends the table is number 17
+block_granularity,Paradox/Memory_Manager.cpp,int block_granularity[19],,"19 instead of 25: gCurrentAllocType follows after 76 bytes, and its -1 can be no granularity"
+inGameTexInfo,XMen3/SOURCE/Gamecode/InGame_Sprites.cpp,FE_TEXTURE_INFO inGameTexInfo[1],,"FE_TEXTURE_INFO has a third member: LoadInGameMenuTexture goes on by 12 bytes, and the entry has 0x509, 5, 1"
+animation_order_detailed,XMen3/SOURCE/Gamecode/Gameload.cpp,char *animation_order_detailed[131],,set_Animation_Info gives 131 to tgtSet_Animation_Order_List; the word behind them fills up to toad_animation_order
+Hair_parts,XMen3/SOURCE/Gamecode/Gameload.cpp,int Hair_parts[13],,set_Animation_Info (0x00130878) gives this number to tgtSet_Elements
+Elements_Left_Hand,XMen3/SOURCE/Gamecode/Gameload.cpp,int Elements_Left_Hand[21],,set_Animation_Info (0x00130878) gives this number to tgtSet_Elements
+Elements_Right_Hand,XMen3/SOURCE/Gamecode/Gameload.cpp,int Elements_Right_Hand[21],,set_Animation_Info (0x00130878) gives this number to tgtSet_Elements
+Elements_Head,XMen3/SOURCE/Gamecode/Gameload.cpp,int Elements_Head[49],,set_Animation_Info (0x00130878) gives this number to tgtSet_Elements; elements_mouth follows
+preset_joypads,XMen3/SOURCE/Gamecode/joypadShared.cpp,JOYPADDEF preset_joypads[4],,"custom_joypads follows 64 bytes later, and SetControllersConfig takes the player's own layout for the number 4"
+cloak_subset_magneto,XMen3/SOURCE/Gamecode/Anim_mag.cpp,_deflector cloak_subset_magneto[10],,"up to its last entry, -1"
+countryGameNames,PS2/MemoryCard/Memcard.cpp,char *countryGameNames[5],,the fifth is BESLES-02866XMEN03 at 0x002A70D0
+countryGamePaths,PS2/MemoryCard/Memcard.cpp,char *countryGamePaths[5],,the fifth is /BESLES-02866XMEN03 at 0x002A7148
+voBufData,PS2/mpegmovie/ps2Movie.cpp,VoData voBufData[2],,"initAll takes the address, and voBufGetData returns data + write with 4 bytes each"
+process_command,PS2/MemoryCard/Memcard.cpp,int process_command,,MC_InitFE stores 32 bits (sw) where the American build stores 64
+g_bCharLockInfo,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,int g_bCharLockInfo[25],,"int here: the values are 0, 1 and 2; by the place in versusCharLst"
+g_bSkinLockInfo,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,int g_bSkinLockInfo[25],,25 int here (3 bool in the American build)
+vers_option_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,S_Option vers_option_menu[2][7],,7 options for each player instead of 6 (196 bytes for a pad: 0x2711F4 + j * 196 in func_001E25F8)
+g_eArenaType,XMen3/SOURCE/Gamecode/fe_menu.cpp,char g_eArenaType[20],,20 places instead of 22: g_ArenaLockInfo follows at 0x2713F8
+g_ArenaLockInfo,XMen3/SOURCE/Gamecode/fe_menu.cpp,bool g_ArenaLockInfo[20],,20: g_BigArenaTexId follows
+g_BigArenaTexId,XMen3/SOURCE/Gamecode/fe_menu.cpp,int g_BigArenaTexId[20],,20: g_bSwitchCharHead follows
+g_SubArena,XMen3/SOURCE/Gamecode/fe_menu.cpp,int g_SubArena[20],,20: g_SubArenaName follows
+g_SubArenaName,XMen3/SOURCE/Gamecode/fe_menu.cpp,int g_SubArenaName[20],,20: g_stArenaInfo follows
+g_iaPracInfoMaxOptions,XMen3/SOURCE/Gamecode/ingame_menu.cpp,int g_iaPracInfoMaxOptions[6],,24 bytes at 0x00347EE0
+PM_Rgb,XMen3/SOURCE/Gamecode/Panel.cpp,_PM_RGB PM_Rgb[7],,"7 instead of 3: UpdateSuperBar reads elements 3 to 5, InitPlayer1SuperBars and Update_Super_Numbers 6; panel_sprites follows at 0x00237E40"
+GameTimer_Pause_f,XMen3/SOURCE/Gamecode/Panel.cpp,volatile int GameTimer_Pause_f,,"a store into it is never moved into the call that follows (0x001ED8A8, 0x00136B70): see config/accepted.csv"
+gpChunkHoldsDataTbl,XMen3/SOURCE/Gamecode/Chunk_Container.cpp,bool gpChunkHoldsDataTbl[28],,28 entries up to 0x0022CFC8; ChunkContainer::Initialise counts to 28 (0x0011E7C0)
+g_Single_Seq,XMen3/SOURCE/Gamecode/AI.cpp,my_Sequence_Container g_Single_Seq[102],,102 in place of 99: it ends at iWrap (0x0022A0F0). The new ones are entries 5 to 7
+g_Gen_Seq,XMen3/SOURCE/Gamecode/AI.cpp,my_Sequence_Container g_Gen_Seq[2][102],,102 in place of 99: it ends at g_Diff_Global (0x002E9518)
+g_Cam_Ref_Lookup,XMen3/SOURCE/Gamecode/INTRO.cpp,int g_Cam_Ref_Lookup[8],,"0x002346C8. 8 numbers; the next word, 0x002346E8, is a static of GameIntroduction that is loaded by its own address (0x00137020)"
+in_game_text,XMen3/SOURCE/Gamecode/Gametext.cpp,char *in_game_text[9],,"0x00233750. The tenth text, ""Ready"", is gone: a zero follows (0x00233774), and then g_sPracOptionsTextIdx. GameIntroduction prints it (0x00137038)"
+opt_disp_name,XMen3/SOURCE/Gamecode/fe_draw.cpp,int opt_disp_name[9],,the nine costumes at 0x00270ED8; nine words of zero follow
+FX_DARKPHO_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,_CHARACTER_FX_FILE FX_DARKPHO_FileList[9],,9 instead of 10: FX_FORGE_FileList stands at 0x0026DDE0
+FX_PHOENIX_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,_CHARACTER_FX_FILE FX_PHOENIX_FileList[9],,9 instead of 10: FX_PSYLOCK_FileList stands at 0x0026DFA0
+BarParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,_ARENA_PARTICLE_INFO BarParticleEffectLookup[14],,"14 instead of 1, 504 bytes at 0x0026F148"
+g_nBeamTextures,XMen3/SOURCE/Gamecode/XMenBeamTextures.cpp,int g_nBeamTextures[10],,"10 instead of 9, 40 bytes at 0x0026F340"
+hair_pos,Paradox/ClothHair/BonedAnim.cpp,VU_VECTOR hair_pos[2][14],,"14 bones instead of 10: 448 bytes at 0x0038EC20, hair_vel follows. VU_VECTOR: as pxVec4f the compiler folds [object_number - 1] into the address, and the original doesn't"
+hair_vel,Paradox/ClothHair/BonedAnim.cpp,VU_VECTOR hair_vel[2][14],,see hair_pos
+font_small,PS2/Renderer/ps2_3dfont.cpp,unsigned char font_small[128],,128 instead of 256: font_small_accents follows at 0x0026B310
+font_large,PS2/Renderer/ps2_3dfont.cpp,unsigned char font_large[128],,128 instead of 256: font_large_signs follows at 0x0026B438
+gModelTypeStart,PS2/Renderer/Character/ps2Setup.cpp,int gModelTypeStart[6],,6 instead of 7: 24 bytes at 0x0026BAE0
+ambient,PS2/Renderer/Character/ps2render.cpp,VU_VECTOR ambient,,"the compiler keeps it in changing registers of vector unit 0 (`lqc2`, `sqc2`): src/PS2/Maths/ps2vector.h"
+ambient2,PS2/Renderer/Character/ps2render.cpp,VU_VECTOR ambient2,,"the compiler keeps it in changing registers of vector unit 0 (`lqc2`, `sqc2`): src/PS2/Maths/ps2vector.h"
+colour_to_fast_int,PS2/Renderer/Character/ps2render.cpp,VU_VECTOR colour_to_fast_int,,"the compiler keeps it in changing registers of vector unit 0 (`lqc2`, `sqc2`): src/PS2/Maths/ps2vector.h"
+ps2light_pos,PS2/Renderer/Character/ps2render.cpp,VU_VECTOR ps2light_pos[32][3],,"three lights for each of 32 objects instead of 16: the four tables stand 1,536 and 384 bytes apart from 0x004BFA80 on"
+ps2light_rgb,PS2/Renderer/Character/ps2render.cpp,VU_VECTOR ps2light_rgb[32][3],,"three lights for each of 32 objects instead of 16: the four tables stand 1,536 and 384 bytes apart from 0x004BFA80 on"
+ps2light_falloff_start,PS2/Renderer/Character/ps2render.cpp,float ps2light_falloff_start[32][3],,"three lights for each of 32 objects instead of 16: the four tables stand 1,536 and 384 bytes apart from 0x004BFA80 on"
+ps2light_falloff_end,PS2/Renderer/Character/ps2render.cpp,float ps2light_falloff_end[32][3],,"three lights for each of 32 objects instead of 16: the four tables stand 1,536 and 384 bytes apart from 0x004BFA80 on"
+normal_light_vecs,PS2/Renderer/Character/ps2render.cpp,VU_VECTOR normal_light_vecs[4],,"the compiler keeps it in changing registers of vector unit 0 (`lqc2`, `sqc2`): src/PS2/Maths/ps2vector.h"
+ambient_fast_int,PS2/Renderer/Character/ps2render.cpp,VU_VECTOR ambient_fast_int,,"the compiler keeps it in changing registers of vector unit 0 (`lqc2`, `sqc2`): src/PS2/Maths/ps2vector.h"
+shadow_delta,PS2/Renderer/Character/ps2render.cpp,VU_VECTOR shadow_delta,,"the compiler keeps it in changing registers of vector unit 0 (`lqc2`, `sqc2`): src/PS2/Maths/ps2vector.h"
+cpPanel_Char_Names,XMen3/SOURCE/Gamecode/Panel.cpp,char *cpPanel_Char_Names[25],XMen3/SOURCE/Gamecode/ingame_text.cpp,"0x00234648 stands behind cpMiss_Controller1_Msg, and its 25 addresses are those of the texts of InGame_Text (0x002939B8 to 0x00293AD0), so one file has both. The constants of Panel.cpp have no such text"

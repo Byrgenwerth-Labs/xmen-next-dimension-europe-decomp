@@ -1,0 +1,4 @@
+function,form,text,evidence
+menu_func,empty,1,"an example: 0x1F4204. The source has two such places"
+stor_func,return,1,"an example: 0x1F4A74"
+navi_character_list,return,2,"an example: 0x1F8F38, 0x1F905C. The source has two, one without a comment"

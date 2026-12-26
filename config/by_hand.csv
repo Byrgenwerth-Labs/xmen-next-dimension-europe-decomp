@@ -1,0 +1,5 @@
+form,class,name,evidence
+constructor,PhysicsGroupArray,,"the class of the American build declares both; they are empty there, and the function that constructs the objects of GameInit.cpp (0x00130398) is identical with them"
+constructor,ARENA_LIGHT_DEFS,,"the American build has both as functions of their own; here they stand inline in the function that constructs gArena_Light_Defs (0x001B3170), which is identical with them"
+constructor,ModelTexInfo,,"the constructor of TextureSortInfo (0x001986D8) sets both numbers of each of its 28,250 elements to 0xFFFF before its own first statement"
+constructor,MODEL_STRUCT,,"the static constructor of pxAnimate.cpp (0x001883D0) counts a guard up (0x002B7158, __snmodel_info) and then goes through 40 elements without doing anything (0x00188400 to 0x00188420): model_info[40], whose class has a constructor that sets nothing. Identical with it; without it the file has no such function at all"

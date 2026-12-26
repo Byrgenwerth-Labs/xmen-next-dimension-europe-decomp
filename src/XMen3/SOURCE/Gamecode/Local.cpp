@@ -1,0 +1,94 @@
+// Local.cpp -- the settings of a game that starts without the front end
+
+#include "types.h"
+#include "functions.h"
+#include "globals.h"
+#include "library.h"
+#include "../../../Paradox/PxDebug.h"
+#include "sixty.h"
+#include "header_inline.h"
+
+/*
+================
+Local_Set_Flags
+
+Set_Flags calls this at its end. The last line switches the front end on
+================
+*/
+void Local_Set_Flags()
+{
+    G_Flags2.panel = 1;
+    G_Flags2.eric = 0;
+    G_Flags2.pad_info = 0;
+
+    g_Danger_Transition_f = 1;
+
+    no_intro_f = 0;
+    no_kill_f = 0;
+    fast_to_kills_f = 0;
+
+    G_Message_Level = -1;
+    frontend_f = 1;
+}
+
+/*
+================
+Local_Select_Arena_and_Characters
+
+Magneto against Blob in Egypt. The characters are the objects 1 and 2; four objects are reset, and object 0 is shown
+================
+*/
+void Local_Select_Arena_and_Characters()
+{
+    int i = 1;
+
+    G_Objects[i].character_type = 9;        // Magneto
+    i++;
+
+    G_Objects[i].character_type = 23;       // Blob
+    i++;
+
+    // i is 3 here, so nothing is done
+    while (i < 2)
+    {
+        G_Objects[i].character_type = -1;
+        i++;
+    }
+
+    i = 1;
+    G_Objects[i].hide_chain_f = 0;
+    G_Objects[i].character_sub_type = 7;
+    i++;
+    G_Objects[i].hide_chain_f = 0;
+    G_Objects[i].character_sub_type = 7;
+    i++;
+    G_Objects[i].hide_chain_f = 0;
+    G_Objects[i].character_sub_type = 0;
+    i++;
+    G_Objects[i].hide_chain_f = 0;
+    G_Objects[i].character_sub_type = 0;
+    i++;
+
+    G_Objects[1].difficulty = 0;
+    G_Objects[2].difficulty = 0;
+    G_Objects[3].difficulty = 0;
+    G_Objects[4].difficulty = 0;
+
+    Background_Number = 11;     // Egypt, Apocalypse's tomb
+
+    Background_Sub_Number = 0;
+
+    Visibility_Sub_Number = Background_Sub_Number;
+
+    G_Objects[0].hidden_f = 0;
+
+    i = 1;
+    G_Objects[i].hidden_f = G_Objects[i].dead_f = 0;
+    i++;
+    G_Objects[i].hidden_f = G_Objects[i].dead_f = 0;
+    i++;
+    G_Objects[i].hidden_f = G_Objects[i].dead_f = 0;
+    i++;
+    G_Objects[i].hidden_f = G_Objects[i].dead_f = 0;
+    i++;
+}

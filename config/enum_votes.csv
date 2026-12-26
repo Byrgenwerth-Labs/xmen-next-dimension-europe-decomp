@@ -1,0 +1,2265 @@
+enumeration,constant,american,here,votes,who
+ANIM_ENUM,SHARED_A00_BIS_ANIM,2,2,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_BLO_ANIM,3,3,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_CYC_ANIM,4,4,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_FOR_ANIM,5,5,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_GAM_ANIM,6,6,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_HAV_ANIM,7,7,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_JUG_ANIM,8,8,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_LAD_ANIM,9,9,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_MAG_ANIM,10,10,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_MYS_ANIM,11,11,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_NIG_ANIM,12,12,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_PHO_ANIM,13,13,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_PSA_ANIM,14,14,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_PSB_ANIM,15,15,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_PYR_ANIM,16,16,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_ROG_ANIM,17,17,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_SAB_ANIM,18,18,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_SEA_ANIM,19,19,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_SEB_ANIM,20,20,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_STO_ANIM,21,21,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_TOA_ANIM,22,22,3.0,default_position_anims
+ANIM_ENUM,SHARED_A00_WOL_ANIM,23,23,3.0,default_position_anims
+ANIM_ENUM,SHARED_SA00_END_ANIM,27,29,0.6,Death_Reaction SharedEndAnimControl
+ANIM_ENUM,SHARED_SA03_END_ANIM,30,32,0.3,Death_Reaction
+ANIM_ENUM,SHARED_SA10_LOS_ANIM,31,33,0.3,RoundDrawTimerSequence
+ANIM_ENUM,SHARED_SA10_LOS_ANIM,31,34,0.3,RoundEndTimerSequence
+ANIM_ENUM,SHARED_SA10_LOS_ANIM,31,35,0.3,RoundDrawTimerSequence
+ANIM_ENUM,SHARED_SA11_LOS_ANIM,32,34,0.3,RoundDrawTimerSequence
+ANIM_ENUM,SHARED_SA11_LOS_ANIM,32,36,0.3,RoundEndTimerSequence
+ANIM_ENUM,SHARED_SA20_THW_ANIM,33,39,0.3,check_throw
+ANIM_ENUM,SHARED_SA40_WAL_ANIM,35,41,75.3,check_wall_animation Init_moves_to_anims
+ANIM_ENUM,SHARED_SA41_WAL_ANIM,36,42,0.3,check_wall_animation
+ANIM_ENUM,SHARED_SA60_BAS_ANIM,38,44,3.0,check_shared
+ANIM_ENUM,SHARED_SA80_EOR_ANIM,41,48,0.3,SharedEndAnimControl
+ANIM_ENUM,SHARED_SA90_AIR_ANIM,42,48,3.6,IsTransitionActive Control check_jump
+ANIM_ENUM,SHARED_SAA0_SLD_ANIM,43,49,4.0,IsCharacterInAnIdleAnimation upd_anim2
+ANIM_ENUM,SHARED_SAA0_SLD_ANIM,43,41,0.3,SharedEndAnimControl
+ANIM_ENUM,SHARED_SAB0_LIE_ANIM,44,50,0.6,Death_Reaction RoundEndNormalSequence
+ANIM_ENUM,SHARED_SAB0_LIE_ANIM,44,42,0.3,SharedEndAnimControl
+ANIM_ENUM,SHARED_SB00_BNC_ANIM,45,51,8.9,do_hit_reaction init_default_reaction AdjustYOffsets upd_anim2 Find_Active_Events SharedEndAnimControl check_wall_animation
+ANIM_ENUM,SHARED_SB00_BNC_ANIM,45,11,0.3,when_hit
+ANIM_ENUM,SHARED_SB10_BNC_ANIM,46,52,0.9,Control Find_Active_Events check_wall_animation
+ANIM_ENUM,SHARED_SB20_BNC_ANIM,47,53,0.6,Find_Active_Events check_wall_animation
+ANIM_ENUM,SHARED_SB21_BNC_ANIM,48,54,3.6,init_default_reaction SharedEndAnimControl check_wall_animation
+ANIM_ENUM,SHARED_SB30_BNC_ANIM,49,55,0.3,SharedEndAnimControl
+ANIM_ENUM,SHARED_SB40_GUP_ANIM,50,57,78.3,init_default_reaction SharedEndAnimControl Init_moves_to_anims
+ANIM_ENUM,SHARED_SB50_GUP_ANIM,51,58,0.3,Find_Active_Events
+ANIM_ENUM,SHARED_SB51_GUP_ANIM,52,59,0.3,Find_Active_Events
+ANIM_ENUM,SHARED_SB60_GUP_ANIM,53,60,3.6,init_default_reaction Find_Active_Events SharedEndAnimControl
+ANIM_ENUM,SHARED_SB61_GUP_ANIM,54,61,0.6,Do_Ceiling_Collision Find_Active_Events
+ANIM_ENUM,SHARED_SC00_FLT_ANIM,55,62,7.3,init_default_reaction AdjustYOffsets when_hit upd_anim2
+ANIM_ENUM,SHARED_SC10_FLT_ANIM,56,63,3.0,upd_anim2
+ANIM_ENUM,SHARED_SC20_FLT_ANIM,57,65,3.0,upd_anim2
+ANIM_ENUM,SHARED_SC30_FLT_ANIM,58,66,3.0,upd_anim2
+ANIM_ENUM,SHARED_SC42_FLT_ANIM,59,67,3.0,upd_anim2
+ANIM_ENUM,SHARED_SC50_FLT_ANIM,60,68,3.0,upd_anim2
+ANIM_ENUM,SHARED_SC52_FLT_ANIM,61,69,3.0,upd_anim2
+ANIM_ENUM,SHARED_SC54_FLT_ANIM,62,70,3.0,upd_anim2
+ANIM_ENUM,SHARED_SC56_FLT_ANIM,63,71,3.0,upd_anim2
+ANIM_ENUM,SHARED_SC62_FLT_ANIM,64,72,3.0,upd_anim2
+ANIM_ENUM,SHARED_SD00_FKN_ANIM,65,73,3.0,upd_anim2
+ANIM_ENUM,SHARED_SD10_FKN_ANIM,66,74,3.0,upd_anim2
+ANIM_ENUM,SHARED_SD30_FKN_ANIM,67,75,3.0,upd_anim2
+ANIM_ENUM,SHARED_SD31_FKN_ANIM,68,76,3.0,upd_anim2
+ANIM_ENUM,SHARED_SD32_FKN_ANIM,69,77,3.0,upd_anim2
+ANIM_ENUM,SHARED_SD33_FKN_ANIM,70,78,3.0,upd_anim2
+ANIM_ENUM,SHARED_SD50_FKN_ANIM,71,79,3.0,upd_anim2
+ANIM_ENUM,SHARED_SE10_FBS_ANIM,72,80,3.0,upd_anim2
+ANIM_ENUM,SHARED_SF00_FML_ANIM,73,81,3.0,upd_anim2
+ANIM_ENUM,SHARED_SF10_FML_ANIM,74,82,3.0,upd_anim2
+ANIM_ENUM,SHARED_SG00_SST_ANIM,75,83,3.0,g_Nig4_Anim_Lookup
+ANIM_ENUM,SHARED_SG30_SST_ANIM,82,90,6.0,g_pStun_Types g_Nig4_Anim_Lookup
+ANIM_ENUM,SHARED_SG31_SST_ANIM,83,91,3.0,g_pStun_Types
+ANIM_ENUM,SHARED_SG32_SST_ANIM,84,92,3.0,g_pStun_Types
+ANIM_ENUM,SHARED_SG33_SST_ANIM,85,93,6.0,g_pStun_Types g_Nig4_Anim_Lookup
+ANIM_ENUM,SHARED_SG33_SST_ANIM,85,90,0.2,g_pStun_Types
+ANIM_ENUM,SHARED_SG40_SST_ANIM,86,94,3.0,g_pStun_Types
+ANIM_ENUM,SHARED_SG40_SST_ANIM,86,91,0.2,g_pStun_Types
+ANIM_ENUM,SHARED_SG41_SST_ANIM,87,95,3.0,g_pStun_Types
+ANIM_ENUM,SHARED_SG41_SST_ANIM,87,92,0.2,g_pStun_Types
+ANIM_ENUM,SHARED_SG42_SST_ANIM,88,96,3.0,g_pStun_Types
+ANIM_ENUM,SHARED_SG42_SST_ANIM,88,93,0.2,g_pStun_Types
+ANIM_ENUM,SHARED_SG50_SST_ANIM,89,97,3.0,Update_Nightcrawler_Level_4_Super
+ANIM_ENUM,SHARED_SG60_SST_ANIM,93,102,3.0,g_pStun_Types
+ANIM_ENUM,SHARED_SG60_SST_ANIM,93,94,0.2,g_pStun_Types
+ANIM_ENUM,SHARED_SG61_SST_ANIM,94,103,3.0,g_pStun_Types
+ANIM_ENUM,SHARED_SG61_SST_ANIM,94,95,0.2,g_pStun_Types
+ANIM_ENUM,SHARED_SI10_STP_ANIM,105,115,3.0,upd_anim2
+ANIM_ENUM,SHARED_SI11_STP_ANIM,106,116,3.0,upd_anim2
+ANIM_ENUM,SHARED_SJ40_NEW_ANIM,111,122,3.0,upd_anim2
+ANIM_ENUM,SHARED_SJ41_NEW_ANIM,112,123,3.0,upd_anim2
+ANIM_ENUM,SHARED_SJ42_NEW_ANIM,113,124,3.0,upd_anim2
+ANIM_ENUM,SHARED_SJ43_NEW_ANIM,114,125,3.0,upd_anim2
+ANIM_ENUM,SHARED_SJ50_NEW_ANIM,115,126,3.0,g_pStun_Types
+ANIM_ENUM,SHARED_SJ50_NEW_ANIM,115,96,0.2,g_pStun_Types
+ANIM_ENUM,SHARED_SJ60_NEW_ANIM,116,127,3.0,g_pStun_Types
+ANIM_ENUM,SHARED_SJ60_NEW_ANIM,116,102,0.2,g_pStun_Types
+ANIM_ENUM,SHARED_SJ70_NEW_ANIM,117,128,3.0,upd_anim2
+ANIM_ENUM,SHARED_SL00_CNT_ANIM,120,132,12.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL00_CNT_ANIM,120,468,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL10_CNT_ANIM,122,134,15.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL20_CNT_ANIM,124,136,18.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL30_CNT_ANIM,126,138,21.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL30_CNT_ANIM,126,2713,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL40_CNT_ANIM,128,140,12.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL40_CNT_ANIM,128,2560,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL50_CNT_ANIM,130,142,9.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL60_CNT_ANIM,132,144,15.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL70_CNT_ANIM,134,146,3.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL80_CNT_ANIM,136,148,9.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL90_CNT_ANIM,138,700,3.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SL90_CNT_ANIM,138,2831,3.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SLA0_CNT_ANIM,140,152,3.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SLA0_CNT_ANIM,140,2862,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_SLB0_CNT_ANIM,142,154,3.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SLD0_CNT_ANIM,146,158,9.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_SM31_SEQ_ANIM,155,50,0.3,SharedEndAnimControl
+ANIM_ENUM,SHARED_SN00_WAL_ANIM,170,163,3.0,do_hit_reaction
+ANIM_ENUM,SHARED_SN10_WAL_ANIM,171,164,0.3,check_wall_animation
+ANIM_ENUM,SHARED_SN11_WAL_ANIM,172,165,1.6,upd_anim2 Control Do_Ceiling_Collision
+ANIM_ENUM,SHARED_ZOLD_001_ANIM,174,167,77.9,AdjustYOffsets upd_anim2 Death_Reaction RoundEndNormalSequence SharedEndAnimControl Init_moves_to_anims
+ANIM_ENUM,SHARED_ZOLD_001_ANIM,174,2213,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_ZOLD_001_ANIM,174,3050,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_ZOLD_002_ANIM,175,168,1.0,AdjustYOffsets
+ANIM_ENUM,SHARED_ZOLD_002_ANIM,175,51,0.3,SharedAnimControl
+ANIM_ENUM,SHARED_ZOLD_003_ANIM,176,169,3.0,check_shared
+ANIM_ENUM,SHARED_ZOLD_004_ANIM,177,170,3.0,start_canned_animation
+ANIM_ENUM,SHARED_ZOLD_005_ANIM,178,171,4.0,start_canned_animation upd_anim2
+ANIM_ENUM,SHARED_ZOLD_006_ANIM,179,172,1.0,upd_anim2
+ANIM_ENUM,SHARED_ZOLD_007_ANIM,180,173,76.0,AdjustYOffsets Init_moves_to_anims
+ANIM_ENUM,SHARED_ZOLD_007_ANIM,180,41,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_ZOLD_007_ANIM,180,136,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_ZOLD_007_ANIM,180,3058,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_ZOLD_007_ANIM,180,3228,0.3,Init_moves_to_anims
+ANIM_ENUM,SHARED_ZOLD_008_ANIM,181,174,75.0,Init_moves_to_anims
+ANIM_ENUM,SHARED_ZOLD_008_ANIM,181,2713,0.3,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_A00_STND_ANIM,185,178,27.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_A10_CRCH_ANIM,189,182,4.7,do_hit_reaction Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_A80_SRUN_ANIM,203,195,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_B00_SRCF_ANIM,206,196,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_B10_SRCF_ANIM,207,197,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_B20_SRCF_ANIM,208,198,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_B30_SRCF_ANIM,209,199,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_B40_SRCB_ANIM,210,200,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_B50_SRCL_ANIM,211,201,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_B60_SRCL_ANIM,212,202,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_B70_SRCL_ANIM,213,203,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_B80_SRCR_ANIM,214,204,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_C00_CRCF_ANIM,215,205,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_C10_CRCF_ANIM,216,206,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_C20_CRCL_ANIM,217,207,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_C30_CRCL_ANIM,218,208,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_D00_SBLK_ANIM,219,209,12.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_D10_SBLK_ANIM,220,210,12.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_D20_ABLK_ANIM,221,211,12.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_E00_CBLK_ANIM,222,212,24.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_F00_JMPU_ANIM,223,213,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_F10_JMPF_ANIM,224,214,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_F20_JMPB_ANIM,225,215,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_F30_JMPL_ANIM,226,216,5.2,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_J10_GRND_ANIM,277,262,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_M10_SUPR_ANIM,300,281,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_P01_CNTR_ANIM,310,290,3.3,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_P02_CNTR_ANIM,311,291,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_P11_ACNT_ANIM,313,293,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_Q00_TANT_ANIM,317,297,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_Q10_TANT_ANIM,318,298,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_R00_THRW_ANIM,319,299,3.0,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_R01_ATHW_ANIM,320,300,3.3,Init_moves_to_anims
+ANIM_ENUM,CYCLOPS_T00_NTRO_ANIM,331,309,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_A00_STND_ANIM,332,311,27.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_A10_CRCH_ANIM,333,312,5.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_A80_SRUN_ANIM,346,325,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B00_SRCF_ANIM,347,326,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B00_SRCF_ANIM,347,328,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B00_SRCF_ANIM,347,331,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B00_SRCF_ANIM,347,335,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B10_SRCF_ANIM,348,327,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B10_SRCF_ANIM,348,334,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B20_SRCF_ANIM,349,328,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B20_SRCF_ANIM,349,327,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B20_SRCF_ANIM,349,332,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B30_SRCF_ANIM,350,329,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B40_SRCB_ANIM,351,330,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B40_SRCB_ANIM,351,329,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B50_SRCL_ANIM,352,331,15.3,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B50_SRCL_ANIM,352,328,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B50_SRCL_ANIM,352,335,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B60_SRCL_ANIM,353,332,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B60_SRCL_ANIM,353,326,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B60_SRCL_ANIM,353,328,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B60_SRCL_ANIM,353,331,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B60_SRCL_ANIM,353,336,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B70_SRCL_ANIM,354,333,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B70_SRCL_ANIM,354,330,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B80_SRCR_ANIM,355,334,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_B80_SRCR_ANIM,355,333,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_C00_CRCF_ANIM,356,335,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_C10_CRCF_ANIM,357,336,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_C10_CRCF_ANIM,357,335,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_C20_CRCL_ANIM,358,337,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_C20_CRCL_ANIM,358,336,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_C30_CRCL_ANIM,359,338,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,WOLVERI_C30_CRCL_ANIM,359,332,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_D00_SBLK_ANIM,360,339,12.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_D10_SBLK_ANIM,361,340,12.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_D10_SBLK_ANIM,361,429,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_D20_ABLK_ANIM,362,341,12.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_E00_CBLK_ANIM,363,342,24.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_F00_JMPU_ANIM,364,343,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_F10_JMPF_ANIM,365,344,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_F20_JMPB_ANIM,366,345,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_F30_JMPL_ANIM,367,346,5.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_J00_GRND_ANIM,413,391,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_M10_SUPR_ANIM,426,410,4.5,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_M10_SUPR_ANIM,426,339,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_P01_CNTR_ANIM,436,420,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_P02_CNTR_ANIM,437,421,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_P11_ACNT_ANIM,439,423,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_Q00_TANT_ANIM,443,427,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_Q00_TANT_ANIM,443,430,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_Q10_TANT_ANIM,444,428,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_R00_THRW_ANIM,445,429,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_R00_THRW_ANIM,445,410,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_R01_THRW_ANIM,446,430,3.0,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_R01_THRW_ANIM,446,428,0.3,Init_moves_to_anims
+ANIM_ENUM,WOLVERI_T00_NTRO_ANIM,455,439,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_A00_STND_ANIM,456,440,15.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_A10_CRCH_ANIM,459,443,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_A80_SRUN_ANIM,472,456,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_B00_SRCF_ANIM,477,461,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_B10_SRCF_ANIM,478,462,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_B20_SRCF_ANIM,479,463,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_B30_SRCF_ANIM,480,464,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_B40_SRCB_ANIM,481,465,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_B50_SRCL_ANIM,482,466,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_B60_SRCL_ANIM,483,467,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_B70_SRCL_ANIM,484,468,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_B80_SRCR_ANIM,485,469,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_C00_CRCF_ANIM,486,470,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_C10_CRCF_ANIM,487,471,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_C20_CRCL_ANIM,488,472,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_C30_CRCL_ANIM,489,473,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,GAMBIT_D00_SBLK_ANIM,490,474,12.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_D10_SBLK_ANIM,491,475,12.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_D20_ABLK_ANIM,492,476,12.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_E00_CBLK_ANIM,493,477,24.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_F00_JMPU_ANIM,494,478,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_F10_JMPF_ANIM,495,479,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_F20_JMPB_ANIM,496,480,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_F30_JMPL_ANIM,497,481,4.5,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_G01_A0_S_ANIM,500,484,3.0,FXGambit_ProcessDefault
+ANIM_ENUM,GAMBIT_J00_GRND_ANIM,544,523,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_J00_GRND_ANIM,544,443,0.3,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_M00_SUPR_ANIM,568,543,3.0,FX_Check_Gambit_Effects_On_Hit
+ANIM_ENUM,GAMBIT_M30_SUPR_ANIM,574,550,3.0,FXGambit_ProcessDefault
+ANIM_ENUM,GAMBIT_P01_CNTR_ANIM,578,555,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_P01_CNTR_ANIM,578,140,0.3,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_P02_CNTR_ANIM,579,556,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_P02_CNTR_ANIM,579,478,0.3,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_P11_ACNT_ANIM,581,558,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_P11_ACNT_ANIM,581,481,0.3,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_Q10_TANT_ANIM,586,563,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_Q10_TANT_ANIM,586,565,2.9,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_R00_THRW_ANIM,587,564,3.0,Init_moves_to_anims
+ANIM_ENUM,GAMBIT_T00_NTRO_ANIM,594,574,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_A00_STND_ANIM,596,575,15.0,Init_moves_to_anims
+ANIM_ENUM,STORM_A10_CRCH_ANIM,598,577,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_A10_CRCH_ANIM,598,462,0.3,Init_moves_to_anims
+ANIM_ENUM,STORM_A80_SRUN_ANIM,611,590,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_B00_SRCF_ANIM,612,591,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_B10_SRCF_ANIM,613,592,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_B20_SRCF_ANIM,614,593,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_B30_SRCF_ANIM,615,594,6.3,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_B40_SRCB_ANIM,616,595,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_B50_SRCL_ANIM,617,596,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_B60_SRCL_ANIM,618,597,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_B70_SRCL_ANIM,619,598,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_B80_SRCR_ANIM,620,599,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_C00_CRCF_ANIM,621,600,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_C10_CRCF_ANIM,622,601,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_C20_CRCL_ANIM,623,602,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_C30_CRCL_ANIM,624,603,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,STORM_D00_SBLK_ANIM,625,604,12.0,Init_moves_to_anims
+ANIM_ENUM,STORM_D10_SBLK_ANIM,626,605,12.0,Init_moves_to_anims
+ANIM_ENUM,STORM_D10_SBLK_ANIM,626,606,2.3,Init_moves_to_anims
+ANIM_ENUM,STORM_D20_ABLK_ANIM,627,606,12.0,Init_moves_to_anims
+ANIM_ENUM,STORM_E00_CBLK_ANIM,628,607,24.3,Init_moves_to_anims
+ANIM_ENUM,STORM_F00_JMPU_ANIM,629,608,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_F00_JMPU_ANIM,629,469,0.3,Init_moves_to_anims
+ANIM_ENUM,STORM_F10_JMPF_ANIM,630,609,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_F10_JMPF_ANIM,630,57,0.3,Init_moves_to_anims
+ANIM_ENUM,STORM_F20_JMPB_ANIM,631,610,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_F20_JMPB_ANIM,631,136,0.3,Init_moves_to_anims
+ANIM_ENUM,STORM_F30_JMPL_ANIM,632,611,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_J00_GRND_ANIM,673,652,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_P01_CNTR_ANIM,705,681,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_P02_CNTR_ANIM,706,682,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_P11_ACNT_ANIM,708,684,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_Q10_TANT_ANIM,713,689,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_R00_THRW_ANIM,714,690,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_T00_NTRO_ANIM,721,702,3.0,Init_moves_to_anims
+ANIM_ENUM,STORM_T00_NTRO_ANIM,721,456,0.3,Init_moves_to_anims
+ANIM_ENUM,BEAST_A00_STND_ANIM,722,703,27.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_A00_STND_ANIM,722,742,0.3,Init_moves_to_anims
+ANIM_ENUM,BEAST_A10_CRCH_ANIM,724,705,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_A80_SRUN_ANIM,738,718,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_B00_SRCF_ANIM,747,727,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_B10_SRCF_ANIM,748,728,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_B20_SRCF_ANIM,749,729,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_B30_SRCF_ANIM,750,730,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_B40_SRCB_ANIM,751,731,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_B50_SRCL_ANIM,752,732,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_B50_SRCL_ANIM,752,173,0.3,Init_moves_to_anims
+ANIM_ENUM,BEAST_B60_SRCL_ANIM,753,733,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_B70_SRCL_ANIM,754,734,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_B80_SRCR_ANIM,755,735,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_C00_CRCF_ANIM,756,736,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_C00_CRCF_ANIM,756,174,0.3,Init_moves_to_anims
+ANIM_ENUM,BEAST_C10_CRCF_ANIM,757,737,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_C20_CRCL_ANIM,758,738,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_C30_CRCL_ANIM,759,739,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BEAST_D00_SBLK_ANIM,760,740,12.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_D10_SBLK_ANIM,761,741,12.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_D20_ABLK_ANIM,762,742,12.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_E00_CBLK_ANIM,763,743,24.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_F00_JMPU_ANIM,764,744,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_F00_JMPU_ANIM,764,57,0.3,Init_moves_to_anims
+ANIM_ENUM,BEAST_F10_JMPF_ANIM,765,745,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_F20_JMPB_ANIM,766,746,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_F30_JMPL_ANIM,767,747,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_J00_GRND_ANIM,810,790,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_J10_GRND_ANIM,811,791,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_M10_SUPR_ANIM,841,819,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_P01_CNTR_ANIM,856,834,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_P02_CNTR_ANIM,857,835,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_P02_CNTR_ANIM,857,837,2.3,Init_moves_to_anims
+ANIM_ENUM,BEAST_P11_ACNT_ANIM,859,837,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_Q00_TANT_ANIM,863,841,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_Q10_TANT_ANIM,864,842,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_R00_THRW_ANIM,865,843,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_R01_ATHW_ANIM,866,844,3.0,Init_moves_to_anims
+ANIM_ENUM,BEAST_T00_NTRO_ANIM,877,855,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_A00_STND_ANIM,878,856,15.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_A10_CRCH_ANIM,881,859,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_A80_SRUN_ANIM,894,872,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_B00_SRCF_ANIM,895,873,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_B10_SRCF_ANIM,896,874,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_B20_SRCF_ANIM,897,875,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_B30_SRCF_ANIM,898,876,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_B40_SRCB_ANIM,899,877,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_B50_SRCL_ANIM,900,878,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_B60_SRCL_ANIM,901,879,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_B70_SRCL_ANIM,902,880,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_B80_SRCR_ANIM,903,881,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_C00_CRCF_ANIM,904,882,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_C10_CRCF_ANIM,905,883,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_C20_CRCL_ANIM,906,884,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_C30_CRCL_ANIM,907,885,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_D00_SBLK_ANIM,908,886,12.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_D10_SBLK_ANIM,909,887,12.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_D20_ABLK_ANIM,910,888,12.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_E00_CBLK_ANIM,911,889,26.9,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PHOENIX_F00_JMPU_ANIM,912,890,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_F10_JMPF_ANIM,913,891,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_F10_JMPF_ANIM,913,890,2.7,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_F20_JMPB_ANIM,914,892,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_F30_JMPL_ANIM,915,893,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_J00_GRND_ANIM,967,945,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_M10_SUPR_ANIM,983,960,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_P01_CNTR_ANIM,1001,978,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_P02_CNTR_ANIM,1002,979,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_P11_ACNT_ANIM,1004,981,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_Q10_TANT_ANIM,1009,986,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_R00_THRW_ANIM,1010,987,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_R01_ATHW_ANIM,1011,988,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_S00_INTR_ANIM,1020,997,0.3,check_throw
+ANIM_ENUM,PHOENIX_SL90_CNT_ANIM,1022,999,3.0,Init_moves_to_anims
+ANIM_ENUM,PHOENIX_T00_NTRO_ANIM,1024,1001,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_A00_STND_ANIM,1025,1002,15.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_A10_CRCH_ANIM,1027,1004,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_A80_SRUN_ANIM,1040,1017,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_B00_SRCF_ANIM,1046,1023,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_B10_SRCF_ANIM,1047,1024,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_B20_SRCF_ANIM,1048,1025,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_B30_SRCF_ANIM,1049,1026,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_B40_SRCB_ANIM,1050,1027,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_B50_SRCL_ANIM,1051,1028,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_B60_SRCL_ANIM,1052,1029,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_B70_SRCL_ANIM,1053,1030,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_B80_SRCR_ANIM,1054,1031,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_C00_CRCF_ANIM,1055,1032,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_C10_CRCF_ANIM,1056,1033,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_C20_CRCL_ANIM,1057,1034,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_C30_CRCL_ANIM,1058,1035,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,TOAD_D00_SBLK_ANIM,1059,1036,12.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_D10_SBLK_ANIM,1060,1037,12.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_D20_ABLK_ANIM,1061,1038,12.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_E00_CBLK_ANIM,1062,1039,24.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_F00_JMPU_ANIM,1063,1040,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_F10_JMPF_ANIM,1064,1041,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_F20_JMPB_ANIM,1065,1042,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_F30_JMPL_ANIM,1066,1043,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_J00_GRND_ANIM,1113,1090,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_P01_CNTR_ANIM,1154,1129,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_P02_CNTR_ANIM,1155,1130,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_P11_ACNT_ANIM,1157,1132,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_P11_ACNT_ANIM,1157,1040,0.3,Init_moves_to_anims
+ANIM_ENUM,TOAD_Q10_TANT_ANIM,1162,1137,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_R00_THRW_ANIM,1163,1138,3.0,Init_moves_to_anims
+ANIM_ENUM,TOAD_T00_NTRO_ANIM,1172,1150,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_A00_STND_ANIM,1173,1151,15.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_A10_CRCH_ANIM,1176,1154,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_A80_SRUN_ANIM,1190,1167,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_B00_SRCF_ANIM,1191,1168,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_B10_SRCF_ANIM,1192,1169,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_B20_SRCF_ANIM,1193,1170,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_B30_SRCF_ANIM,1194,1171,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_B40_SRCB_ANIM,1195,1172,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_B50_SRCL_ANIM,1196,1173,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_B60_SRCL_ANIM,1197,1174,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_B70_SRCL_ANIM,1198,1175,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_B80_SRCR_ANIM,1199,1176,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_C00_CRCF_ANIM,1200,1177,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_C10_CRCF_ANIM,1201,1178,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_C20_CRCL_ANIM,1202,1179,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_C30_CRCL_ANIM,1203,1180,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_D00_SBLK_ANIM,1204,1181,12.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_D00_SBLK_ANIM,1204,1182,2.6,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_D10_SBLK_ANIM,1205,1182,12.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_D20_ABLK_ANIM,1206,1183,12.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_E00_CBLK_ANIM,1207,1184,24.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_F00_JMPU_ANIM,1208,1185,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_F10_JMPF_ANIM,1209,1186,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_F20_JMPB_ANIM,1210,1187,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_F30_JMPL_ANIM,1211,1188,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_J00_GRND_ANIM,1262,1234,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_P01_CNTR_ANIM,1297,1273,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_P02_CNTR_ANIM,1298,1274,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_P11_ACNT_ANIM,1300,1276,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_Q10_TANT_ANIM,1305,1281,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_R00_THRW_ANIM,1306,1282,3.0,Init_moves_to_anims
+ANIM_ENUM,MYSTIQU_T00_NTRO_ANIM,1313,1292,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_A00_STND_ANIM,1314,1293,15.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_A10_CRCH_ANIM,1317,1296,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_A80_SRUN_ANIM,1331,1309,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_B00_SRCF_ANIM,1332,1310,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_B10_SRCF_ANIM,1333,1311,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_B20_SRCF_ANIM,1334,1312,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_B30_SRCF_ANIM,1335,1313,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_B40_SRCB_ANIM,1336,1314,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_B50_SRCL_ANIM,1337,1315,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_B60_SRCL_ANIM,1338,1316,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_B70_SRCL_ANIM,1339,1317,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_B80_SRCR_ANIM,1340,1318,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_C00_CRCF_ANIM,1341,1319,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_C10_CRCF_ANIM,1342,1320,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_C20_CRCL_ANIM,1343,1321,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_C30_CRCL_ANIM,1344,1322,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SABRETO_D00_SBLK_ANIM,1345,1323,12.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_D10_SBLK_ANIM,1346,1324,12.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_D20_ABLK_ANIM,1347,1325,12.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_E00_CBLK_ANIM,1348,1326,24.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_F00_JMPU_ANIM,1349,1327,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_F10_JMPF_ANIM,1350,1328,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_F10_JMPF_ANIM,1350,1327,0.3,Init_moves_to_anims
+ANIM_ENUM,SABRETO_F20_JMPB_ANIM,1351,1329,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_F30_JMPL_ANIM,1352,1330,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_F30_JMPL_ANIM,1352,1329,0.3,Init_moves_to_anims
+ANIM_ENUM,SABRETO_J00_GRND_ANIM,1395,1373,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_P01_CNTR_ANIM,1436,1418,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_P02_CNTR_ANIM,1437,1419,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_P11_ACNT_ANIM,1439,1421,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_Q10_TANT_ANIM,1445,1427,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_R00_THRW_ANIM,1446,1428,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_R01_ATHW_ANIM,1447,1429,3.0,Init_moves_to_anims
+ANIM_ENUM,SABRETO_T00_NTRO_ANIM,1456,1438,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_A00_STND_ANIM,1457,1439,15.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_A10_CRCH_ANIM,1459,1441,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_A80_SRUN_ANIM,1472,1454,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_B00_SRCF_ANIM,1473,1455,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_B10_SRCF_ANIM,1474,1456,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_B20_SRCF_ANIM,1475,1457,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_B30_SRCF_ANIM,1476,1458,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_B40_SRCB_ANIM,1477,1459,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_B50_SRCL_ANIM,1478,1460,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_B60_SRCL_ANIM,1479,1461,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_B70_SRCL_ANIM,1480,1462,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_B80_SRCR_ANIM,1481,1463,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_C00_CRCF_ANIM,1482,1464,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_C10_CRCF_ANIM,1483,1465,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_C20_CRCL_ANIM,1484,1466,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_C30_CRCL_ANIM,1485,1467,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,MAGNETO_D00_SBLK_ANIM,1486,1468,12.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_D10_SBLK_ANIM,1487,1469,12.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_D20_ABLK_ANIM,1488,1470,12.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_E00_CBLK_ANIM,1489,1471,24.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_F00_JMPU_ANIM,1490,1472,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_F10_JMPF_ANIM,1491,1473,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_F20_JMPB_ANIM,1492,1474,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_F30_JMPL_ANIM,1493,1475,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_J00_GRND_ANIM,1536,1518,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_P01_CNTR_ANIM,1562,1543,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_P02_CNTR_ANIM,1563,1544,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_P11_ACNT_ANIM,1565,1546,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_Q10_TANT_ANIM,1570,1551,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_R00_THRW_ANIM,1571,1552,3.0,Init_moves_to_anims
+ANIM_ENUM,MAGNETO_T00_NTRO_ANIM,1578,1562,6.0,Init_moves_to_anims MagnetoAnimControl
+ANIM_ENUM,NIGHTCR_A00_STND_ANIM,1579,1563,15.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_A10_CRCH_ANIM,1580,1564,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_A80_SRUN_ANIM,1593,1577,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_B00_SRCF_ANIM,1594,1578,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_B10_SRCF_ANIM,1595,1579,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_B20_SRCF_ANIM,1596,1580,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_B30_SRCF_ANIM,1597,1581,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_B40_SRCB_ANIM,1598,1582,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_B50_SRCL_ANIM,1599,1583,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_B60_SRCL_ANIM,1600,1584,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_B70_SRCL_ANIM,1601,1585,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_B80_SRCR_ANIM,1602,1586,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_C00_CRCF_ANIM,1603,1587,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_C10_CRCF_ANIM,1604,1588,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_C20_CRCL_ANIM,1605,1589,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_C30_CRCL_ANIM,1606,1590,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_D00_SBLK_ANIM,1607,1591,12.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_D10_SBLK_ANIM,1608,1592,12.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_D20_ABLK_ANIM,1609,1593,12.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_E00_CBLK_ANIM,1610,1594,24.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_F00_JMPU_ANIM,1611,1595,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_F10_JMPF_ANIM,1612,1596,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_F20_JMPB_ANIM,1613,1597,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_F30_JMPL_ANIM,1614,1598,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_J00_GRND_ANIM,1649,1633,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_L00_SPCL_ANIM,1653,1637,0.3,NightCrAnimControl
+ANIM_ENUM,NIGHTCR_L01_SPCL_ANIM,1654,1638,3.0,NightCrAnimControl
+ANIM_ENUM,NIGHTCR_L01_SPCL_ANIM,1654,10,0.3,NightCrAnimControl
+ANIM_ENUM,NIGHTCR_L10_SPCL_ANIM,1655,1639,3.3,NightCrAnimControl
+ANIM_ENUM,NIGHTCR_L11_SPCL_ANIM,1656,1640,3.3,NightCrAnimControl
+ANIM_ENUM,NIGHTCR_L20_SPCL_ANIM,1657,1641,3.3,Start_Nightcrawler_Level_4_Super Nightcrawler_Bamf
+ANIM_ENUM,NIGHTCR_M32_SUPR_ANIM,1674,1658,6.0,NightCrEndAnimControl Start_Nightcrawler_Level_4_Super
+ANIM_ENUM,NIGHTCR_M33_SUPR_ANIM,1675,1659,3.0,NightCrEndAnimControl
+ANIM_ENUM,NIGHTCR_P01_CNTR_ANIM,1678,1662,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_P02_CNTR_ANIM,1679,1663,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_P11_ACNT_ANIM,1681,1665,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_Q10_TANT_ANIM,1686,1670,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_R00_THRW_ANIM,1687,1671,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_R01_ATHW_ANIM,1688,1672,3.0,Init_moves_to_anims
+ANIM_ENUM,NIGHTCR_T00_NTRO_ANIM,1697,1681,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_A00_STND_ANIM,1698,1682,15.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_A10_CRCH_ANIM,1699,1683,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_A80_SRUN_ANIM,1712,1696,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_B00_SRCF_ANIM,1713,1697,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_B10_SRCF_ANIM,1714,1698,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_B20_SRCF_ANIM,1715,1699,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_B30_SRCF_ANIM,1716,1700,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_B40_SRCB_ANIM,1717,1701,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_B50_SRCL_ANIM,1718,1702,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_B60_SRCL_ANIM,1719,1703,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_B70_SRCL_ANIM,1720,1704,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_B80_SRCR_ANIM,1721,1705,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_C00_CRCF_ANIM,1725,1706,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_C10_CRCF_ANIM,1726,1707,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_C20_CRCL_ANIM,1727,1708,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_C30_CRCL_ANIM,1728,1709,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,ROGUE_D00_SBLK_ANIM,1729,1710,12.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_D10_SBLK_ANIM,1730,1711,12.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_D20_ABLK_ANIM,1731,1712,12.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_E00_CBLK_ANIM,1732,1713,24.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_F00_JMPU_ANIM,1733,1714,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_F10_JMPF_ANIM,1734,1715,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_F20_JMPB_ANIM,1735,1716,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_F30_JMPL_ANIM,1736,1717,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_G00_A0_S_ANIM,1737,1718,3.0,Check_Rogue_Steal
+ANIM_ENUM,ROGUE_G01_A0_S_ANIM,1739,1720,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_G01_A0_S_ANIM,1739,1755,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_G01_A0_S_ANIM,1739,1765,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_G01_A0_S_ANIM,1739,1775,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_G01_A0_S_ANIM,1739,1777,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_G01_A0_S_ANIM,1739,1778,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_J00_GRND_ANIM,1773,1752,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_KCY_MISC_ANIM,1781,1759,6.0,Check_Rogue_Steal Rogue_Steal_List
+ANIM_ENUM,ROGUE_KDP_MISC_ANIM,1782,1760,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KFO_MISC_ANIM,1783,1761,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KGA_MISC_ANIM,1784,1762,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KHA_MISC_ANIM,1785,1763,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KJU_MISC_ANIM,1786,1764,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KM1_MISC_ANIM,1787,1766,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KMA_MISC_ANIM,1789,1768,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KN1_MISC_ANIM,1790,1769,3.3,Rogue_Steal_List RogueAnimControl
+ANIM_ENUM,ROGUE_KN2_MISC_ANIM,1791,1770,0.3,Nightcrawler_Bamf
+ANIM_ENUM,ROGUE_KP1_MISC_ANIM,1792,1771,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KPA_MISC_ANIM,1794,1773,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KPH_MISC_ANIM,1795,1774,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KSA_MISC_ANIM,1796,1776,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KST_MISC_ANIM,1797,1779,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KTO_MISC_ANIM,1798,1780,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_KWO_MISC_ANIM,1799,1781,3.0,Rogue_Steal_List
+ANIM_ENUM,ROGUE_P01_CNTR_ANIM,1827,1809,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_P02_CNTR_ANIM,1828,1810,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_P11_ACNT_ANIM,1830,1812,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_Q10_TANT_ANIM,1835,1817,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_R00_THRW_ANIM,1836,1818,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_R01_ATHW_ANIM,1837,1819,3.0,Init_moves_to_anims
+ANIM_ENUM,ROGUE_T00_NTRO_ANIM,1846,1826,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_A00_STND_ANIM,1847,1827,15.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_A10_CRCH_ANIM,1848,1828,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_A80_SRUN_ANIM,1862,1842,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_B00_SRCF_ANIM,1868,1848,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_B10_SRCF_ANIM,1869,1849,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_B20_SRCF_ANIM,1870,1850,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_B30_SRCF_ANIM,1871,1851,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_B40_SRCB_ANIM,1872,1852,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_B50_SRCL_ANIM,1873,1853,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_B60_SRCL_ANIM,1874,1854,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_B70_SRCL_ANIM,1875,1855,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_B80_SRCR_ANIM,1876,1856,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_C00_CRCF_ANIM,1877,1857,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_C10_CRCF_ANIM,1878,1858,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_C20_CRCL_ANIM,1879,1859,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_C30_CRCL_ANIM,1880,1860,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,FORGE_D00_SBLK_ANIM,1881,1861,12.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_D10_SBLK_ANIM,1882,1862,12.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_D20_ABLK_ANIM,1883,1863,12.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_E00_CBLK_ANIM,1884,1864,24.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_F00_JMPU_ANIM,1885,1865,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_F10_JMPF_ANIM,1886,1866,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_F20_JMPB_ANIM,1887,1867,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_F30_JMPL_ANIM,1888,1868,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_J00_GRND_ANIM,1923,1903,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_P01_CNTR_ANIM,1954,1933,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_P02_CNTR_ANIM,1955,1934,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_P11_ACNT_ANIM,1957,1936,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_Q10_TANT_ANIM,1962,1941,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_R00_THRW_ANIM,1963,1942,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_R01_ATHW_ANIM,1964,1943,3.0,Init_moves_to_anims
+ANIM_ENUM,FORGE_T00_NTRO_ANIM,1978,1953,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_A00_STND_ANIM,1979,1954,15.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_A10_CRCH_ANIM,1980,1955,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_A80_SRUN_ANIM,1993,1968,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_B00_SRCF_ANIM,1994,1969,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_B10_SRCF_ANIM,1995,1970,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_B20_SRCF_ANIM,1996,1971,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_B30_SRCF_ANIM,1997,1972,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_B40_SRCB_ANIM,1998,1973,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_B50_SRCL_ANIM,1999,1974,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_B60_SRCL_ANIM,2000,1975,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_B70_SRCL_ANIM,2001,1976,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_B80_SRCR_ANIM,2002,1977,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_C00_CRCF_ANIM,2003,1978,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_C10_CRCF_ANIM,2004,1979,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_C20_CRCL_ANIM,2005,1980,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_C30_CRCL_ANIM,2006,1981,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,JUGGERN_D00_SBLK_ANIM,2007,1982,12.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_D10_SBLK_ANIM,2008,1983,12.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_D20_ABLK_ANIM,2009,1984,12.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_E00_CBLK_ANIM,2010,1985,24.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_F00_JMPU_ANIM,2011,1986,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_F10_JMPF_ANIM,2012,1987,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_F20_JMPB_ANIM,2013,1988,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_F30_JMPL_ANIM,2014,1989,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_J00_GRND_ANIM,2045,2020,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_P01_CNTR_ANIM,2073,2049,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_P02_CNTR_ANIM,2074,2050,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_P11_ACNT_ANIM,2076,2052,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_Q10_TANT_ANIM,2081,2057,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_R00_THRW_ANIM,2082,2058,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_R01_ATHW_ANIM,2083,2059,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_SLA0_CNT_ANIM,2090,2066,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_SLB0_CNT_ANIM,2092,2068,3.0,Init_moves_to_anims
+ANIM_ENUM,JUGGERN_T00_NTRO_ANIM,2094,2070,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_A00_STND_ANIM,2095,2071,15.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_A00_STND_ANIM,2095,1325,0.3,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_A10_CRCH_ANIM,2096,2072,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_A80_SRUN_ANIM,2109,2085,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_B00_SRCF_ANIM,2110,2086,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_B10_SRCF_ANIM,2111,2087,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_B20_SRCF_ANIM,2112,2088,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_B30_SRCF_ANIM,2113,2089,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_B40_SRCB_ANIM,2114,2090,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_B50_SRCL_ANIM,2115,2091,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_B60_SRCL_ANIM,2116,2092,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_B70_SRCL_ANIM,2117,2093,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_B80_SRCR_ANIM,2118,2094,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_C00_CRCF_ANIM,2119,2095,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_C10_CRCF_ANIM,2120,2096,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_C20_CRCL_ANIM,2121,2097,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_C30_CRCL_ANIM,2122,2098,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_D00_SBLK_ANIM,2123,2099,12.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_D10_SBLK_ANIM,2124,2100,12.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_D20_ABLK_ANIM,2125,2101,12.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_E00_CBLK_ANIM,2126,2102,26.4,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_F00_JMPU_ANIM,2127,2103,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_F10_JMPF_ANIM,2128,2104,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_F10_JMPF_ANIM,2128,1809,0.3,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_F20_JMPB_ANIM,2129,2105,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_F30_JMPL_ANIM,2130,2106,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_J00_GRND_ANIM,2173,2149,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_P01_CNTR_ANIM,2200,2177,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_P02_CNTR_ANIM,2201,2178,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_P11_ACNT_ANIM,2203,2180,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_P11_ACNT_ANIM,2203,2177,2.9,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_Q10_TANT_ANIM,2208,2185,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_R00_THRW_ANIM,2209,2186,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_R01_ATHW_ANIM,2210,2187,3.0,Init_moves_to_anims
+ANIM_ENUM,PSYLOCK_T00_NTRO_ANIM,2217,2194,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_A00_STND_ANIM,2218,2195,15.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_A10_CRCH_ANIM,2222,2199,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_A80_SRUN_ANIM,2236,2212,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_B00_SRCF_ANIM,2239,2213,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_B10_SRCF_ANIM,2240,2214,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_B20_SRCF_ANIM,2241,2215,15.3,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_B30_SRCF_ANIM,2242,2216,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_B40_SRCB_ANIM,2243,2217,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_B50_SRCL_ANIM,2244,2218,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_B60_SRCL_ANIM,2245,2219,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_B70_SRCL_ANIM,2246,2220,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_B80_SRCR_ANIM,2247,2221,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_C00_CRCF_ANIM,2248,2222,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_C10_CRCF_ANIM,2249,2223,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_C20_CRCL_ANIM,2250,2224,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_C30_CRCL_ANIM,2251,2225,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,HAVOK_D00_SBLK_ANIM,2252,2226,12.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_D10_SBLK_ANIM,2253,2227,12.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_D20_ABLK_ANIM,2254,2228,12.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_E00_CBLK_ANIM,2255,2229,24.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_F00_JMPU_ANIM,2256,2230,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_F10_JMPF_ANIM,2257,2231,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_F10_JMPF_ANIM,2257,2230,0.3,Init_moves_to_anims
+ANIM_ENUM,HAVOK_F20_JMPB_ANIM,2258,2232,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_F30_JMPL_ANIM,2259,2233,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_F30_JMPL_ANIM,2259,2232,0.3,Init_moves_to_anims
+ANIM_ENUM,HAVOK_J00_GRND_ANIM,2306,2276,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_P01_CNTR_ANIM,2335,2301,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_P02_CNTR_ANIM,2336,2302,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_P11_ACNT_ANIM,2338,2304,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_Q10_TANT_ANIM,2343,2309,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_R00_THRW_ANIM,2344,2310,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_R01_ATHW_ANIM,2345,2311,3.0,Init_moves_to_anims
+ANIM_ENUM,HAVOK_R01_ATHW_ANIM,2345,2321,0.3,Init_moves_to_anims
+ANIM_ENUM,HAVOK_T00_NTRO_ANIM,2357,2320,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_A00_STND_ANIM,2358,2321,15.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_A00_STND_ANIM,2358,2433,0.3,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_A10_CRCH_ANIM,2359,2322,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_A80_SRUN_ANIM,2372,2335,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B00_SRCF_ANIM,2373,2336,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B00_SRCF_ANIM,2373,2484,0.3,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B10_SRCF_ANIM,2374,2337,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B20_SRCF_ANIM,2375,2338,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B20_SRCF_ANIM,2375,167,0.3,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B30_SRCF_ANIM,2376,2339,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B40_SRCB_ANIM,2377,2340,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B50_SRCL_ANIM,2378,2341,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B50_SRCL_ANIM,2378,2468,0.3,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B60_SRCL_ANIM,2379,2342,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B60_SRCL_ANIM,2379,2485,0.3,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B70_SRCL_ANIM,2380,2343,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B70_SRCL_ANIM,2380,57,0.3,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B80_SRCR_ANIM,2381,2344,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_B80_SRCR_ANIM,2381,2482,0.3,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_C00_CRCF_ANIM,2382,2345,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_C00_CRCF_ANIM,2382,174,0.3,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_C10_CRCF_ANIM,2383,2346,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_C20_CRCL_ANIM,2384,2347,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_C30_CRCL_ANIM,2385,2348,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,LADYDEA_C30_CRCL_ANIM,2385,2464,0.3,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_D00_SBLK_ANIM,2386,2349,12.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_D10_SBLK_ANIM,2387,2350,12.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_D20_ABLK_ANIM,2388,2351,12.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_E00_CBLK_ANIM,2389,2352,24.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_F00_JMPU_ANIM,2390,2353,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_F10_JMPF_ANIM,2391,2354,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_F20_JMPB_ANIM,2392,2355,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_F30_JMPL_ANIM,2393,2356,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_J00_GRND_ANIM,2439,2402,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_P01_CNTR_ANIM,2471,2432,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_P02_CNTR_ANIM,2472,2433,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_P11_ACNT_ANIM,2474,2435,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_Q10_TANT_ANIM,2479,2440,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_R00_THRW_ANIM,2480,2441,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_R01_ATHW_ANIM,2481,2442,3.0,Init_moves_to_anims
+ANIM_ENUM,LADYDEA_T00_NTRO_ANIM,2488,2449,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_A00_STND_ANIM,2489,2450,15.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_A10_CRCH_ANIM,2490,2451,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_A80_SRUN_ANIM,2503,2464,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_B00_SRCF_ANIM,2504,2465,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_B10_SRCF_ANIM,2505,2466,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_B20_SRCF_ANIM,2506,2467,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_B30_SRCF_ANIM,2507,2468,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_B40_SRCB_ANIM,2508,2469,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_B50_SRCL_ANIM,2509,2470,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_B60_SRCL_ANIM,2510,2471,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_B70_SRCL_ANIM,2511,2472,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_B80_SRCR_ANIM,2512,2473,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_C00_CRCF_ANIM,2513,2474,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_C10_CRCF_ANIM,2514,2475,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_C20_CRCL_ANIM,2515,2476,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_C30_CRCL_ANIM,2516,2477,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_D00_SBLK_ANIM,2517,2478,12.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_D10_SBLK_ANIM,2518,2479,12.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_D20_ABLK_ANIM,2519,2480,12.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_E00_CBLK_ANIM,2520,2481,24.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_F00_JMPU_ANIM,2521,2482,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_F00_JMPU_ANIM,2521,173,0.3,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_F10_JMPF_ANIM,2522,2483,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_F20_JMPB_ANIM,2523,2484,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_F30_JMPL_ANIM,2524,2485,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_J00_GRND_ANIM,2561,2517,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_P01_CNTR_ANIM,2583,2540,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_P02_CNTR_ANIM,2584,2541,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_P11_ACNT_ANIM,2586,2543,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_Q10_TANT_ANIM,2591,2548,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_R00_THRW_ANIM,2592,2549,3.0,Init_moves_to_anims
+ANIM_ENUM,BPSYLOC_T00_NTRO_ANIM,2595,2557,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_A00_STND_ANIM,2597,2559,15.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_A10_CRCH_ANIM,2598,2560,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_A80_SRUN_ANIM,2611,2573,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_B00_SRCF_ANIM,2612,2574,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_B10_SRCF_ANIM,2613,2575,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_B20_SRCF_ANIM,2614,2576,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_B20_SRCF_ANIM,2614,2720,0.3,Init_moves_to_anims
+ANIM_ENUM,BISHOP_B30_SRCF_ANIM,2615,2577,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_B40_SRCB_ANIM,2616,2578,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_B50_SRCL_ANIM,2617,2579,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_B50_SRCL_ANIM,2617,2721,0.3,Init_moves_to_anims
+ANIM_ENUM,BISHOP_B60_SRCL_ANIM,2618,2580,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_B60_SRCL_ANIM,2618,2700,0.3,Init_moves_to_anims
+ANIM_ENUM,BISHOP_B70_SRCL_ANIM,2619,2581,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_B80_SRCR_ANIM,2620,2582,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_C00_CRCF_ANIM,2621,2583,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_C10_CRCF_ANIM,2622,2584,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_C20_CRCL_ANIM,2623,2585,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_C30_CRCL_ANIM,2624,2586,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BISHOP_D00_SBLK_ANIM,2625,2587,12.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_D10_SBLK_ANIM,2626,2588,12.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_D20_ABLK_ANIM,2627,2589,12.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_E00_CBLK_ANIM,2628,2590,24.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_E00_CBLK_ANIM,2628,2706,0.3,Init_moves_to_anims
+ANIM_ENUM,BISHOP_F00_JMPU_ANIM,2629,2591,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_F10_JMPF_ANIM,2630,2592,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_F20_JMPB_ANIM,2631,2593,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_F30_JMPL_ANIM,2632,2594,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_J00_GRND_ANIM,2667,2628,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_L00_SPCL_ANIM,2672,2633,6.0,Swap_Bishop_Charge_Attack pBis_Charge_Lookup
+ANIM_ENUM,BISHOP_L01_SPCL_ANIM,2673,2634,3.0,pBis_Charge_Lookup
+ANIM_ENUM,BISHOP_L02_SPCL_ANIM,2674,2635,3.0,pBis_Charge_Lookup
+ANIM_ENUM,BISHOP_L03_SPCL_ANIM,2675,2636,3.0,pBis_Charge_Lookup
+ANIM_ENUM,BISHOP_P01_CNTR_ANIM,2702,2663,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_P02_CNTR_ANIM,2703,2664,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_P02_CNTR_ANIM,2703,2708,0.3,Init_moves_to_anims
+ANIM_ENUM,BISHOP_P11_ACNT_ANIM,2705,2666,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_P11_ACNT_ANIM,2705,2705,0.3,Init_moves_to_anims
+ANIM_ENUM,BISHOP_Q00_TANT_ANIM,2709,2670,3.0,BishopEndAnimControl
+ANIM_ENUM,BISHOP_Q10_TANT_ANIM,2710,2671,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_R00_THRW_ANIM,2711,2672,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_R01_ATHW_ANIM,2712,2673,3.0,Init_moves_to_anims
+ANIM_ENUM,BISHOP_T00_NTRO_ANIM,2722,2683,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_A00_STND_ANIM,2723,2684,15.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_A10_CRCH_ANIM,2726,2687,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_A80_SRUN_ANIM,2739,2700,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B00_SRCF_ANIM,2740,2701,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B00_SRCF_ANIM,2740,2710,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B10_SRCF_ANIM,2741,2702,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B10_SRCF_ANIM,2741,2818,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B20_SRCF_ANIM,2742,2703,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B20_SRCF_ANIM,2742,2773,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B30_SRCF_ANIM,2743,2704,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B40_SRCB_ANIM,2744,2705,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B50_SRCL_ANIM,2745,2706,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B60_SRCL_ANIM,2746,2707,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B70_SRCL_ANIM,2747,2708,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_B80_SRCR_ANIM,2748,2709,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_C00_CRCF_ANIM,2749,2710,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_C10_CRCF_ANIM,2750,2711,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_C10_CRCF_ANIM,2750,2712,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_C20_CRCL_ANIM,2751,2712,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_C20_CRCL_ANIM,2751,2717,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_C30_CRCL_ANIM,2752,2713,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,DARKPHO_C30_CRCL_ANIM,2752,2716,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_D00_SBLK_ANIM,2753,2714,12.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_D00_SBLK_ANIM,2753,2810,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_D10_SBLK_ANIM,2754,2715,12.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_D10_SBLK_ANIM,2754,2857,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_D20_ABLK_ANIM,2755,2716,12.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_D20_ABLK_ANIM,2755,2850,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_E00_CBLK_ANIM,2756,2717,24.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_F00_JMPU_ANIM,2757,2718,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_F10_JMPF_ANIM,2758,2719,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_F10_JMPF_ANIM,2758,167,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_F20_JMPB_ANIM,2759,2720,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_F20_JMPB_ANIM,2759,2701,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_F30_JMPL_ANIM,2760,2721,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_F30_JMPL_ANIM,2760,2703,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_J00_GRND_ANIM,2812,2773,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_P01_CNTR_ANIM,2852,2810,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_P02_CNTR_ANIM,2853,2811,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_P11_ACNT_ANIM,2855,2813,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_Q10_TANT_ANIM,2860,2818,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_R00_THRW_ANIM,2861,2819,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_R00_THRW_ANIM,2861,2851,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_R01_ATHW_ANIM,2862,2820,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_R01_ATHW_ANIM,2862,2849,0.3,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_T00_NTRO_ANIM,2875,2833,3.0,Init_moves_to_anims
+ANIM_ENUM,DARKPHO_T00_NTRO_ANIM,2875,2709,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINA_A00_STND_ANIM,2876,2834,15.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_A10_CRCH_ANIM,2877,2835,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_A80_SRUN_ANIM,2890,2848,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_B00_SRCF_ANIM,2891,2849,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_B10_SRCF_ANIM,2892,2850,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_B20_SRCF_ANIM,2893,2851,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_B30_SRCF_ANIM,2894,2852,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_B40_SRCB_ANIM,2895,2853,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_B50_SRCL_ANIM,2896,2854,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_B60_SRCL_ANIM,2897,2855,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_B70_SRCL_ANIM,2898,2856,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_B80_SRCR_ANIM,2899,2857,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_C00_CRCF_ANIM,2900,2858,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_C10_CRCF_ANIM,2901,2859,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_C20_CRCL_ANIM,2902,2860,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_C30_CRCL_ANIM,2903,2861,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINA_D00_SBLK_ANIM,2904,2862,12.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_D10_SBLK_ANIM,2905,2863,12.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_D20_ABLK_ANIM,2906,2864,12.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_E00_CBLK_ANIM,2907,2865,24.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_F00_JMPU_ANIM,2908,2866,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_F10_JMPF_ANIM,2909,2867,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_F20_JMPB_ANIM,2910,2868,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_F30_JMPL_ANIM,2911,2869,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_J00_GRND_ANIM,2939,2902,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_J00_GRND_ANIM,2939,2859,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINA_P01_CNTR_ANIM,2964,2929,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_P01_CNTR_ANIM,2964,2858,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINA_P02_CNTR_ANIM,2965,2930,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_P10_ACNT_ANIM,2966,2932,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_Q10_TANT_ANIM,2972,2937,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_R00_THRW_ANIM,2973,2938,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_R01_ATHW_ANIM,2974,2939,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINA_T00_NTRO_ANIM,2985,2950,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_A00_STND_ANIM,2988,2951,15.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_A00_STND_ANIM,2988,2938,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINB_A10_CRCH_ANIM,2989,2952,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_A80_SRUN_ANIM,3002,2965,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_B00_SRCF_ANIM,3003,2966,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_B10_SRCF_ANIM,3004,2967,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_B20_SRCF_ANIM,3005,2968,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_B30_SRCF_ANIM,3006,2969,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_B40_SRCB_ANIM,3007,2970,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_B50_SRCL_ANIM,3008,2971,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_B60_SRCL_ANIM,3009,2972,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_B70_SRCL_ANIM,3010,2973,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_B80_SRCR_ANIM,3011,2974,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_C00_CRCF_ANIM,3012,2975,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_C10_CRCF_ANIM,3013,2976,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_C20_CRCL_ANIM,3014,2977,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_C30_CRCL_ANIM,3015,2978,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,SENTINB_D00_SBLK_ANIM,3016,2979,12.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_D10_SBLK_ANIM,3017,2980,12.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_D10_SBLK_ANIM,3017,154,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINB_D20_ABLK_ANIM,3018,2981,12.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_E00_CBLK_ANIM,3019,2982,24.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_F00_JMPU_ANIM,3020,2983,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_F10_JMPF_ANIM,3021,2984,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_F20_JMPB_ANIM,3022,2985,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_F20_JMPB_ANIM,3022,2855,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINB_F30_JMPL_ANIM,3023,2986,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_F30_JMPL_ANIM,3023,2858,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINB_J00_GRND_ANIM,3060,3023,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_P01_CNTR_ANIM,3087,3050,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_P01_CNTR_ANIM,3087,2834,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINB_P02_CNTR_ANIM,3088,3051,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_P02_CNTR_ANIM,3088,2902,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINB_P11_ACNT_ANIM,3090,3053,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_P11_ACNT_ANIM,3090,2937,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINB_Q10_TANT_ANIM,3095,3058,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_R00_THRW_ANIM,3096,3059,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_R00_THRW_ANIM,3096,2865,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINB_R01_ATHW_ANIM,3097,3060,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_R01_ATHW_ANIM,3097,2864,0.3,Init_moves_to_anims
+ANIM_ENUM,SENTINB_T00_NTRO_ANIM,3106,3069,3.0,Init_moves_to_anims
+ANIM_ENUM,SENTINB_T00_NTRO_ANIM,3106,2863,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_A00_STND_ANIM,3107,3070,15.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_A00_STND_ANIM,3107,2951,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_A00_STND_ANIM,3107,3069,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_A10_CRCH_ANIM,3108,3071,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_A10_CRCH_ANIM,3108,2930,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_A80_SRUN_ANIM,3121,3084,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_B00_SRCF_ANIM,3124,3087,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_B00_SRCF_ANIM,3124,2864,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_B00_SRCF_ANIM,3124,3053,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_B10_SRCF_ANIM,3125,3088,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_B10_SRCF_ANIM,3125,2986,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_B20_SRCF_ANIM,3126,3089,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_B20_SRCF_ANIM,3126,2865,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_B20_SRCF_ANIM,3126,3051,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_B30_SRCF_ANIM,3127,3090,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_B40_SRCB_ANIM,3128,3091,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_B50_SRCL_ANIM,3129,3092,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_B50_SRCL_ANIM,3129,3060,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_B60_SRCL_ANIM,3130,3093,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_B70_SRCL_ANIM,3131,3094,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_B80_SRCR_ANIM,3132,3095,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_B80_SRCR_ANIM,3132,2985,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_C00_CRCF_ANIM,3133,3096,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_C10_CRCF_ANIM,3134,3097,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_C10_CRCF_ANIM,3134,2979,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_C20_CRCL_ANIM,3135,3098,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_C20_CRCL_ANIM,3135,2980,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_C30_CRCL_ANIM,3136,3099,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_D00_SBLK_ANIM,3137,3100,12.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_D10_SBLK_ANIM,3138,3101,12.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_D20_ABLK_ANIM,3139,3102,12.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_E00_CBLK_ANIM,3140,3103,26.7,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BASTION_F00_JMPU_ANIM,3141,3104,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_F00_JMPU_ANIM,3141,2983,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_F10_JMPF_ANIM,3142,3105,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_F20_JMPB_ANIM,3143,3106,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_F30_JMPL_ANIM,3144,3107,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_J00_GRND_ANIM,3184,3147,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_P01_CNTR_ANIM,3205,3169,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_P02_CNTR_ANIM,3206,3170,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_P02_CNTR_ANIM,3206,3071,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_P11_ACNT_ANIM,3208,3172,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_P11_ACNT_ANIM,3208,3188,0.3,Init_moves_to_anims
+ANIM_ENUM,BASTION_Q10_TANT_ANIM,3213,3177,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_R00_THRW_ANIM,3214,3178,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_R01_ATHW_ANIM,3215,3179,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_T00_NTRO_ANIM,3224,3188,3.0,Init_moves_to_anims
+ANIM_ENUM,BASTION_T00_NTRO_ANIM,3224,2932,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_A00_STND_ANIM,3225,3189,15.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_A00_STND_ANIM,3225,3179,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_A10_CRCH_ANIM,3226,3190,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_A10_CRCH_ANIM,3226,3096,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_A80_SRUN_ANIM,3239,3203,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_B00_SRCF_ANIM,3240,3204,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_B10_SRCF_ANIM,3241,3205,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_B20_SRCF_ANIM,3242,3206,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_B30_SRCF_ANIM,3243,3207,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_B40_SRCB_ANIM,3244,3208,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_B50_SRCL_ANIM,3245,3209,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_B60_SRCL_ANIM,3246,3210,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_B70_SRCL_ANIM,3247,3211,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_B80_SRCR_ANIM,3248,3212,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_C00_CRCF_ANIM,3249,3219,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_C10_CRCF_ANIM,3250,3220,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_C20_CRCL_ANIM,3251,3221,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_C30_CRCL_ANIM,3252,3222,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,BLOB_D00_SBLK_ANIM,3253,3223,12.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_D10_SBLK_ANIM,3254,3224,12.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_D20_ABLK_ANIM,3255,3225,12.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_D20_ABLK_ANIM,3255,3220,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_E00_CBLK_ANIM,3256,3226,24.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_E00_CBLK_ANIM,3256,3209,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_F00_JMPU_ANIM,3257,3227,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_F00_JMPU_ANIM,3257,3097,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_F10_JMPF_ANIM,3258,3228,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_F20_JMPB_ANIM,3259,3229,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_F30_JMPL_ANIM,3260,3230,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_J00_GRND_ANIM,3291,3261,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_P01_CNTR_ANIM,3315,3285,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_P01_CNTR_ANIM,3315,3177,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_P02_CNTR_ANIM,3316,3286,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_P02_CNTR_ANIM,3316,3169,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_P11_ACNT_ANIM,3318,3288,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_P11_ACNT_ANIM,3318,3147,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_Q10_TANT_ANIM,3323,3293,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_R00_THRW_ANIM,3324,3294,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_R01_ATHW_ANIM,3325,3295,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_R01_ATHW_ANIM,3325,3178,0.3,Init_moves_to_anims
+ANIM_ENUM,BLOB_SLA0_CNT_ANIM,3333,3303,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_SLB0_CNT_ANIM,3335,3305,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_T00_NTRO_ANIM,3337,3307,3.0,Init_moves_to_anims
+ANIM_ENUM,BLOB_T00_NTRO_ANIM,3337,3102,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_A00_STND_ANIM,3338,3308,15.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_A00_STND_ANIM,3338,3219,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_A10_CRCH_ANIM,3339,3309,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_A10_CRCH_ANIM,3339,138,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_A80_SRUN_ANIM,3352,3322,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_B00_SRCF_ANIM,3353,3323,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_B00_SRCF_ANIM,3353,3261,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_B10_SRCF_ANIM,3354,3324,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_B20_SRCF_ANIM,3355,3325,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_B20_SRCF_ANIM,3355,3293,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_B30_SRCF_ANIM,3356,3326,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_B30_SRCF_ANIM,3356,3225,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_B40_SRCB_ANIM,3357,3327,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_B40_SRCB_ANIM,3357,3294,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_B50_SRCL_ANIM,3358,3328,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_B60_SRCL_ANIM,3359,3329,15.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_B60_SRCL_ANIM,3359,3285,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_B70_SRCL_ANIM,3360,3330,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_B80_SRCR_ANIM,3361,3331,6.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_C00_CRCF_ANIM,3362,3332,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_C00_CRCF_ANIM,3362,3286,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_C10_CRCF_ANIM,3363,3333,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_C20_CRCL_ANIM,3364,3334,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_C20_CRCL_ANIM,3364,3303,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_C30_CRCL_ANIM,3365,3335,12.0,reaction_anim_convert Init_moves_to_anims
+ANIM_ENUM,PYRO_C30_CRCL_ANIM,3365,3305,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_C30_CRCL_ANIM,3365,3343,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_D00_SBLK_ANIM,3366,3336,12.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_D00_SBLK_ANIM,3366,3330,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_D10_SBLK_ANIM,3367,3337,12.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_D10_SBLK_ANIM,3367,3331,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_D20_ABLK_ANIM,3368,3338,12.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_D20_ABLK_ANIM,3368,3325,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_E00_CBLK_ANIM,3369,3339,24.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_E00_CBLK_ANIM,3369,3324,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_F00_JMPU_ANIM,3370,3340,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_F10_JMPF_ANIM,3371,3341,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_F20_JMPB_ANIM,3372,3342,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_F20_JMPB_ANIM,3372,3190,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_F30_JMPL_ANIM,3373,3343,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_F30_JMPL_ANIM,3373,3227,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_J00_GRND_ANIM,3409,3380,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_J00_GRND_ANIM,3409,41,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_P01_CNTR_ANIM,3431,3406,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_P01_CNTR_ANIM,3431,167,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_P02_CNTR_ANIM,3432,3407,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_P02_CNTR_ANIM,3432,3327,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_P11_ACNT_ANIM,3434,3409,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_P11_ACNT_ANIM,3434,3326,0.3,Init_moves_to_anims
+ANIM_ENUM,PYRO_Q10_TANT_ANIM,3439,3414,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_R00_THRW_ANIM,3440,3415,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_R01_ATHW_ANIM,3441,3416,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_T00_NTRO_ANIM,3450,3425,3.0,Init_moves_to_anims
+ANIM_ENUM,PYRO_T00_NTRO_ANIM,3450,3170,0.3,Init_moves_to_anims
+ANIM_ENUM,MANHATTAN_HELIC_00_ANIM,3451,3426,3.0,g_Extras
+ANIM_ENUM,MANHATTAN_SJ10_TNZ_ANIM,3454,47,0.3,SharedEndAnimControl
+ANIM_ENUM,MANHATTAN_SJ10_TNZ_ANIM,3454,3429,0.3,UpdateManhattanArena
+ANIM_ENUM,MANHATTAN_SJ11_TNZ_ANIM,3455,3430,0.3,UpdateManhattanArena
+ANIM_ENUM,SAVAGE_PTERA_00_ANIM,3495,3459,3.0,g_Extras
+ANIM_ENUM,XMANSION_SGRLA_01_ANIM,3525,3487,6.0,Update_Extra_SchoolgirlA g_Extras
+ANIM_ENUM,XMANSION_SGRLA_01_ANIM,3525,3491,3.0,g_Extras
+ANIM_ENUM,XMANSION_SGRLA_02_ANIM,3526,3488,3.0,Update_Extra_SchoolgirlA
+ANIM_ENUM,XMANSION_SGRLA_03_ANIM,3527,3489,3.0,Update_Extra_SchoolgirlA
+ANIM_ENUM,XMANSION_SGRLA_04_ANIM,3528,3490,3.0,Update_Extra_SchoolgirlA
+ANIM_ENUM,XMANSION_SGRLB_01_ANIM,3529,0,3.0,g_Extras
+ANIM_ENUM,XMANSION_SGRLB_01_ANIM,3529,3491,3.0,Update_Extra_SchoolgirlB
+ANIM_ENUM,XMANSION_SGRLB_02_ANIM,3530,3492,3.0,Update_Extra_SchoolgirlB
+ANIM_ENUM,XMANSION_SJ00_TNZ_ANIM,3531,57,0.3,SharedEndAnimControl
+ANIM_ENUM,XMANSION_SJ01_TNZ_ANIM,3532,58,0.3,SharedEndAnimControl
+ANIM_ENUM,XMANSION_SJ01_TNZ_ANIM,3532,63,0.3,SharedEndAnimControl
+ANIM_ENUM,XMANSION_SJ70_TNZ_ANIM,3537,167,0.3,SharedEndAnimControl
+ANIM_ENUM,XMANSION_SJ71_TNZ_ANIM,3538,168,0.3,SharedEndAnimControl
+ANIM_ENUM,DANGER_CHARI_00_ANIM,3562,3522,3.0,g_Extras
+ANIM_ENUM,SPACE_BOT03_00_ANIM,3583,3543,3.0,g_Extras
+ANIM_ENUM,MORLOCK_RAT_00_ANIM,3607,3567,3.0,g_Extras
+ANIM_ENUM,CITADEL_PTERA_00_ANIM,3632,3592,3.0,g_Extras
+ANIM_ENUM,EGYPT_APOCA_00_ANIM,3653,3613,3.0,g_Extras
+ANIM_ENUM,GAME_ANIMS_END,3704,3660,3.0,inc_animation
+FILEIO_CD_STATE,CD_WAIT_1_STATE,2,2,1.0,AsyncProcessLoad
+FILEIO_CD_STATE,CD_READ_STATE,3,3,1.0,AsyncProcessLoad
+FILEIO_CD_STATE,CD_WAIT_2_STATE,4,4,1.0,AsyncProcessLoad
+FILE_ENUM,FILE_IOP_IOP_IMG,91,96,0.3,main
+FILE_ENUM,FILE_GAMEDATA_WAD,101,106,0.9,GetCDFileSize GetHDFileSize Init_WAD_Table
+FILE_ENUM,FILE_ARENAS_DANGER_EXTRAS_ROMANCHARIOT_CHARIOT_N_PS2_BIN,121,193,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_DANGER_EXTRAS_ROMANCHARIOT_TEXTURES_WAD,122,194,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_EGYPT_EXTRAS_APOC_APOC_N_PS2_BIN,130,204,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_EGYPT_EXTRAS_APOC_TEXTURES_WAD,131,205,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_MANHATTAN_EXTRAS_HELICOPTER_HELICOPTER_N_PS2_BIN,138,212,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_MANHATTAN_EXTRAS_HELICOPTER_TEXTURES_WAD,139,213,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_MORLOCK_EXTRAS_MORLOCK_MORLOCK_N_PS2_BIN,149,65535,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_MORLOCK_EXTRAS_MORLOCK_MORLOCK_N_PS2_BIN,149,4294967295,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_MORLOCK_EXTRAS_MORLOCK_TEXTURES_WAD,150,65535,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_MORLOCK_EXTRAS_MORLOCK_TEXTURES_WAD,150,4294967295,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_MORLOCK_EXTRAS_RAT_RAT_N_PS2_BIN,151,225,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_MORLOCK_EXTRAS_RAT_TEXTURES_WAD,152,226,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_SAVAGE_EXTRAS_PTERA_PTERA_N_PS2_BIN,160,236,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_SAVAGE_EXTRAS_PTERA_TEXTURES_WAD,161,237,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_SPACE_EXTRAS_BOT1_BOT1_N_PS2_BIN,169,247,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_SPACE_EXTRAS_BOT1_TEXTURES_WAD,170,248,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_SPACE_EXTRAS_BOT2_BOT2_N_PS2_BIN,171,249,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_SPACE_EXTRAS_BOT2_TEXTURES_WAD,172,250,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_SPACE_EXTRAS_BOT3_BOT3_N_PS2_BIN,173,251,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_SPACE_EXTRAS_BOT3_TEXTURES_WAD,174,252,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_XMANSION_EXTRAS_SCHOOLGIRLA_SCHOOLGIRLA_N_PS2_BIN,182,262,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_XMANSION_EXTRAS_SCHOOLGIRLA_TEXTURES_WAD,183,263,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_XMANSION_EXTRAS_SCHOOLGIRLB_SCHOOLGIRLB_N_PS2_BIN,184,264,3.0,g_Extras
+FILE_ENUM,FILE_ARENAS_XMANSION_EXTRAS_SCHOOLGIRLB_TEXTURES_WAD,185,265,3.0,g_Extras
+FILE_ENUM,FILE_CAMERAS_BAR_BA_INT01_CAM,191,273,3.0,intro_camera_list
+FILE_ENUM,FILE_CAMERAS_CITADEL_CI_INT01_CAM,192,274,3.0,intro_camera_list
+FILE_ENUM,FILE_CAMERAS_DANGER_DA_INT01_CAM,193,275,3.0,intro_camera_list
+FILE_ENUM,FILE_CAMERAS_EGYPT_EG_INT01_CAM,194,276,3.0,intro_camera_list
+FILE_ENUM,FILE_CAMERAS_MANHATTAN_MA_INT01_CAM,195,277,3.0,intro_camera_list
+FILE_ENUM,FILE_CAMERAS_MORLOCK_MO_INT01_CAM,196,278,3.0,intro_camera_list
+FILE_ENUM,FILE_CAMERAS_SAVAGE_SA_INT01_CAM,197,279,3.0,intro_camera_list
+FILE_ENUM,FILE_CAMERAS_SPACE_SP_INT01_CAM,198,280,3.0,intro_camera_list
+FILE_ENUM,FILE_CAMERAS_XMANSION_XM_CRT01_CAM,199,281,3.0,LoadArenaCameras
+FILE_ENUM,FILE_CAMERAS_XMANSION_XM_INT01_CAM,200,282,3.0,intro_camera_list
+FILE_ENUM,FILE_CHARACTERS_BASTION_BAS_MERG_DAT,201,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BASTION_BAS_MERG_DT2,202,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BASTION_BAS_N_PS2_BIN,203,285,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION_BAS1_DTA,205,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BASTION_TEXTURES_WAD,207,290,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION10_BAS_N_PS2_BIN,208,291,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION10_TEXTURES_WAD,209,292,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION2_BAS_N_PS2_BIN,210,293,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION2_TEXTURES_WAD,211,294,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION3_BAS_N_PS2_BIN,212,295,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION3_TEXTURES_WAD,213,296,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION4_BAS_N_PS2_BIN,214,297,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION4_TEXTURES_WAD,215,298,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION5_BAS_N_PS2_BIN,216,299,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION5_TEXTURES_WAD,217,300,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION6_BAS_N_PS2_BIN,218,301,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION6_TEXTURES_WAD,219,302,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION7_BAS_N_PS2_BIN,220,303,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION7_TEXTURES_WAD,221,304,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION8_BAS_N_PS2_BIN,222,305,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION8_TEXTURES_WAD,223,306,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION9_BAS_N_PS2_BIN,224,307,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BASTION9_TEXTURES_WAD,225,308,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST_BEA_MERG_DAT,226,676,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BEAST_BEA_MERG_DT2,227,888,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BEAST_BEA_N_PS2_BIN,228,311,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST_BEA1_DTA,230,675,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BEAST_TEXTURES_WAD,232,316,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST10_BEA_N_PS2_BIN,233,317,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST10_TEXTURES_WAD,234,318,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST2_BEA_N_PS2_BIN,235,319,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST2_TEXTURES_WAD,236,320,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST3_BEA_N_PS2_BIN,237,321,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST3_TEXTURES_WAD,238,322,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST4_BEA_N_PS2_BIN,239,323,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST4_TEXTURES_WAD,240,324,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST5_BEA_N_PS2_BIN,241,325,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST5_TEXTURES_WAD,242,326,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST6_BEA_N_PS2_BIN,243,327,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST6_TEXTURES_WAD,244,328,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST7_BEA_N_PS2_BIN,245,329,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST7_TEXTURES_WAD,246,330,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST8_BEA_N_PS2_BIN,247,331,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST8_TEXTURES_WAD,248,332,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST9_BEA_N_PS2_BIN,249,333,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BEAST9_TEXTURES_WAD,250,334,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP_BIS_MERG_DAT,251,727,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BISHOP_BIS_MERG_DT2,252,728,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BISHOP_BIS_N_PS2_BIN,253,337,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP_BIS1_DTA,255,730,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BISHOP_TEXTURES_WAD,257,342,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP10_BIS_N_PS2_BIN,258,343,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP10_TEXTURES_WAD,259,344,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP2_BIS_N_PS2_BIN,260,345,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP2_TEXTURES_WAD,261,346,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP3_BIS_N_PS2_BIN,262,347,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP3_TEXTURES_WAD,263,348,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP4_BIS_N_PS2_BIN,264,349,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP4_TEXTURES_WAD,265,350,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP5_BIS_N_PS2_BIN,266,351,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP5_TEXTURES_WAD,267,352,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP6_BIS_N_PS2_BIN,268,353,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP6_TEXTURES_WAD,269,354,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP7_BIS_N_PS2_BIN,270,355,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP7_TEXTURES_WAD,271,356,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP8_BIS_N_PS2_BIN,272,357,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP8_TEXTURES_WAD,273,358,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP9_BIS_N_PS2_BIN,274,359,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BISHOP9_TEXTURES_WAD,275,360,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB_BLO_MERG_DAT,276,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BLOB_BLO_MERG_DT2,277,1,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BLOB_BLO_N_PS2_BIN,278,363,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB_BLO1_DTA,280,3,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BLOB_TEXTURES_WAD,282,368,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB10_BLO_N_PS2_BIN,283,369,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB10_TEXTURES_WAD,284,370,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB2_BLO_N_PS2_BIN,285,371,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB2_TEXTURES_WAD,286,372,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB3_BLO_N_PS2_BIN,287,373,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB3_TEXTURES_WAD,288,374,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB4_BLO_N_PS2_BIN,289,375,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB4_TEXTURES_WAD,290,376,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB5_BLO_N_PS2_BIN,291,377,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB5_TEXTURES_WAD,292,378,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB6_BLO_N_PS2_BIN,293,379,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB6_TEXTURES_WAD,294,380,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB7_BLO_N_PS2_BIN,295,381,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB7_TEXTURES_WAD,296,382,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB8_BLO_N_PS2_BIN,297,383,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB8_TEXTURES_WAD,298,384,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB9_BLO_N_PS2_BIN,299,385,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BLOB9_TEXTURES_WAD,300,386,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC_BPS_MERG_DAT,301,364,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC_BPS_MERG_DT2,302,361,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC_BPS_N_PS2_BIN,303,389,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC_BPS1_DTA,305,284,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC_TEXTURES_WAD,307,394,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC10_BPS_N_PS2_BIN,308,395,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC10_TEXTURES_WAD,309,396,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC2_BPS_N_PS2_BIN,310,397,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC2_TEXTURES_WAD,311,398,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC3_BPS_N_PS2_BIN,312,399,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC3_TEXTURES_WAD,313,400,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC4_BPS_N_PS2_BIN,314,401,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC4_TEXTURES_WAD,315,402,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC5_BPS_N_PS2_BIN,316,403,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC5_TEXTURES_WAD,317,404,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC6_BPS_N_PS2_BIN,318,405,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC6_TEXTURES_WAD,319,406,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC7_BPS_N_PS2_BIN,320,407,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC7_TEXTURES_WAD,321,408,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC8_BPS_N_PS2_BIN,322,409,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC8_TEXTURES_WAD,323,410,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC9_BPS_N_PS2_BIN,324,411,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_BPSYLOC9_TEXTURES_WAD,325,412,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS_CYC_MERG_DAT,326,413,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS_CYC_MERG_DT2,327,414,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS_CYC_N_PS2_BIN,328,415,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS_CYC1_DTA,330,416,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS_TEXTURES_WAD,332,420,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS10_CYC_N_PS2_BIN,333,421,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS10_TEXTURES_WAD,334,422,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS2_CYC_N_PS2_BIN,335,423,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS2_TEXTURES_WAD,336,424,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS3_CYC_N_PS2_BIN,337,425,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS3_TEXTURES_WAD,338,426,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS4_CYC_N_PS2_BIN,339,427,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS4_TEXTURES_WAD,340,428,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS5_CYC_N_PS2_BIN,341,429,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS5_TEXTURES_WAD,342,430,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS6_CYC_N_PS2_BIN,343,431,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS6_TEXTURES_WAD,344,432,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS7_CYC_N_PS2_BIN,345,433,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS7_TEXTURES_WAD,346,434,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS8_CYC_N_PS2_BIN,347,435,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS8_TEXTURES_WAD,348,436,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS9_CYC_N_PS2_BIN,349,437,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_CYCLOPS9_TEXTURES_WAD,350,438,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO_DAR_MERG_DAT,351,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_DARKPHO_DAR_MERG_DT2,352,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_DARKPHO_DAR_N_PS2_BIN,353,441,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO_DAR1_DTA,355,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_DARKPHO_TEXTURES_WAD,357,446,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO10_DAR_N_PS2_BIN,358,447,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO10_TEXTURES_WAD,359,448,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO2_DAR_N_PS2_BIN,360,449,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO2_TEXTURES_WAD,361,450,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO3_DAR_N_PS2_BIN,362,451,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO3_TEXTURES_WAD,363,452,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO4_DAR_N_PS2_BIN,364,453,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO4_TEXTURES_WAD,365,454,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO5_DAR_N_PS2_BIN,366,455,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO5_TEXTURES_WAD,367,456,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO6_DAR_N_PS2_BIN,368,457,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO6_TEXTURES_WAD,369,458,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO7_DAR_N_PS2_BIN,370,459,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO7_TEXTURES_WAD,371,460,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO8_DAR_N_PS2_BIN,372,461,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO8_TEXTURES_WAD,373,462,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO9_DAR_N_PS2_BIN,374,463,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_DARKPHO9_TEXTURES_WAD,375,464,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE_FOR_MERG_DAT,376,571,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_FORGE_FOR_MERG_DT2,377,572,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_FORGE_FOR_N_PS2_BIN,378,467,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE_FOR1_DTA,380,574,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_FORGE_TEXTURES_WAD,382,472,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE10_FOR_N_PS2_BIN,383,473,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE10_TEXTURES_WAD,384,474,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE2_FOR_N_PS2_BIN,385,475,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE2_TEXTURES_WAD,386,476,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE3_FOR_N_PS2_BIN,387,477,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE3_TEXTURES_WAD,388,478,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE4_FOR_N_PS2_BIN,389,479,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE4_TEXTURES_WAD,390,480,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE5_FOR_N_PS2_BIN,391,481,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE5_TEXTURES_WAD,392,482,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE6_FOR_N_PS2_BIN,393,483,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE6_TEXTURES_WAD,394,484,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE7_FOR_N_PS2_BIN,395,485,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE7_TEXTURES_WAD,396,486,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE8_FOR_N_PS2_BIN,397,487,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE8_TEXTURES_WAD,398,488,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE9_FOR_N_PS2_BIN,399,489,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_FORGE9_TEXTURES_WAD,400,490,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT_GAM_MERG_DAT,401,861,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_GAMBIT_GAM_MERG_DT2,402,858,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_GAMBIT_GAM_N_PS2_BIN,403,494,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT_GAM1_DTA,405,493,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_GAMBIT_TEXTURES_WAD,407,498,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT10_GAM_N_PS2_BIN,408,499,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT10_TEXTURES_WAD,409,500,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT2_GAM_N_PS2_BIN,410,501,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT2_TEXTURES_WAD,411,502,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT3_GAM_N_PS2_BIN,412,503,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT3_TEXTURES_WAD,413,504,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT4_GAM_N_PS2_BIN,414,505,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT4_TEXTURES_WAD,415,506,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT5_GAM_N_PS2_BIN,416,507,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT5_TEXTURES_WAD,417,508,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT6_GAM_N_PS2_BIN,418,509,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT6_TEXTURES_WAD,419,510,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT7_GAM_N_PS2_BIN,420,511,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT7_TEXTURES_WAD,421,512,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT8_GAM_N_PS2_BIN,422,513,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT8_TEXTURES_WAD,423,514,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT9_GAM_N_PS2_BIN,424,515,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_GAMBIT9_TEXTURES_WAD,425,516,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK_HAV_MERG_DAT,426,805,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_HAVOK_HAV_MERG_DT2,427,806,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_HAVOK_HAV_N_PS2_BIN,428,521,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK_HAV1_DTA,430,808,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_HAVOK_TEXTURES_WAD,432,524,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK10_HAV_N_PS2_BIN,433,525,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK10_TEXTURES_WAD,434,526,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK2_HAV_N_PS2_BIN,435,527,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK2_TEXTURES_WAD,436,528,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK3_HAV_N_PS2_BIN,437,529,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK3_TEXTURES_WAD,438,530,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK4_HAV_N_PS2_BIN,439,531,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK4_TEXTURES_WAD,440,532,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK5_HAV_N_PS2_BIN,441,533,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK5_TEXTURES_WAD,442,534,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK6_HAV_N_PS2_BIN,443,535,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK6_TEXTURES_WAD,444,536,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK7_HAV_N_PS2_BIN,445,537,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK7_TEXTURES_WAD,446,538,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK8_HAV_N_PS2_BIN,447,539,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK8_TEXTURES_WAD,448,540,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK9_HAV_N_PS2_BIN,449,541,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_HAVOK9_TEXTURES_WAD,450,542,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN_JUG_MERG_DAT,451,388,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_JUGGERN_JUG_MERG_DT2,452,338,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_JUGGERN_JUG_N_PS2_BIN,453,547,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN_JUG1_DTA,455,387,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_JUGGERN_TEXTURES_WAD,457,550,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN10_JUG_N_PS2_BIN,458,551,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN10_TEXTURES_WAD,459,552,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN2_JUG_N_PS2_BIN,460,553,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN2_TEXTURES_WAD,461,554,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN3_JUG_N_PS2_BIN,462,555,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN3_TEXTURES_WAD,463,556,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN4_JUG_N_PS2_BIN,464,557,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN4_TEXTURES_WAD,465,558,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN5_JUG_N_PS2_BIN,466,559,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN5_TEXTURES_WAD,467,560,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN6_JUG_N_PS2_BIN,468,561,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN6_TEXTURES_WAD,469,562,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN7_JUG_N_PS2_BIN,470,563,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN7_TEXTURES_WAD,471,564,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN8_JUG_N_PS2_BIN,472,565,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN8_TEXTURES_WAD,473,566,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN9_JUG_N_PS2_BIN,474,567,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_JUGGERN9_TEXTURES_WAD,475,568,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA_LAD_MERG_DAT,476,832,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_LADYDEA_LAD_MERG_DT2,477,286,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_LADYDEA_LAD_N_PS2_BIN,478,573,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA_LAD1_DTA,480,831,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_LADYDEA_TEXTURES_WAD,482,576,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA10_LAD_N_PS2_BIN,483,577,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA10_TEXTURES_WAD,484,578,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA2_LAD_N_PS2_BIN,485,579,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA2_TEXTURES_WAD,486,580,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA3_LAD_N_PS2_BIN,487,581,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA3_TEXTURES_WAD,488,582,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA4_LAD_N_PS2_BIN,489,583,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA4_TEXTURES_WAD,490,584,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA5_LAD_N_PS2_BIN,491,585,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA5_TEXTURES_WAD,492,586,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA6_LAD_N_PS2_BIN,493,587,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA6_TEXTURES_WAD,494,588,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA7_LAD_N_PS2_BIN,495,589,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA7_TEXTURES_WAD,496,590,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA8_LAD_N_PS2_BIN,497,591,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA8_TEXTURES_WAD,498,592,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA9_LAD_N_PS2_BIN,499,593,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_LADYDEA9_TEXTURES_WAD,500,594,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO_MAG_MERG_DAT,501,465,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_MAGNETO_MAG_MERG_DT2,502,466,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_MAGNETO_MAG_N_PS2_BIN,503,599,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO_MAG1_DTA,505,468,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_MAGNETO_TEXTURES_WAD,507,602,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO10_MAG_N_PS2_BIN,508,603,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO10_TEXTURES_WAD,509,604,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO2_MAG_N_PS2_BIN,510,605,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO2_TEXTURES_WAD,511,606,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO3_MAG_N_PS2_BIN,512,607,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO3_TEXTURES_WAD,513,608,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO4_MAG_N_PS2_BIN,514,609,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO4_TEXTURES_WAD,515,610,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO5_MAG_N_PS2_BIN,516,611,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO5_TEXTURES_WAD,517,612,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO6_MAG_N_PS2_BIN,518,613,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO6_TEXTURES_WAD,519,614,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO7_MAG_N_PS2_BIN,520,615,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO7_TEXTURES_WAD,521,616,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO8_MAG_N_PS2_BIN,522,617,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO8_TEXTURES_WAD,523,618,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO9_MAG_N_PS2_BIN,524,619,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MAGNETO9_TEXTURES_WAD,525,620,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU_MYS_MERG_DAT,526,598,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU_MYS_MERG_DT2,527,652,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU_MYS_N_PS2_BIN,528,625,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU_MYS1_DTA,530,597,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU_TEXTURES_WAD,532,628,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU10_MYS_N_PS2_BIN,533,629,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU10_TEXTURES_WAD,534,630,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU2_MYS_N_PS2_BIN,535,631,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU2_TEXTURES_WAD,536,632,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU3_MYS_N_PS2_BIN,537,633,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU3_TEXTURES_WAD,538,634,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU4_MYS_N_PS2_BIN,539,635,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU4_TEXTURES_WAD,540,636,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU5_MYS_N_PS2_BIN,541,637,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU5_TEXTURES_WAD,542,638,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU6_MYS_N_PS2_BIN,543,639,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU6_TEXTURES_WAD,544,640,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU7_MYS_N_PS2_BIN,545,641,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU7_TEXTURES_WAD,546,642,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU8_MYS_N_PS2_BIN,547,643,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU8_TEXTURES_WAD,548,644,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU9_MYS_N_PS2_BIN,549,645,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_MYSTIQU9_TEXTURES_WAD,550,646,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR_NIG_MERG_DAT,551,546,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR_NIG_MERG_DT2,552,704,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR_NIG_N_PS2_BIN,553,651,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR_NIG1_DTA,555,545,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR_TEXTURES_WAD,557,654,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR10_NIG_N_PS2_BIN,558,655,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR10_TEXTURES_WAD,559,656,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR2_NIG_N_PS2_BIN,560,657,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR2_TEXTURES_WAD,561,658,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR3_NIG_N_PS2_BIN,562,659,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR3_TEXTURES_WAD,563,660,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR4_NIG_N_PS2_BIN,564,661,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR4_TEXTURES_WAD,565,662,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR5_NIG_N_PS2_BIN,566,663,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR5_TEXTURES_WAD,567,664,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR6_NIG_N_PS2_BIN,568,665,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR6_TEXTURES_WAD,569,666,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR7_NIG_N_PS2_BIN,570,667,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR7_TEXTURES_WAD,571,668,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR8_NIG_N_PS2_BIN,572,669,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR8_TEXTURES_WAD,573,670,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR9_NIG_N_PS2_BIN,574,671,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_NIGHTCR9_TEXTURES_WAD,575,672,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX_PHO_MERG_DAT,576,626,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_PHOENIX_PHO_MERG_DT2,577,623,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_PHOENIX_PHO_N_PS2_BIN,578,677,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX_PHO1_DTA,580,886,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_PHOENIX_TEXTURES_WAD,582,680,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX10_PHO_N_PS2_BIN,583,681,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX10_TEXTURES_WAD,584,682,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX2_PHO_N_PS2_BIN,585,683,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX2_TEXTURES_WAD,586,684,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX3_PHO_N_PS2_BIN,587,685,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX3_TEXTURES_WAD,588,686,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX4_PHO_N_PS2_BIN,589,687,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX4_TEXTURES_WAD,590,688,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX5_PHO_N_PS2_BIN,591,689,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX5_TEXTURES_WAD,592,690,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX6_PHO_N_PS2_BIN,593,691,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX6_TEXTURES_WAD,594,692,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX7_PHO_N_PS2_BIN,595,693,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX7_TEXTURES_WAD,596,694,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX8_PHO_N_PS2_BIN,597,695,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX8_TEXTURES_WAD,598,696,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX9_PHO_N_PS2_BIN,599,697,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PHOENIX9_TEXTURES_WAD,600,698,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK_PSY_MERG_DAT,601,442,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK_PSY_MERG_DT2,602,439,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK_PSY_N_PS2_BIN,603,703,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK_PSY1_DTA,605,336,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK_TEXTURES_WAD,607,706,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK10_PSY_N_PS2_BIN,608,707,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK10_TEXTURES_WAD,609,708,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK2_PSY_N_PS2_BIN,610,709,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK2_TEXTURES_WAD,611,710,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK3_PSY_N_PS2_BIN,612,711,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK3_TEXTURES_WAD,613,712,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK4_PSY_N_PS2_BIN,614,713,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK4_TEXTURES_WAD,615,714,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK5_PSY_N_PS2_BIN,616,715,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK5_TEXTURES_WAD,617,716,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK6_PSY_N_PS2_BIN,618,717,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK6_TEXTURES_WAD,619,718,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK7_PSY_N_PS2_BIN,620,719,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK7_TEXTURES_WAD,621,720,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK8_PSY_N_PS2_BIN,622,721,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK8_TEXTURES_WAD,623,722,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK9_PSY_N_PS2_BIN,624,723,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PSYLOCK9_TEXTURES_WAD,625,724,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO_PYR_MERG_DAT,626,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_PYRO_PYR_MERG_DT2,627,50,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_PYRO_PYR_N_PS2_BIN,628,729,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO_PYR1_DTA,630,256,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_PYRO_TEXTURES_WAD,632,732,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO10_PYR_N_PS2_BIN,633,733,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO10_TEXTURES_WAD,634,734,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO2_PYR_N_PS2_BIN,635,735,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO2_TEXTURES_WAD,636,736,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO3_PYR_N_PS2_BIN,637,737,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO3_TEXTURES_WAD,638,738,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO4_PYR_N_PS2_BIN,639,739,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO4_TEXTURES_WAD,640,740,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO5_PYR_N_PS2_BIN,641,741,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO5_TEXTURES_WAD,642,742,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO6_PYR_N_PS2_BIN,643,743,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO6_TEXTURES_WAD,644,744,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO7_PYR_N_PS2_BIN,645,745,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO7_TEXTURES_WAD,646,746,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO8_PYR_N_PS2_BIN,647,747,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO8_TEXTURES_WAD,648,748,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO9_PYR_N_PS2_BIN,649,749,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_PYRO9_TEXTURES_WAD,650,750,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE_ROG_MERG_DAT,651,522,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_ROGUE_ROG_MERG_DT2,652,519,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_ROGUE_ROG_N_PS2_BIN,653,755,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE_ROG1_DTA,655,702,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_ROGUE_TEXTURES_WAD,657,758,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE10_ROG_N_PS2_BIN,658,759,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE10_TEXTURES_WAD,659,760,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE2_ROG_N_PS2_BIN,660,761,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE2_TEXTURES_WAD,661,762,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE3_ROG_N_PS2_BIN,662,763,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE3_TEXTURES_WAD,663,764,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE4_ROG_N_PS2_BIN,664,765,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE4_TEXTURES_WAD,665,766,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE5_ROG_N_PS2_BIN,666,767,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE5_TEXTURES_WAD,667,768,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE6_ROG_N_PS2_BIN,668,769,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE6_TEXTURES_WAD,669,770,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE7_ROG_N_PS2_BIN,670,771,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE7_TEXTURES_WAD,671,772,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE8_ROG_N_PS2_BIN,672,773,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE8_TEXTURES_WAD,673,774,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE9_ROG_N_PS2_BIN,674,775,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_ROGUE9_TEXTURES_WAD,675,776,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO_SAB_MERG_DAT,676,756,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_SABRETO_SAB_MERG_DT2,677,753,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_SABRETO_SAB_N_PS2_BIN,678,781,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO_SAB1_DTA,680,650,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_SABRETO_TEXTURES_WAD,682,784,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO10_SAB_N_PS2_BIN,683,785,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO10_TEXTURES_WAD,684,786,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO2_SAB_N_PS2_BIN,685,787,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO2_TEXTURES_WAD,686,788,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO3_SAB_N_PS2_BIN,687,789,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO3_TEXTURES_WAD,688,790,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO4_SAB_N_PS2_BIN,689,791,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO4_TEXTURES_WAD,690,792,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO5_SAB_N_PS2_BIN,691,793,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO5_TEXTURES_WAD,692,794,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO6_SAB_N_PS2_BIN,693,795,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO6_TEXTURES_WAD,694,796,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO7_SAB_N_PS2_BIN,695,797,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO7_TEXTURES_WAD,696,798,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO8_SAB_N_PS2_BIN,697,799,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO8_TEXTURES_WAD,698,800,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO9_SAB_N_PS2_BIN,699,801,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SABRETO9_TEXTURES_WAD,700,802,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A_SNA_MERG_DAT,701,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A_SNA_MERG_DT2,702,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A_SNA_N_PS2_BIN,703,807,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A_SNA1_DTA,705,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A_TEXTURES_WAD,707,810,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A10_SNA_N_PS2_BIN,708,811,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A10_TEXTURES_WAD,709,812,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A2_SNA_N_PS2_BIN,710,813,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A2_TEXTURES_WAD,711,814,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A3_SNA_N_PS2_BIN,712,815,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A3_TEXTURES_WAD,713,816,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A4_SNA_N_PS2_BIN,714,817,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A4_TEXTURES_WAD,715,818,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A5_SNA_N_PS2_BIN,716,819,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A5_TEXTURES_WAD,717,820,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A6_SNA_N_PS2_BIN,718,821,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A6_TEXTURES_WAD,719,822,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A7_SNA_N_PS2_BIN,720,823,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A7_TEXTURES_WAD,721,824,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A8_SNA_N_PS2_BIN,722,825,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A8_TEXTURES_WAD,723,826,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A9_SNA_N_PS2_BIN,724,827,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_A9_TEXTURES_WAD,725,828,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B_SNB_MERG_DAT,726,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B_SNB_MERG_DT2,727,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B_SNB_N_PS2_BIN,728,833,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B_SNB1_DTA,730,0,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B_TEXTURES_WAD,732,836,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B10_SNB_N_PS2_BIN,733,837,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B10_TEXTURES_WAD,734,838,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B2_SNB_N_PS2_BIN,735,839,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B2_TEXTURES_WAD,736,840,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B3_SNB_N_PS2_BIN,737,841,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B3_TEXTURES_WAD,738,842,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B4_SNB_N_PS2_BIN,739,843,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B4_TEXTURES_WAD,740,844,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B5_SNB_N_PS2_BIN,741,845,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B5_TEXTURES_WAD,742,846,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B6_SNB_N_PS2_BIN,743,847,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B6_TEXTURES_WAD,744,848,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B7_SNB_N_PS2_BIN,745,849,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B7_TEXTURES_WAD,746,850,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B8_SNB_N_PS2_BIN,747,851,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B8_TEXTURES_WAD,748,852,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B9_SNB_N_PS2_BIN,749,853,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_SENTINEL_B9_TEXTURES_WAD,750,854,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM_STO_MERG_DAT,752,309,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_STORM_STO_MERG_DT2,753,310,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_STORM_STO_N_PS2_BIN,754,860,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM_STO1_DTA,756,312,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_STORM_TEXTURES_WAD,757,862,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM10_STO_N_PS2_BIN,758,863,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM10_TEXTURES_WAD,759,864,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM2_STO_N_PS2_BIN,760,865,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM2_TEXTURES_WAD,761,866,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM3_STO_N_PS2_BIN,762,867,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM3_TEXTURES_WAD,763,868,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM4_STO_N_PS2_BIN,764,869,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM4_TEXTURES_WAD,765,870,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM5_STO_N_PS2_BIN,766,871,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM5_TEXTURES_WAD,767,872,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM6_STO_N_PS2_BIN,768,873,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM6_TEXTURES_WAD,769,874,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM7_STO_N_PS2_BIN,770,875,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM7_TEXTURES_WAD,771,876,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM8_STO_N_PS2_BIN,772,877,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM8_TEXTURES_WAD,773,878,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM9_STO_N_PS2_BIN,774,879,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_STORM9_TEXTURES_WAD,775,880,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD_TEXTURES_WAD,777,884,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD_TOA_MERG_DAT,778,779,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_TOAD_TOA_MERG_DT2,779,780,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_TOAD_TOA_N_PS2_BIN,780,887,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD_TOA1_DTA,782,782,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_TOAD10_TEXTURES_WAD,783,889,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD10_TOA_N_PS2_BIN,784,890,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD2_TEXTURES_WAD,785,891,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD2_TOA_N_PS2_BIN,786,892,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD3_TEXTURES_WAD,787,893,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD3_TOA_N_PS2_BIN,788,894,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD4_TEXTURES_WAD,789,895,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD4_TOA_N_PS2_BIN,790,896,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD5_TEXTURES_WAD,791,897,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD5_TOA_N_PS2_BIN,792,898,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD6_TEXTURES_WAD,793,899,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD6_TOA_N_PS2_BIN,794,900,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD7_TEXTURES_WAD,795,901,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD7_TOA_N_PS2_BIN,796,902,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD8_TEXTURES_WAD,797,903,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD8_TOA_N_PS2_BIN,798,904,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD9_TEXTURES_WAD,799,905,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_TOAD9_TOA_N_PS2_BIN,800,906,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE_TEXTURES_WAD,802,910,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE_WOL_MERG_DAT,803,912,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE_WOL_MERG_DT2,804,495,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE_WOL_N_PS2_BIN,805,913,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE_WOL1_DTA,807,911,0.2,charac_data_list
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE10_TEXTURES_WAD,808,915,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE10_WOL_N_PS2_BIN,809,916,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE2_TEXTURES_WAD,810,917,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE2_WOL_N_PS2_BIN,811,918,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE3_TEXTURES_WAD,812,919,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE3_WOL_N_PS2_BIN,813,920,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE4_TEXTURES_WAD,814,921,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE4_WOL_N_PS2_BIN,815,922,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE5_TEXTURES_WAD,816,923,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE5_WOL_N_PS2_BIN,817,924,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE6_TEXTURES_WAD,818,925,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE6_WOL_N_PS2_BIN,819,926,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE7_TEXTURES_WAD,820,927,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE7_WOL_N_PS2_BIN,821,928,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE8_TEXTURES_WAD,822,929,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE8_WOL_N_PS2_BIN,823,930,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE9_TEXTURES_WAD,824,931,3.0,Character_Model_Load
+FILE_ENUM,FILE_CHARACTERS_WOLVERINE9_WOL_N_PS2_BIN,825,932,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_BASTION_PARTICLES_WAD,828,935,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_BEAST_PARTICLES_WAD,831,938,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_BISHOP_PARTICLES_WAD,833,940,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_BLOB_PARTICLES_WAD,835,942,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_BPSYLOC_PARTICLES_WAD,837,944,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_CYCLOPS_PARTICLES_WAD,840,947,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_DARKPHO_PARTICLES_WAD,848,955,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_FORGE_PARTICLES_WAD,871,977,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_GAMBIT_PARTICLES_WAD,889,995,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_GLOBAL_PARTICLES_WAD,896,1002,3.0,Particle_Load_General_Data
+FILE_ENUM,FILE_EFFECTS_HAVOK_PARTICLES_WAD,899,1005,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_JUGGERN_PARTICLES_WAD,905,1011,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_LADYDEA_PARTICLES_WAD,907,1013,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_MAGNETO_PARTICLES_WAD,911,1016,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_MYSTIQU_PARTICLES_WAD,923,1027,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_NIGHTCR_PARTICLES_WAD,924,1029,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_PHOENIX_PARTICLES_WAD,931,1036,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_PSYLOCK_PARTICLES_WAD,946,1051,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_PYRO_PARTICLES_WAD,947,1052,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_ROGUE_PARTICLES_WAD,948,1056,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_SABRETO_PARTICLES_WAD,950,1059,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_SENTINA_PARTICLES_WAD,952,1062,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_SENTINB_PARTICLES_WAD,955,1066,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_STORM_PARTICLES_WAD,964,1075,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_TOAD_PARTICLES_WAD,970,1081,3.0,Character_Model_Load
+FILE_ENUM,FILE_EFFECTS_TOAD_ZZTOADGLASS001_P2N,971,1082,3.3,FX_TOAD_Assign_Sprite FX_LoadCharacterModels
+FILE_ENUM,FILE_EFFECTS_WOLVERINE_PARTICLES_WAD,973,1084,3.0,Character_Model_Load
+FILE_ENUM,FILE_FRONT_CHARACTERS_BAS1_DTA,975,0,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_BEA1_DTA,976,885,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_BIS1_DTA,977,0,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_BLO1_DTA,978,0,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_BPS1_DTA,979,362,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_CYC1_DTA,980,914,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_DAR1_DTA,981,0,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_FOR1_DTA,982,390,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_GAM1_DTA,983,859,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_HAV1_DTA,984,834,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_JUG1_DTA,985,335,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_LAD1_DTA,986,283,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_MAG1_DTA,987,548,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_MYS1_DTA,988,649,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_NIG1_DTA,989,701,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_PHO1_DTA,990,624,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_PSY1_DTA,991,440,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_PYR1_DTA,992,0,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_ROG1_DTA,993,520,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_SAB1_DTA,994,754,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_SNA1_DTA,995,0,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_SNB1_DTA,996,0,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_STO1_DTA,997,678,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_TOA1_DTA,998,600,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_CHARACTERS_WOL1_DTA,999,492,0.2,charac_data_list
+FILE_ENUM,FILE_FRONT_SPRITES_HELPFONT_BMP,1073,1303,3.0,InstallFont
+FILE_ENUM,FILE_FRONT_SPRITES_LOADING_P2N,1080,1307,3.0,LoadScreenStart
+FILE_ENUM,FILE_FRONT_SPRITES_MAINFONT_BMP,1094,1315,3.0,InstallFont
+FILE_ENUM,FILE_PANEL_PANEL03_P2N,1165,1341,0.2,panel_texture_list
+FILE_ENUM,FILE_PANEL_PANEL04_P2N,1166,1342,0.2,panel_texture_list
+FILE_ENUM,FILE_SHARED_EV_SHA_DTA,1257,1607,3.0,LoadGeneralAnimations
+FILE_ENUM,FILE_SHARED_EV_SHA_P_DTA,1258,1608,3.0,LoadGeneralAnimations
+FILE_ENUM,FILE_SHARED_SHA_SETS_DTA,1259,1611,3.0,LoadGeneralAnimations
+FILE_ENUM,FILE_SHARED_SHARED_RTT,1260,1612,3.3,LoadGeneralAnimations ProcessLoadedAnimations
+FILE_ENUM,FILE_SPRITES_BASTION_BEAM_P2N,1262,1614,3.0,g_nBeamTextures
+FILE_ENUM,FILE_SPRITES_BEAM02_P2N,1263,1615,3.0,g_nBeamTextures
+FILE_ENUM,FILE_SPRITES_BISHOP_BEAM_P2N,1264,1616,3.0,g_nBeamTextures
+FILE_ENUM,FILE_SPRITES_FORGE_BEAM_P2N,1265,1617,3.0,g_nBeamTextures
+FILE_ENUM,FILE_SPRITES_HAVOK_BEAM_P2N,1266,1618,3.0,g_nBeamTextures
+FILE_ENUM,FILE_SPRITES_MAG_BEAM_P2N,1267,1619,3.0,g_nBeamTextures
+FILE_ENUM,FILE_SPRITES_MYSTIQU_BEAM_P2N,1268,1620,3.0,g_nBeamTextures
+FILE_ENUM,FILE_SPRITES_PARTICLES_WAD,1269,1621,3.0,LoadParticleTextures
+FILE_ENUM,FILE_SPRITES_SENTINB_BEAM_P2N,1270,1622,3.0,g_nBeamTextures
+FILE_ENUM,FILE_SPRITES_STORM_BEAM_P2N,1271,1623,3.0,g_nBeamTextures
+MASTER_ENUM,START_CHARACTER_MODEL,12,0,0.2,gModelTypeStart
+MASTER_ENUM,START_EFFECT_MODEL,55,0,0.2,gModelTypeStart
+MASTER_ENUM,START_SPRITE_MODEL,229,0,0.2,gModelTypeStart
+MASTER_ENUM,START_SPRITE25_MODEL,289,0,0.2,gModelTypeStart
+MASTER_ENUM,CYCLOPS_MODEL,131084,131084,3.0,Character_Model_Load
+MASTER_ENUM,WOLVERINE_MODEL,131085,131085,3.0,Character_Model_Load
+MASTER_ENUM,GAMBIT_MODEL,131086,131086,3.0,Character_Model_Load
+MASTER_ENUM,STORM_MODEL,131087,131087,3.0,Character_Model_Load
+MASTER_ENUM,BEAST_MODEL,131088,131088,3.0,Character_Model_Load
+MASTER_ENUM,PHOENIX_MODEL,131089,131089,3.0,Character_Model_Load
+MASTER_ENUM,TOAD_MODEL,131090,131090,3.0,Character_Model_Load
+MASTER_ENUM,MYSTIQU_MODEL,131091,131091,3.0,Character_Model_Load
+MASTER_ENUM,SABRETO_MODEL,131092,131092,3.0,Character_Model_Load
+MASTER_ENUM,MAGNETO_MODEL,131093,131093,3.0,Character_Model_Load
+MASTER_ENUM,NIGHTCR_MODEL,131094,131094,3.0,Character_Model_Load
+MASTER_ENUM,ROGUE_MODEL,131095,131095,3.0,Character_Model_Load
+MASTER_ENUM,FORGE_MODEL,131096,131096,3.0,Character_Model_Load
+MASTER_ENUM,JUGGERN_MODEL,131097,131097,3.0,Character_Model_Load
+MASTER_ENUM,PSYLOCK_MODEL,131098,131098,3.0,Character_Model_Load
+MASTER_ENUM,HAVOK_MODEL,131099,131099,3.0,Character_Model_Load
+MASTER_ENUM,LADYDEA_MODEL,131100,131100,3.0,Character_Model_Load
+MASTER_ENUM,BPSYLOC_MODEL,131101,131101,3.0,Character_Model_Load
+MASTER_ENUM,BISHOP_MODEL,131102,131102,3.0,Character_Model_Load
+MASTER_ENUM,DARKPHO_MODEL,131103,131103,3.0,Character_Model_Load
+MASTER_ENUM,SENTINA_MODEL,131104,131104,3.0,Character_Model_Load
+MASTER_ENUM,SENTINB_MODEL,131105,131105,3.0,Character_Model_Load
+MASTER_ENUM,BASTION_MODEL,131106,131106,3.0,Character_Model_Load
+MASTER_ENUM,BLOB_MODEL,131107,131107,3.0,Character_Model_Load
+MASTER_ENUM,PYRO_MODEL,131108,131108,3.0,Character_Model_Load
+MASTER_ENUM,BACKGROUND1_MODEL,131110,131110,3.0,g_Extras
+MASTER_ENUM,BACKGROUND1_MODEL,131110,131111,3.0,g_Extras
+MASTER_ENUM,BACKGROUND2_MODEL,131111,131111,3.0,g_Extras
+MASTER_ENUM,BACKGROUND2_MODEL,131111,4294967295,3.0,g_Extras
+MASTER_ENUM,BACKGROUND3_MODEL,131112,131112,3.0,g_Extras
+MASTER_ENUM,CONTINUEOBJ1_PRES_MESH,196802,196802,3.0,g_Con
+MASTER_ENUM,CONTINUEOBJ2_PRES_MESH,196803,196803,3.0,g_Con
+MASTER_ENUM,CONTINUEOBJ3_PRES_MESH,196804,196804,3.0,g_Con
+MASTER_ENUM,CONTINUEOBJ4_PRES_MESH,196805,196805,3.0,g_Con
+MASTER_ENUM,CONTINUEOBJ5_PRES_MESH,196806,196806,3.0,g_Con
+MASTER_ENUM,CONTINUEOBJ6_PRES_MESH,196807,196807,3.0,g_Con
+MASTER_ENUM,CONTINUEOBJ7_PRES_MESH,196808,196808,3.0,g_Con
+MASTER_ENUM,CONTINUEOBJ8_PRES_MESH,196809,196809,3.0,g_Con
+MASTER_ENUM,CONTINUEOBJ9_PRES_MESH,196810,196810,3.0,g_Con
+MASTER_ENUM,CONTROLBOX01_PRES_MESH,196811,196811,3.0,g_Con
+MASTER_ENUM,CONTROLBOX02_PRES_MESH,196812,196812,3.0,g_Con
+MASTER_ENUM,CHAR1_SPRITE,262416,262416,9.0,g_eaFeSprites inGame_Ccfg_Spr_Lst story_spr_lst
+MASTER_ENUM,CHAR2_SPRITE,262417,262417,6.0,g_eaFeSprites story_spr_lst
+MASTER_ENUM,SOUND_BAR_SPRITE,262418,262418,3.0,g_eaFeSprites
+MASTER_ENUM,MUSIC_BAR_SPRITE,262419,262419,3.0,g_eaFeSprites
+MASTER_ENUM,SOUND_VOL_SPRITE,262420,262420,3.0,g_eaFeSprites
+MASTER_ENUM,MUSIC_VOL_SPRITE,262421,262421,3.0,g_eaFeSprites
+MASTER_ENUM,LOADING_SPRITE,262422,262422,3.0,g_eaFeSprites
+MASTER_ENUM,ARENA_SPRITE,262423,262424,3.0,g_eaFeSprites
+MELightType,LIGHT_DIR,4,4,0.3,BuildLightDefs
+MELightType,LIGHT_FSPOT,8,8,0.3,BuildLightDefs
+MEM_BLOCKS,IOP_MEM,2,2,0.3,PS2SoundSystemInitialise
+MEM_BLOCKS,SPU1_MEM,3,3,7.6,InitialiseCharacterDataBlocks LoadArenaData InitGeneralGameData PS2SoundSystemInitialise init_front_sounds
+MEM_BLOCKS,SPU2_MEM,4,4,6.3,InitialiseCharacterDataBlocks SetPlayerOneFiles LoadNewCharacterData
+MEM_BLOCKS,SPU3_MEM,5,5,6.3,InitialiseCharacterDataBlocks SetPlayerTwoFiles LoadNewCharacterData
+MEM_BLOCKS,VRAM1_MEM,6,6,3.0,InstallFont
+MEM_BLOCKS,VRAM2_MEM,7,7,9.6,Load_Character_Presentation SetPlayerOneFiles vram_init_list LoadNewCharacterData Load_Data_For_Game
+MEM_BLOCKS,VRAM3_MEM,8,8,12.0,InitialiseVRAMDataBlocks Load_Character_Presentation SetPlayerTwoFiles vram_init_list
+MEM_BLOCKS,VRAM4_MEM,9,9,12.0,InitialiseVRAMDataBlocks LoadInGameMenuTexture ProcessLoadedParticleTextures vram_init_list
+MEM_BLOCKS,VRAM5_MEM,10,10,9.3,Load_Background_Extras Load_General_Presentation vram_init_list Load_Data_For_Game
+MEM_BLOCKS,VRAM6_MEM,11,11,6.3,ProcessLoadingScreen vram_init_list Load_Data_For_Game
+MEM_BLOCKS,VRAM7_MEM,12,12,9.6,InitialiseVRAMDataBlocks feInitLoadMesh InitGS_Objects LoadFrontendTexture UploadSpritesTexToVram Draw_Front LoadLoadingTexture
+MEM_BLOCKS,VRAM7_MEM,12,11,0.3,LoadLoadingTexture
+MEM_BLOCKS,USER1_MEM,16,16,15.0,InitialiseObjectDataBlocks LoadArenaCameras LoadArenaData Load_Background_Extras Load_General_Presentation
+MEM_BLOCKS,USER2_MEM,17,17,9.3,InitialiseCharacterDataBlocks Load_Character_Presentation SetPlayerOneFiles LoadNewCharacterData
+MEM_BLOCKS,USER3_MEM,18,18,9.3,InitialiseCharacterDataBlocks Load_Character_Presentation SetPlayerTwoFiles LoadNewCharacterData
+MEM_BLOCKS,PROTECTED_LOW_MEM,25,19,7.3,Memory_CurrentBlock PermanentRalphInitialisation Constructor Array_Initialise
+MEM_BLOCKS,NUM_MEM_BLOCKS,25,19,6.0,Memory_Initialise Memory_ResetAllBlocks
+MOVE_ENUM,RUN_MOVE,2,2,7.3,CheckCharacterSeperation Get_Speed Turn_To2 check_throw_hit
+MOVE_ENUM,EVADE_MOVE,3,3,4.3,GetFaceCharacterAngle Turn_To2 check_throw
+MOVE_ENUM,JUMP_MOVE,4,4,6.6,check_shared set_fly_attack Nightcrawler_Bamf do_mblock
+MOVE_ENUM,CROUCH_MOVE,5,5,16.9,check_shared start_throw_or_tween_animation_immediately start_tween_move try_crouch uncrouch default_end_anim check_throw_hit do_mblock
+MOVE_ENUM,ATTACK_MOVE,6,6,18.8,Do_Rising_Attack GetFaceCharacterAngle Start_Nightcrawler_Level_4_Super start_throw_or_tween_animation start_throw_or_tween_animation_immediately playback_combo start_show_animation_throw Choose_AI_Final_Action
+MOVE_ENUM,GET_UP_MOVE,7,7,5.9,Is_Hit AdjustYOffsets upd_anim2 Death_Reaction SharedEndAnimControl check_wall_animation
+MOVE_ENUM,THROW_MOVE,8,8,21.2,get_canned_anim start_throw_hit3_animation start_throw_hit_animation start_throw_or_tween_animation start_throw_or_tween_animation_immediately CheckForRoundEnd Check_For_Sequence_Interrupt default_end_anim
+MOVE_ENUM,FALL_MOVE,9,9,4.1,New_Character_Facing upd_anim2 Check_Large_Rotation Do_Hits check_throw_hit check_wall_animation do_block do_mblock
+MOVE_ENUM,LAND_MOVE,10,10,1.0,upd_anim2
+MOVE_ENUM,LIE_MOVE,11,11,3.2,New_Character_Facing upd_anim2 Death_Reaction SharedEndAnimControl check_throw_hit check_wall_animation
+MOVE_ENUM,RECOIL_MOVE,12,12,32.8,ForceThrowPositioning New_Char_Get_Tolerance Slide_Attacker_Away_From_Wall Start_Nightcrawler_Level_4_Super check_release_holdee from_blk_jump start_canned_animation start_throw_hit3_animation
+MOVE_ENUM,HIT_HIGHF_MOVE,13,13,3.0,high_hit_list
+MOVE_ENUM,HIT_HIGHB_MOVE,14,14,3.0,high_hit_list
+MOVE_ENUM,HIT_HIGHL_MOVE,15,15,3.0,high_hit_list
+MOVE_ENUM,HIT_HIGHR_MOVE,16,16,3.0,high_hit_list
+MOVE_ENUM,HIT_MIDF_MOVE,17,17,6.0,get_reaction_direction mid_hit_list
+MOVE_ENUM,HIT_MIDB_MOVE,18,18,6.0,get_reaction_direction mid_hit_list
+MOVE_ENUM,HIT_MIDL_MOVE,19,19,6.0,get_reaction_direction mid_hit_list
+MOVE_ENUM,HIT_MIDR_MOVE,20,20,6.0,get_reaction_direction mid_hit_list
+MOVE_ENUM,HIT_LOWF_MOVE,21,21,3.0,low_hit_list
+MOVE_ENUM,HIT_LOWB_MOVE,22,22,3.0,low_hit_list
+MOVE_ENUM,HIT_LOWL_MOVE,23,23,3.0,low_hit_list
+MOVE_ENUM,HIT_LOWR_MOVE,24,24,3.0,low_hit_list
+MOVE_ENUM,HIT_HIGH_HARDF_MOVE,25,25,3.0,hard_high_hit_list
+MOVE_ENUM,HIT_HIGH_HARDB_MOVE,26,26,3.0,hard_high_hit_list
+MOVE_ENUM,HIT_HIGH_HARDL_MOVE,27,27,3.0,hard_high_hit_list
+MOVE_ENUM,HIT_HIGH_HARDR_MOVE,28,28,3.0,hard_high_hit_list
+MOVE_ENUM,HIT_MID_HARDF_MOVE,29,29,3.0,hard_mid_hit_list
+MOVE_ENUM,HIT_MID_HARDB_MOVE,30,30,3.0,hard_mid_hit_list
+MOVE_ENUM,HIT_MID_HARDL_MOVE,31,31,3.0,hard_mid_hit_list
+MOVE_ENUM,HIT_MID_HARDR_MOVE,32,32,3.0,hard_mid_hit_list
+MOVE_ENUM,HIT_CROUCHF_MOVE,33,33,3.0,high_crouch_hit_list
+MOVE_ENUM,HIT_CROUCHB_MOVE,34,34,3.0,high_crouch_hit_list
+MOVE_ENUM,HIT_CROUCHL_MOVE,35,35,3.0,high_crouch_hit_list
+MOVE_ENUM,HIT_CROUCHR_MOVE,36,36,3.0,high_crouch_hit_list
+MOVE_ENUM,HIT_CROUCH_HARDF_MOVE,37,37,3.0,hard_crouch_hit_list
+MOVE_ENUM,HIT_CROUCH_HARDB_MOVE,38,38,3.0,hard_crouch_hit_list
+MOVE_ENUM,HIT_CROUCH_HARDL_MOVE,39,39,3.0,hard_crouch_hit_list
+MOVE_ENUM,HIT_CROUCH_HARDR_MOVE,40,40,3.0,hard_crouch_hit_list
+MOVE_ENUM,HIT_CROUCH_LOWF_MOVE,41,41,3.0,low_crouch_hit_list
+MOVE_ENUM,HIT_CROUCH_LOWB_MOVE,42,42,3.0,low_crouch_hit_list
+MOVE_ENUM,HIT_CROUCH_LOWL_MOVE,43,43,3.0,low_crouch_hit_list
+MOVE_ENUM,HIT_CROUCH_LOWR_MOVE,44,44,3.0,low_crouch_hit_list
+MOVE_ENUM,BLOCK_MOVE,45,45,16.4,from_blk_jump post_hit try_crouch uncrouch get_wall_reaction_type upd_anim2 Death_Reaction Do_Hits
+MOVE_ENUM,BLOCK_MOVE,45,9,0.3,check_jump
+MOVE_ENUM,BLOCK_PRE_HIGH_MOVE,46,46,3.0,try_crouch
+MOVE_ENUM,BLOCK_JUMPF_MOVE,52,52,3.0,block_air_list
+MOVE_ENUM,BLOCK_JUMPB_MOVE,57,57,3.0,block_air_list
+MOVE_ENUM,BLOCK_JUMPL_MOVE,62,62,3.0,block_air_list
+MOVE_ENUM,BLOCK_JUMPR_MOVE,67,67,3.0,block_air_list
+MOVE_ENUM,TAUNT_MOVE,71,71,0.6,Control start_anim3
+MOVE_ENUM,START_JUMP_MOVE,72,72,0.3,do_mblock
+MOVE_ENUM,THROW_MISS_MOVE,73,73,7.6,start_throw_or_tween_animation start_throw_or_tween_animation_immediately Check_For_Sequence_Interrupt Find_Active_Events check_throw
+MOVE_ENUM,AIR_THROW_MISS_MOVE,74,74,6.3,start_throw_or_tween_animation start_throw_or_tween_animation_immediately check_throw
+MOVE_ENUM,DROP_MOVE,79,79,5.3,check_shared default_end_anim upd_anim2 check_jump
+MOVE_ENUM,JUMPF_MOVE,82,82,0.6,check_jump do_mblock
+MOVE_ENUM,JUMPB_MOVE,85,85,0.6,check_jump do_mblock
+MOVE_ENUM,INTRO_MOVE,87,87,0.3,GameIntroduction
+MOVE_ENUM,FLY_MOVE,88,88,3.3,check_shared check_jump
+MOVE_ENUM,FLY_F_MOVE,89,89,0.3,Control
+MOVE_ENUM,FLY_B_MOVE,90,90,0.3,Control
+MOVE_ENUM,TECH_ROLLB_MOVE,93,93,0.3,Find_Active_Events
+MOVE_ENUM,VICTORY_MOVE,94,94,0.6,RoundEndNormalSequence RoundEndTimerSequence
+MOVE_ENUM,RISING_ATTACK_TRIANGLE,95,95,3.0,Do_Rising_Attack
+MOVE_ENUM,RISING_ATTACK_CIRCLE,96,96,3.0,Do_Rising_Attack
+MOVE_ENUM,RISING_ATTACK_CROSS,97,97,3.0,Do_Rising_Attack
+MOVE_ENUM,RISING_ATTACK_SQUARE,98,98,3.0,Do_Rising_Attack
+MOVE_ENUM,COUNTER1A_MOVE,99,99,1.0,upd_anim2
+MOVE_ENUM,COUNTER1C_MOVE,101,101,1.0,upd_anim2
+MOVE_ENUM,COUNTER2_MOVE,102,102,1.0,upd_anim2
+MOVE_ENUM,COUNTER3_MOVE,103,103,1.0,upd_anim2
+MOVE_ENUM,BODGE_MOVE,104,104,1.3,navigation_choose_move Control
+RENDER_TYPE,RENDER_SKIN3,4,4,0.3,Process_Character_Data
+RENDER_TYPE,RENDER_LIGHT_VOLUME,15,15,0.3,New_Process_Background
+SOUND_ENUM,GENERAL_GEN_WS03_SOUND,26,27,3.0,Update_Extra_Ptera
+SOUND_ENUM,MANHATTAN_STR_BG01_SOUND,526,563,0.3,GameEvents_StartEvent
+SOUND_ENUM,MANHATTAN_STR_BG02_SOUND,527,564,0.3,GameEvents_StartEvent
+SOUND_ENUM,SAVAGE_SAV_PT01_SOUND,547,584,3.0,Update_Extra_Ptera
+SOUND_ENUM,XMANSION_MAN_BB01_SOUND,556,593,3.0,StartCourtDoorsSlidingSound
+SOUND_ENUM,XMANSION_MAN_BB02_SOUND,557,594,3.0,StartCourtDoorsOpeningSound
+SOUND_ENUM,XMANSION_MAN_CH01_SOUND,561,598,3.0,FallingObjectCollisionCallback
+SOUND_ENUM,XMANSION_MAN_ES01_SOUND,565,602,3.0,StartElevatorSound
+SOUND_ENUM,DANGER_DAN_TE01_SOUND,594,631,3.0,DT_Update_Sound
+SOUND_ENUM,DANGER_DAN_TE02_SOUND,595,632,3.0,DT_Update_Sound
+SOUND_ENUM,CITADEL_CIT_PT01_SOUND,631,668,3.0,Update_Extra_Ptera
+SOUND_ENUM,EGYPT_APO_LF00_SOUND,635,672,3.0,Update_Extra_Apoc
+SOUND_ENUM,EGYPT_TMB_BF01_SOUND,638,675,3.0,Update_Extra_Apoc
+SOUND_ENUM,EGYPT_TMB_BR02_SOUND,640,677,1.0,MindControlObjectFrameCallback
+SOUND_ENUM,EGYPT_TMB_SP01_SOUND,648,685,3.0,Update_Extra_Apoc
+SOUND_MODE,Sound_Prologic,2,2,3.0,PlayPositionalSound
+SOUND_MODE,Sound_Digital,3,3,0.3,Calculate3DVolumes
+TIM2_gattr_type,TIM2_RGB24,2,2,3.0,ReadTIM2File
+TIM2_gattr_type,TIM2_RGB32,3,3,3.0,ReadTIM2File
+TIM2_gattr_type,TIM2_IDTEX8,5,5,6.0,ReadTIM2File Tim2GetMipMapPictureSize
+TRANSITION_ENUM,SHARED_INTERACTION_3,2,2,3.0,interaction_parameter_list
+TRANSITION_ENUM,SHARED_INTERACTION_4,3,3,3.0,interaction_parameter_list
+TRANSITION_ENUM,SHARED_INTERACTION_5,4,4,3.0,interaction_parameter_list
+TRANSITION_ENUM,SHARED_INTERACTION_6,5,5,3.0,interaction_parameter_list
+TRANSITION_ENUM,SHARED_INTERACTION_7,6,6,3.0,interaction_parameter_list
+TRANSITION_ENUM,SHARED_INTERACTION_8,7,7,3.0,interaction_parameter_list
+TRANSITION_ENUM,CYCLOPS_INTERACTION,8,8,3.0,interaction_parameter_list
+TRANSITION_ENUM,BEAST_INTERACTION,9,9,3.0,interaction_parameter_list
+TRANSITION_ENUM,PHOENIX_INTERACTION,10,10,3.0,interaction_parameter_list
+TRANSITION_ENUM,TOAD_INTERACTION,11,11,3.0,interaction_parameter_list
+TRANSITION_ENUM,MAGNETO_INTERACTION,12,12,3.0,interaction_parameter_list
+TRANSITION_ENUM,FORGE_INTERACTION,13,13,3.0,interaction_parameter_list
+TRANSITION_ENUM,HAVOK_INTERACTION,14,14,3.0,interaction_parameter_list
+TRANSITION_ENUM,DARKPHO_INTERACTION,15,15,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_START,16,16,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_2,17,17,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_3,18,18,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_4,19,19,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_5,20,20,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_6,21,21,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_7,22,22,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_8,23,23,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_9,24,24,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_10,25,25,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_11,26,26,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_12,27,27,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_13,28,28,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_14,29,29,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_15,30,30,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_16,31,31,3.0,interaction_parameter_list
+TRANSITION_ENUM,MANHATTAN_TRANSITION_END,32,32,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_2,33,33,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_3,34,34,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_4,35,35,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_5,36,36,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_6,37,37,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_7,38,38,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_8,39,39,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_9,40,40,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_10,41,41,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_11,42,42,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_12,43,43,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_13,44,44,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_14,45,45,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_15,46,46,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_16,47,47,3.0,interaction_parameter_list
+TRANSITION_ENUM,SAVAGE_TRANSITION_END,48,48,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_2,49,49,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_3,50,50,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_4,51,51,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_5,52,52,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_6,53,53,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_7,54,54,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_8,55,55,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_9,56,56,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_10,57,57,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_11,58,58,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_12,59,59,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_13,60,60,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_14,61,61,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_15,62,62,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_16,63,63,3.0,interaction_parameter_list
+TRANSITION_ENUM,XMANSION_TRANSITION_END,64,64,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_2,65,65,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_3,66,66,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_4,67,67,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_5,68,68,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_6,69,69,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_7,70,70,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_8,71,71,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_9,72,72,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_10,73,73,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_11,74,74,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_12,75,75,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_13,76,76,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_14,77,77,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_15,78,78,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_16,79,79,3.0,interaction_parameter_list
+TRANSITION_ENUM,DANGER_TRANSITION_END,80,80,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_2,81,81,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_3,82,82,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_4,83,83,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_5,84,84,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_6,85,85,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_7,86,86,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_8,87,87,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_9,88,88,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_10,89,89,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_11,90,90,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_12,91,91,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_13,92,92,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_14,93,93,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_15,94,94,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_16,95,95,3.0,interaction_parameter_list
+TRANSITION_ENUM,SPACE_TRANSITION_END,96,96,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_2,97,97,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_3,98,98,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_4,99,99,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_5,100,100,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_6,101,101,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_7,102,102,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_8,103,103,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_9,104,104,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_10,105,105,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_11,106,106,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_12,107,107,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_13,108,108,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_14,109,109,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_15,110,110,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_16,111,111,3.0,interaction_parameter_list
+TRANSITION_ENUM,MORLOCK_TRANSITION_END,112,112,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_2,113,113,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_3,114,114,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_4,115,115,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_5,116,116,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_6,117,117,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_7,118,118,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_8,119,119,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_9,120,120,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_10,121,121,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_11,122,122,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_12,123,123,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_13,124,124,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_14,125,125,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_15,126,126,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_16,127,127,3.0,interaction_parameter_list
+TRANSITION_ENUM,CITADEL_TRANSITION_END,128,128,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_2,129,129,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_3,130,130,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_4,131,131,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_5,132,132,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_6,133,133,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_7,134,134,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_8,135,135,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_9,136,136,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_10,137,137,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_11,138,138,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_12,139,139,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_13,140,140,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_14,141,141,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_15,142,142,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_16,143,143,3.0,interaction_parameter_list
+TRANSITION_ENUM,EGYPT_TRANSITION_END,144,144,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_2,145,145,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_3,146,146,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_4,147,147,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_5,148,148,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_6,149,149,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_7,150,150,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_8,151,151,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_9,152,152,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_10,153,153,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_11,154,154,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_12,155,155,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_13,156,156,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_14,157,157,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_15,158,158,3.0,interaction_parameter_list
+TRANSITION_ENUM,BAR_TRANSITION_16,159,159,3.0,interaction_parameter_list
+TRANSITION_SPLINE_ENUM,TRANSITION_SPLINE_3,2,2,3.0,spline_parameter_list
+TRANSITION_SPLINE_ENUM,TRANSITION_SPLINE_4,3,3,3.0,spline_parameter_list
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_6,5,5,9.0,MorlockParticleInfo SavageParticleInfo XMansionParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_7,6,6,6.0,MorlockParticleInfo SavageParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_8,7,7,9.0,CitadelParticleInfo MorlockParticleInfo SavageParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_10,9,9,3.0,XMansionParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_12,11,11,3.0,XMansionParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_13,12,12,3.0,DangerParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_14,13,13,3.0,DangerParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_15,14,14,3.0,ManhattanParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_16,15,15,3.0,ManhattanParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_18,17,17,3.0,DangerParticleInfo
+_ARENA_PARTICLE_EFFECT,ARENA_PARTICLE_19,18,18,3.0,DangerParticleInfo
+_CHARACTER_FX_COMMANDS,CHARACTER_FX_SET_BEAM_HIT_PARTICLE,37,37,1.0,ProcessGlobalCharEffectTrigger
+_CHARACTER_FX_COMMANDS,CHARACTER_FX_COMMAND_MAX,38,38,3.0,ProcessCharEffectTrigger
+_GameEventTrigger,GAME_EVENT_TRIGGER_PLAYER_BOTH_BOUND,2,2,3.0,GameEventCheck_System
+_GameEventTrigger,GAME_EVENT_TRIGGER_PARENT_OBJECT,3,3,3.0,GameEventsSetup_SystemTriggerFlags
+_ME_CHUNK_TYPE,ME_CHUNK_TRI_MESH,3,3,6.0,GetParentID RenderedChunk
+_ME_CHUNK_TYPE,ME_CHUNK_INSTANCE,4,4,9.3,GetParentID Initialise RenderedChunk New_Process_Background
+_ME_CHUNK_TYPE,ME_CHUNK_BONE,10,10,0.3,Process_Character_Data
+_ME_CHUNK_TYPE,ME_CHUNK_ASSIGNED_VAR,15,15,6.0,ExpandVariableData SetVariableStruct
+_ME_CHUNK_TYPE,ME_CHUNK_STRIP,16,16,0.3,New_ProcessMesh
+_ME_CHUNK_TYPE,ME_CHUNK_SPLINE,17,17,18.0,GameEventCheck_System GameEventUpdate_System GameEvents_EndEvent GetParentID IsGameChunkPtrASpline Spline_GetSplineForChunkID
+_ME_CHUNK_TYPE,ME_CHUNK_USERDATA,19,19,6.0,GetUserDataCount GetUserDataString
+_ME_CHUNK_TYPE,ME_CHUNK_LIGHT_EXPANDED,21,21,0.3,BuildLightDefs
+_ME_CHUNK_TYPE,ME_CHUNK_LIGHT_VOLUME,24,24,9.0,GetUserDataCount GetUserDataString SetVariableStruct
+_ME_ERROR,ME_NOT_MODX_FILE,2,2,3.0,Initialise
+_ME_ERROR,ME_CHUNK_INIT_FAILURE,4,4,3.0,Initialise
+_MODEL_FLGS,MODEL_USE_OFFSET,16,16,3.0,FX_SetupModel
+_MODEL_LIMB_FLGS,MODEL_LIMB_FLG_UNLINK,128,128,1.0,FX_AttachModelToLimb
+_PHOENIX_FX,PHOENIX_FX_L40_SPCL,38,38,4.0,FX_PHOENIX_ProcessEffectTrigger FX_PHOENIX_GameTaskUpdate
+_PHOENIX_FX,PHOENIX_FX_L50_SPCL,39,39,1.0,FX_PHOENIX_GameTaskUpdate
+_PHOENIX_FX,PHOENIX_FX_M00_SUPA,40,40,1.0,FX_PHOENIX_GameTaskUpdate
+_PHOENIX_FX,PHOENIX_FX_M01_SUPA,41,41,1.0,FX_PHOENIX_GameTaskUpdate
+_PHYSICS_BEHAVIOUR,PB_PATTERN_4,6,6,3.0,PhysicsModelSetBehaviour
+_PHYSIC_BODY_PARTS,PHYSIC_BODY_PARTS_MAX,13,13,3.0,UpdateAllCharacterPositions
+_PHYSIC_PARTICLE_EVENT,PHYSIC_PARTICLE_EVENT_BREAKING_GROUP,3,3,3.0,TriggerParticleEffect
+_PHYSIC_PARTICLE_EVENT,PHYSIC_PARTICLE_EVENT_MOVING_GROUP,4,4,3.0,TriggerParticleEffect
+_PHYSIC_SOUND_EVENT,PHYSIC_SOUND_EVENT_BREAKING_GROUP,3,3,3.0,TriggerSoundEffect
+_PHYSIC_SOUND_EVENT,PHYSIC_SOUND_EVENT_MOVING_GROUP,4,4,3.0,TriggerSoundEffect
+_PMEVAR_DEFINE,PMEVARD_OBJECTMAT_STONE,2,2,6.0,GetMaterialBounciness GetMaterialDensity
+_PMEVAR_DEFINE,PMEVARD_OBJECTMAT_CONCRETE,4,4,6.0,GetMaterialBounciness GetMaterialDensity
+_PMEVAR_DEFINE,PMEVARD_OBJECTMAT_METAL,8,8,6.0,GetMaterialBounciness GetMaterialDensity
+_PMEVAR_DEFINE,PMEVARD_OBJECTMAT_GLASS,16,16,6.0,GetMaterialBounciness GetMaterialDensity
+_PMEVAR_DEFINE,PMEVARD_OBJECTMAT_FOLIAGE,32,32,6.0,GetMaterialBounciness GetMaterialDensity
+_PMEVAR_DEFINE,PMEVARD_OBJECTMAT_PAPER,64,64,6.0,GetMaterialBounciness GetMaterialDensity
+_PMEVAR_DEFINE,PMEVARD_OBJECTMAT_GARBAGE,128,128,6.0,GetMaterialBounciness GetMaterialDensity
+_PMEVAR_DEFINE,PMEVARD_OBJECTMAT_CLOTH,256,256,6.0,GetMaterialBounciness GetMaterialDensity
+_PMEVAR_LABEL,PMEVAR_CHARACTERSTART,8,8,6.0,FindStartPoints GetCharacterArenaStartSubObjectID
+_PMEVAR_LABEL,PMEVAR_TOTAL,28,28,6.0,CountVariables New_BuildVarLists
+_PROJ_CTRL_FLGS,PROJ_CTRL_TRANSLATE_OFF,32,32,0.3,FX_StartProjectile
+_TOAD_FX,TOAD_FX_LENSE_CRACK,38,38,3.3,FX_TOAD_ProcessEffectTrigger FX_TOAD_GameTaskUpdate
+eMcProcStatus,McCreateDefault,2,2,1.0,MemCardCreateGame
+eMcProcStatus,McCreateGame,3,3,1.0,MemCardCreateGame
+eMcProcStatus,McCreateWait,4,4,1.0,MemCardCreateGame
+eMcProcStatus,McCreateDone,5,5,1.0,MemCardCreateGame
+eMcProcStatus,McReadNone,6,6,1.0,MemCardReadGame
+eMcProcStatus,McReadChDir,7,7,1.0,MemCardReadGame
+eMcProcStatus,McReadOpen,8,8,1.0,MemCardReadGame
+eMcProcStatus,McReadData,9,9,1.0,MemCardReadGame
+eMcProcStatus,McReadDone,10,10,1.0,MemCardReadGame
+eMcProcStatus,McSaveNone,11,11,1.0,MemCardSaveGame
+eMcProcStatus,McSaveOpen,13,13,1.0,MemCardSaveGame
+eMcProcStatus,McSaveData,14,14,1.0,MemCardSaveGame
+eMcProcStatus,McSaveDone,15,15,1.0,MemCardSaveGame
+eMcProcStatus,McSaveDefNone,16,16,1.0,McDefaultEnt
+eMcProcStatus,McOpenIconSys,17,17,1.0,McDefaultEnt
+eMcProcStatus,McWriteIconSys,18,18,1.0,McDefaultEnt
+eMcProcStatus,McCloseIconSys,19,19,1.0,McDefaultEnt
+eMcProcStatus,McOpenIcon,20,20,1.0,McDefaultEnt
+eMcProcStatus,McOpenIconSync,21,21,1.0,McDefaultEnt
+eMcProcStatus,McWriteIcon,22,22,1.0,McDefaultEnt
+eMcProcStatus,McCloseIcon,23,23,1.0,McDefaultEnt
+eTexTypes_t,TIM_FILE,2,2,1.3,CreateTexture New_CreateTexture
+eTexTypes_t,P2N_FILE,5,5,13.2,LoadObjectTextureWad Load_General_Presentation ProcessLoadingScreen feInitLoadMesh LoadFrontendTexture panel_texture_list
+eTexTypes_t,WAD_FILE,6,6,1.0,LoadFrontendTexture
+enBIS_CHARGE_TYPE,BIS_TAUNT,2,2,3.0,BishopEndAnimControl
+enEXIT_ASAP,IGM_EXIT_ASAP_RECORD_PLAYER,4,4,0.3,IGM_Do_Menu_Exit
+enEXIT_ASAP,IGM_EXIT_ASAP_RECORD_OPPONENT,5,5,3.0,Get_AI_Sequence
+enEXIT_ASAP,IGM_EXIT_ASAP_RECORD_PLAY_REPEAT,7,7,3.3,Play_Temp_AI_Sequence IGM_Do_Menu_Exit
+enIGM_LAST_PL_REC,IGM_LAST_PL_REC_DUMMY,2,2,6.0,Get_AI_Sequence Play_Temp_AI_Sequence
+enIGM_PRACTICE_MENU,IGM_PRACTICE_MENU_TOGGLE_MAIN,3,3,1.0,Update_Story_Continue
+enIGM_PRACTICE_MENU,IGM_PRACTICE_MENU_TOGGLE_PLAYER,4,4,1.3,Do_Practice_Toggle_Character IGM_Do_Menu_Directions
+enIGM_PRACTICE_MENU,IGM_PRACTICE_MENU_TOGGLE_ARENA,6,6,3.0,Update_Continue
+enIGM_PRACTICE_MENU,IGM_PRACTICE_MENU_TOGGLE_PLAYER_CONFIRM,7,7,6.0,Do_Practice_Toggle_Confirm Update_Continue
+enIGM_PRACTICE_MENU,IGM_PRACTICE_MENU_TOGGLE_OPPONENT_CONFIRM,8,8,3.0,Update_Continue
+enIGM_PRACTICE_MENU,IGM_PRACTICE_MENU_TOGGLE_ARENA_CONFIRM,9,9,6.0,Do_Practice_Toggle_Confirm Update_Continue
+enIGM_PRACTICE_MENU,IGM_PRACTICE_MENU_RECORD,10,10,3.0,Update_Continue
+enSCS_STEPS,SCS_END,6,6,0.3,Update_Story_Char_Select
+enSTUN_REACTION,STUN_CLEAR_COUNTER,2,2,0.3,Process_Stun_Reaction
+enSTUN_REACTION,STUN_CLEAR_STATE,3,3,0.3,Process_Stun_Reaction
+enWS_SIDE,WS_CENTER,2,2,6.0,Start_Word_Slide g_WS_Move
+enumMCForceFlags,MCFORCE_Format,2,2,3.0,MC_InitiateSave
+enumProcessTask,TASK_IDLE,-1,4294967295,3.0,process_task
+enumProcessTask,TASK_SAVEFILE,5,5,1.0,MC_Control
+enumProcessTask,TASK_READFILE,6,6,1.0,MC_Control
+sceMpegCbType,sceMpegCbStopDMA,2,2,3.0,videoDecCreate
+sceMpegCbType,sceMpegCbRestartDMA,3,3,3.0,videoDecCreate
+sceMpegCbType,sceMpegCbTimeStamp,5,5,3.0,videoDecCreate
+triggers,FREEZE_MOVE_TRIGGER,33,35,0.3,Pre_Scan_Triggers_To_Frame
+triggers,HIT_TRANSITION_TRIGGER,87,90,0.3,Scan_Triggers_To_Frame
+triggers,SUPERMETER_TRIGGER,124,134,0.3,Scan_Triggers_To_Frame
+triggers,SUPERMETER256_TRIGGER,125,135,0.3,Scan_Triggers_To_Frame
+triggers,UNLINK_TRIGGER,132,142,0.3,Scan_Triggers_To_Frame
+triggers,SWAP_ANIMATION_TRIGGER,138,152,0.3,Swap_Character_Animation
+triggers,PARTICLE_LOADCHARACTER_TRIGGER,179,195,3.0,Particle_Trigger_Event

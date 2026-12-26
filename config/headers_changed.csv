@@ -1,0 +1,28 @@
+file,header,change,evidence
+XMen3/SOURCE/Gamecode/arcade.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/cmb_rate.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/defines.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/joypadShared.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/Local.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/Menu.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/params.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/Practice.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/fe_audioUtil.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/Main.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+PS2/mpegmovie/mpegmovie.cpp,header_inline.h,add,its first function returns nothing and has no double jump in front of the epilogue
+XMen3/SOURCE/Gamecode/Frontend.cpp,header_inline.h,remove,its first function has the double jump
+PS2/Renderer/StateMngr.cpp,header_inline.h,remove,optimised in this release: no function of the file differs without it
+PS2/Renderer/ps2Timer.cpp,header_inline.h,remove,optimised in this release: no function of the file differs without it
+PS2/Renderer/ps2_3dfont.cpp,header_inline.h,remove,optimised in this release: no function of the file differs without it
+Paradox/Anim/pxAnimate.cpp,header_inline.h,remove,optimised in this release: no function of the file differs without it
+XMen3/SOURCE/Gamecode/GameInit.cpp,header_inline.h,remove,optimised in this release: no function of the file differs without it
+XMen3/SOURCE/Gamecode/Gameload.cpp,header_inline.h,remove,optimised in this release: no function of the file differs without it
+XMen3/SOURCE/Gamecode/INTRO.cpp,header_inline.h,remove,optimised in this release: no function of the file differs without it
+XMen3/SOURCE/Gamecode/InGame_Sprites.cpp,header_inline.h,remove,optimised in this release: no function of the file differs without it
+XMen3/SOURCE/Gamecode/present.cpp,PS2/Renderer/path3.h,add,"its text ""*** ERROR: PATH3 being used..."" stands behind those of PxDebug.h at 0x0029EEB0; without it a CONSTANTS line"
+XMen3/SOURCE/Gamecode/Extras.cpp,PS2/Renderer/path3.h,add,the same: without it a CONSTANTS line
+XMen3/SOURCE/Gamecode/story.cpp,PS2/Renderer/path3.h,remove,"the text isn't there: PxDebug.h's end at 0x002B1DE0, and "" new map id = %d"" follows; with it a CONSTANTS line"
+XMen3/SOURCE/Gamecode/AI.cpp,PS2/Renderer/path3.h,remove,"behind the texts of PxDebug.h at 0x0027E480 follows ""\seq_00.bin"" at once"
+XMen3/SOURCE/Gamecode/AI.cpp,graphlib.h,add,Find_Active_Events and func_00106E98 use tgtGet_Sub_Object_Position
+XMen3/SOURCE/Gamecode/INTRO.cpp,PS2/Renderer/path3.h,add,"the constants between ingame_text.cpp's texts and JoyPad.cpp's (0x00293BC8 to 0x00293CF4) are PxDebug.h's five and ""*** ERROR: PATH3 being used..."""

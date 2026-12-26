@@ -1,0 +1,1099 @@
+address,size,name,how sure,from
+0x00100008,172,zerobss,sure,X-Men - Next Dimension (USA)
+0x001000B8,8,_exit,likely,Activision Anthology (USA)
+0x001000C0,8,_root,likely,Activision Anthology (USA)
+0x001F2970,84,__do_global_dtors,likely,Devil Kings (USA)
+0x001F29C8,176,__do_global_ctors,sure,Devil Kings (USA)
+0x001F2A78,32,__main,sure,Devil Kings (USA)
+0x001F2A98,48,exit,sure,Devil Kings (USA)
+0x001F2AC8,224,__floatdisf,sure,Crazy Taxi (USA)
+0x001F2BA8,300,__pack_d,sure,Super Trucks Racing (USA)
+0x001F2CD8,156,__unpack_d,sure,Super Trucks Racing (USA)
+0x001F2D78,576,_fpadd_parts,sure,Super Trucks Racing (USA)
+0x001F2FB8,88,dpadd,sure,Super Trucks Racing (USA)
+0x001F3010,100,dpsub,sure,Super Trucks Racing (USA)
+0x001F3078,680,dpmul,sure,Super Trucks Racing (USA)
+0x001F3320,360,dpdiv,sure,Super Trucks Racing (USA)
+0x001F3488,276,__fpcmp_parts_d,sure,Super Trucks Racing (USA)
+0x001F35A0,76,dpcmp,sure,Super Trucks Racing (USA)
+0x001F35F0,184,litodp,sure,Super Trucks Racing (USA)
+0x001F36A8,148,dptoli,sure,Super Trucks Racing (USA)
+0x001F3740,160,dptoul,sure,Super Trucks Racing (USA)
+0x001F37E0,56,__negdf2,sure,Super Trucks Racing (USA)
+0x001F3818,44,__make_dp,sure,Super Trucks Racing (USA)
+0x001F3848,84,dptofp,sure,Super Trucks Racing (USA)
+0x001F38A0,268,__pack_f,sure,Super Trucks Racing (USA)
+0x001F39B0,144,__unpack_f,sure,Super Trucks Racing (USA)
+0x001F3A40,564,_fpadd_parts,sure,Super Trucks Racing (USA)
+0x001F3C78,88,fpadd,sure,Super Trucks Racing (USA)
+0x001F3CD0,100,fpsub,sure,Super Trucks Racing (USA)
+0x001F3D38,500,fpmul,sure,Super Trucks Racing (USA)
+0x001F3F30,352,fpdiv,sure,Super Trucks Racing (USA)
+0x001F4090,276,__fpcmp_parts_f,sure,Super Trucks Racing (USA)
+0x001F41A8,76,fpcmp,sure,Super Trucks Racing (USA)
+0x001F41F8,184,sitofp,sure,Super Trucks Racing (USA)
+0x001F42B0,140,fptosi,sure,Super Trucks Racing (USA)
+0x001F4340,152,fptoui,sure,Super Trucks Racing (USA)
+0x001F43D8,56,__negsf2,sure,Super Trucks Racing (USA)
+0x001F4410,44,__make_fp,sure,Super Trucks Racing (USA)
+0x001F4440,64,fptodp,sure,Super Trucks Racing (USA)
+0x001F4480,120,__builtin_delete,sure,Super Trucks Racing (USA)
+0x001F44F8,48,_$_9type_info,sure,Super Trucks Racing (USA)
+0x001F4528,64,__eq__C9type_infoRC9type_info,sure,Super Trucks Racing (USA)
+0x001F4568,36,__rtti_class,sure,Super Trucks Racing (USA)
+0x001F4590,32,__rtti_si,sure,Super Trucks Racing (USA)
+0x001F45B0,28,__rtti_user,sure,Super Trucks Racing (USA)
+0x001F45D0,44,dcast__C16__user_type_infoRC9type_infoiPvPC9type_infoT3,sure,Super Trucks Racing (USA)
+0x001F4600,148,dcast__C14__si_type_infoRC9type_infoiPvPC9type_infoT3,sure,Super Trucks Racing (USA)
+0x001F4698,472,dcast__C17__class_type_infoRC9type_infoiPvPC9type_infoT3,sure,Super Trucks Racing (USA)
+0x001F4870,32,__17__class_type_infoPCcPCQ217__class_type_info9base_infoUi,sure,Super Trucks Racing (USA)
+0x001F4890,80,__tf17__class_type_info,sure,Super Trucks Racing (USA)
+0x001F48E0,28,_$_17__class_type_info,sure,Super Trucks Racing (USA)
+0x001F4900,28,__14__si_type_infoPCcRC16__user_type_info,sure,Super Trucks Racing (USA)
+0x001F4920,80,__tf14__si_type_info,sure,Super Trucks Racing (USA)
+0x001F4970,28,_$_14__si_type_info,sure,Super Trucks Racing (USA)
+0x001F4990,24,__16__user_type_infoPCc,sure,Super Trucks Racing (USA)
+0x001F49A8,80,__tf16__user_type_info,sure,Super Trucks Racing (USA)
+0x001F49F8,28,_$_16__user_type_info,sure,Super Trucks Racing (USA)
+0x001F4A18,48,_$_10bad_typeid,sure,Super Trucks Racing (USA)
+0x001F4A48,20,__10bad_typeid,sure,Super Trucks Racing (USA)
+0x001F4A60,80,__tf10bad_typeid,sure,Super Trucks Racing (USA)
+0x001F4AB0,48,_$_8bad_cast,sure,Super Trucks Racing (USA)
+0x001F4AE0,20,__8bad_cast,sure,Super Trucks Racing (USA)
+0x001F4AF8,80,__tf8bad_cast,sure,Super Trucks Racing (USA)
+0x001F4B48,32,__ne__C9type_infoRC9type_info,sure,Super Trucks Racing (USA)
+0x001F4B68,8,name__C9type_info,sure,Super Trucks Racing (USA)
+0x001F4B70,24,__9type_infoPCc,sure,Super Trucks Racing (USA)
+0x001F4B88,64,__tf9type_info,sure,Super Trucks Racing (USA)
+0x001F4BC8,12,__default_terminate,sure,Super Trucks Racing (USA)
+0x001F4BD8,36,__terminate,sure,Super Trucks Racing (USA)
+0x001F4C00,44,__throw_type_match,sure,Super Trucks Racing (USA)
+0x001F4C30,8,__empty,sure,Super Trucks Racing (USA)
+0x001F4C38,84,new_eh_context,sure,Super Trucks Racing (USA)
+0x001F4C90,36,__get_eh_context,sure,Super Trucks Racing (USA)
+0x001F4CB8,40,__get_eh_info,sure,Super Trucks Racing (USA)
+0x001F4CE0,40,eh_context_initialize,sure,Super Trucks Racing (USA)
+0x001F4D08,104,eh_context_static,sure,Super Trucks Racing (USA)
+0x001F4D70,40,__get_dynamic_handler_chain,sure,Super Trucks Racing (USA)
+0x001F4D98,376,__sjthrow,sure,Super Trucks Racing (USA)
+0x001F4F10,352,__sjpopnthrow,sure,Super Trucks Racing (USA)
+0x001F5070,8,__get_eh_table_version,sure,Super Trucks Racing (USA)
+0x001F5078,8,__get_eh_table_language,sure,Super Trucks Racing (USA)
+0x001F5080,216,old_find_exception_handler,sure,Super Trucks Racing (USA)
+0x001F5158,324,find_exception_handler,sure,Super Trucks Racing (USA)
+0x001F52A0,136,get_reg_addr,sure,Super Trucks Racing (USA)
+0x001F5328,124,copy_reg,sure,Super Trucks Racing (USA)
+0x001F53A8,140,next_stack_level,sure,Super Trucks Racing (USA)
+0x001F5438,8,__unwinding_cleanup,sure,Super Trucks Racing (USA)
+0x001F5440,816,throw_helper,sure,Super Trucks Racing (USA)
+0x001F5770,476,__throw,sure,Super Trucks Racing (USA)
+0x001F5950,484,__rethrow,sure,Super Trucks Racing (USA)
+0x001F5B38,96,__muldi3,sure,Deadlands (Unreleased)
+0x001F5B98,56,terminate__Fv,sure,Deadlands (Unreleased)
+0x001F5BD0,16,set_unexpected__FPFv_v,sure,Deadlands (Unreleased)
+0x001F5BE0,60,unexpected__Fv,sure,Deadlands (Unreleased)
+0x001F5C20,32,__cp_eh_info,sure,Deadlands (Unreleased)
+0x001F5C40,56,__start_cp_handler,sure,Deadlands (Unreleased)
+0x001F5C78,40,__eh_alloc,sure,Deadlands (Unreleased)
+0x001F5CA0,28,__eh_free,sure,Deadlands (Unreleased)
+0x001F5CC0,108,__cplus_type_matcher,sure,Deadlands (Unreleased)
+0x001F5D30,144,__cp_push_exception,sure,Deadlands (Unreleased)
+0x001F5DC0,196,__cp_pop_exception,sure,Deadlands (Unreleased)
+0x001F5E88,48,__uncatch_exception,sure,Deadlands (Unreleased)
+0x001F5EB8,404,__check_eh_spec,sure,Deadlands (Unreleased)
+0x001F604C,16,sub_1782EC,sure,Resident Evil 4
+0x001F605C,8,sub_1782FC,sure,Resident Evil 4
+0x001F6064,140,sub_178304,sure,Resident Evil 4
+0x001F60F0,128,__throw_bad_typeid,sure,Gravenville Ghost Master Chronicles
+0x001F6170,52,uncaught_exception__Fv,sure,Gravenville Ghost Master Chronicles
+0x001F61A8,40,what__C9exception,sure,Gravenville Ghost Master Chronicles
+0x001F61D0,48,_$_13bad_exception,sure,Gravenville Ghost Master Chronicles
+0x001F6200,20,__13bad_exception,sure,Gravenville Ghost Master Chronicles
+0x001F6218,80,__tf13bad_exception,sure,Gravenville Ghost Master Chronicles
+0x001F6268,48,_$_9exception,sure,Gravenville Ghost Master Chronicles
+0x001F6298,20,__9exception,sure,Gravenville Ghost Master Chronicles
+0x001F62B0,64,__tf9exception,sure,Gravenville Ghost Master Chronicles
+0x001F62F0,68,decode_uleb128,sure,Gravenville Ghost Master Chronicles
+0x001F6338,80,decode_sleb128,sure,Gravenville Ghost Master Chronicles
+0x001F6388,252,fde_merge,sure,Gravenville Ghost Master Chronicles
+0x001F6488,612,end_fde_sort,sure,Gravenville Ghost Master Chronicles
+0x001F66F0,72,count_fdes,sure,Gravenville Ghost Master Chronicles
+0x001F6738,136,add_fdes,sure,Gravenville Ghost Master Chronicles
+0x001F67C0,316,frame_init,sure,Gravenville Ghost Master Chronicles
+0x001F6900,228,find_fde,sure,Gravenville Ghost Master Chronicles
+0x001F69E8,260,extract_cie_info,sure,Gravenville Ghost Master Chronicles
+0x001F6AF0,920,execute_cfa_insn,sure,Gravenville Ghost Master Chronicles
+0x001F6E88,40,__register_frame_info,sure,Gravenville Ghost Master Chronicles
+0x001F6EB0,48,__register_frame,sure,Gravenville Ghost Master Chronicles
+0x001F6EE0,40,__register_frame_info_table,sure,Gravenville Ghost Master Chronicles
+0x001F6F08,48,__register_frame_table,sure,Gravenville Ghost Master Chronicles
+0x001F6F38,120,__deregister_frame_info,sure,Gravenville Ghost Master Chronicles
+0x001F6FB0,32,__deregister_frame,sure,Gravenville Ghost Master Chronicles
+0x001F6FD0,472,__frame_state_for,sure,Gravenville Ghost Master Chronicles
+0x001F71A8,372,fde_split,sure,Gravenville Ghost Master Chronicles
+0x001F7320,36,before__C9type_infoRC9type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7348,1224,__throw_type_match_rtti,sure,Gravenville Ghost Master Chronicles
+0x001F7810,80,__is_pointer__FPv,sure,Gravenville Ghost Master Chronicles
+0x001F7860,32,__rtti_ptr,sure,Gravenville Ghost Master Chronicles
+0x001F7880,36,__rtti_attr,sure,Gravenville Ghost Master Chronicles
+0x001F78A8,28,__rtti_func,sure,Gravenville Ghost Master Chronicles
+0x001F78C8,28,__rtti_ptmf,sure,Gravenville Ghost Master Chronicles
+0x001F78E8,28,__rtti_ptmd,sure,Gravenville Ghost Master Chronicles
+0x001F7908,28,__rtti_array,sure,Gravenville Ghost Master Chronicles
+0x001F7928,172,__dynamic_cast,sure,Gravenville Ghost Master Chronicles
+0x001F79D8,52,__tfv,sure,Gravenville Ghost Master Chronicles
+0x001F7A10,52,__tfx,sure,Gravenville Ghost Master Chronicles
+0x001F7A48,52,__tfl,sure,Gravenville Ghost Master Chronicles
+0x001F7A80,52,__tfi,sure,Gravenville Ghost Master Chronicles
+0x001F7AB8,52,__tfs,sure,Gravenville Ghost Master Chronicles
+0x001F7AF0,52,__tfb,sure,Gravenville Ghost Master Chronicles
+0x001F7B28,52,__tfc,sure,Gravenville Ghost Master Chronicles
+0x001F7B60,52,__tfw,sure,Gravenville Ghost Master Chronicles
+0x001F7B98,52,__tfr,sure,Gravenville Ghost Master Chronicles
+0x001F7BD0,52,__tfd,sure,Gravenville Ghost Master Chronicles
+0x001F7C08,52,__tff,sure,Gravenville Ghost Master Chronicles
+0x001F7C40,52,__tfUi,sure,Gravenville Ghost Master Chronicles
+0x001F7C78,52,__tfUl,sure,Gravenville Ghost Master Chronicles
+0x001F7CB0,52,__tfUx,sure,Gravenville Ghost Master Chronicles
+0x001F7CE8,52,__tfUs,sure,Gravenville Ghost Master Chronicles
+0x001F7D20,52,__tfUc,sure,Gravenville Ghost Master Chronicles
+0x001F7D58,52,__tfSc,sure,Gravenville Ghost Master Chronicles
+0x001F7D90,80,__tf17__array_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7DE0,28,_$_17__array_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7E00,80,__tf16__ptmd_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7E50,28,_$_16__ptmd_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7E70,80,__tf16__ptmf_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7EC0,28,_$_16__ptmf_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7EE0,80,__tf16__func_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7F30,28,_$_16__func_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7F50,80,__tf19__builtin_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7FA0,28,_$_19__builtin_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F7FC0,80,__tf16__attr_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F8010,28,_$_16__attr_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F8030,80,__tf19__pointer_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F8080,28,_$_19__pointer_type_info,sure,Gravenville Ghost Master Chronicles
+0x001F80A0,160,sceGsResetPath,sure,Gravenville Ghost Master Chronicles
+0x001F8140,140,sceGsSyncPath,sure,Nickelodeon Rocket Power - Beach Bandits (USA)
+0x001F81D0,164,sceSdRemoteInit,sure,Monster Jam - Maximum Destruction (Europe)
+0x001F8278,132,sceSdTransToIOP,sure,Monster Jam - Maximum Destruction (Europe)
+0x001F8300,16,sceSdCallBack,sure,Monster Jam - Maximum Destruction (Europe)
+0x001F8310,496,sceSdRemote,sure,Monster Jam - Maximum Destruction (Europe)
+0x001F8500,212,sceSdRemoteCallbackInit,sure,Monster Jam - Maximum Destruction (Europe)
+0x001F85D8,100,_sdrCBThread,sure,Monster Jam - Maximum Destruction (Europe)
+0x001F8640,224,_sdrCB,sure,Monster Jam - Maximum Destruction (Europe)
+0x001F8720,400,sceGsResetGraph,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F88B0,12,sceGsGetGParam,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F88C0,624,sceGsSetDefDispEnv,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F8B30,188,sceGsPutDispEnv,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F8BF0,484,sceGsSetDefDrawEnv,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F8DD8,260,sceGsSetDefClear,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F8EE0,232,sceGsPutDrawEnv,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F8FC8,664,sceGsSetDefDBuff,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F9260,92,sceGsSwapDBuff,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F92C0,148,sceGsSyncV,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F9358,484,sceGsSetDefLoadImage,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F9540,320,sceGsSetDefStoreImage,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F9680,380,sceGsExecLoadImage,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F9800,1676,sceGsExecStoreImage,sure,Pac-Man World 2 (USA) (v1.00)
+0x001F9E90,136,sceGsSetHalfOffset,sure,Dream Audition 3 (Japan)
+0x001F9F18,480,sceGsSetDefDrawEnv2,sure,Dream Audition 3 (Japan)
+0x001FA0F8,200,sceGszbufaddr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA1C0,52,memclr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA1F8,40,sceDmaGetChan,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA220,220,sceDmaReset,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA300,16,sceDmaDebug,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA310,472,sceDmaPutEnv,sure,NBA ShootOut 2001 (USA)
+0x001FA4E8,56,sceDmaGetEnv,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA520,40,sceDmaPutStallAddr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA548,216,sceDmaSend,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA620,228,sceDmaSendN,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA708,228,sceDmaSendI,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA7F0,196,sceDmaRecv,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA8B8,236,sceDmaRecvN,sure,XGRA - Extreme G Racing Association (USA)
+0x001FA9A8,240,sceDmaRecvI,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAA98,196,sceDmaSync,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAB60,208,sceDmaWatch,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAC30,72,sceDmaPause,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAC78,20,sceDmaRestart,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAC90,20,sceDevVu0CheckBusy,sure,XGRA - Extreme G Racing Association (USA)
+0x001FACA8,20,sceDevVu0Reset,sure,XGRA - Extreme G Racing Association (USA)
+0x001FACC0,96,sceDevVu0Pause,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAD20,80,sceDevVu0Continue,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAD70,48,sceDevVu0PutDBit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FADA0,48,sceDevVu0PutTBit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FADD0,16,sceDevVu0GetDBit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FADE0,16,sceDevVu0GetTBit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FADF0,64,sceDevVu0Sync,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAE30,16,sceDevVu0Exec,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAE40,12,sceDevVu0GetTpc,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAE50,224,sceDevVu0GetCnd,sure,XGRA - Extreme G Racing Association (USA)
+0x001FAF30,364,sceDevVu0PutCnd,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB0A0,44,sceVuCheckBusy,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB0D0,64,sceVu0MemWriteQ,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB110,68,sceVu0MemReadQ,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB158,20,sceDevVu1Reset,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB170,96,sceDevVu1Pause,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB1D0,80,sceDevVu1Continue,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB220,48,sceDevVu1PutDBit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB250,48,sceDevVu1PutTBit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB280,16,sceDevVu1GetDBit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB290,16,sceDevVu1GetTBit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB2A0,72,sceDevVu1Sync,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB2E8,16,sceDevVu1Exec,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB2F8,36,sceDevVu1GetTpc,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB320,396,sceDevVu1GetCnd,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB4B0,328,sceDevVu1PutCnd,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB5F8,36,sceDevVif0Reset,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB620,104,sceDevVif0Pause,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB688,60,sceDevVif0Continue,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB6C8,32,sceDevVif0PutErr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB6E8,16,sceDevVif0GetErr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB6F8,80,sceDevVif0Sync,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB748,384,sceDevVif0GetCnd,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB8C8,92,sceDevVif0PutFifo,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB928,36,sceDevVif1Reset,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB950,104,sceDevVif1Pause,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB9B8,60,sceDevVif1Continue,sure,XGRA - Extreme G Racing Association (USA)
+0x001FB9F8,32,sceDevVif1PutErr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FBA18,16,sceDevVif1GetErr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FBA28,80,sceDevVif1Sync,sure,XGRA - Extreme G Racing Association (USA)
+0x001FBA78,472,sceDevVif1GetCnd,sure,XGRA - Extreme G Racing Association (USA)
+0x001FBC50,92,sceDevVif1PutFifo,sure,XGRA - Extreme G Racing Association (USA)
+0x001FBCB0,96,sceDevVif1GetFifo,sure,XGRA - Extreme G Racing Association (USA)
+0x001FBD10,276,_send_to_iop,sure,XGRA - Extreme G Racing Association (USA)
+0x001FBE28,320,scePadInit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FBF68,156,scePadInit2,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC008,128,scePadEnd,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC088,484,scePadPortOpen,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC270,184,scePadPortClose,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC328,96,scePadGetDmaStr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC388,80,scePadGetFrameCount,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC3D8,124,scePadRead,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC458,120,scePadGetState,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC4D0,52,scePadStateIntToStr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC508,100,scePadSetReqState,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC570,80,scePadGetReqState,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC5C0,52,scePadReqIntToStr,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC5F8,288,scePadInfoAct,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC718,284,scePadInfoComb,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC838,312,scePadInfoMode,sure,XGRA - Extreme G Racing Association (USA)
+0x001FC970,180,scePadSetMainMode,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCA28,192,scePadSetActDirect,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCAE8,216,scePadSetActAlign,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCBC0,180,scePadGetButtonMask,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCC78,176,scePadSetButtonInfo,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCD28,92,scePadInfoPressMode,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCD88,84,scePadEnterPressMode,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCDE0,84,scePadExitPressMode,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCE38,204,scePadSetVrefParam,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCF08,100,scePadGetPortMax,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCF70,104,scePadGetSlotMax,sure,XGRA - Extreme G Racing Association (USA)
+0x001FCFD8,100,scePadGetModVersion,sure,XGRA - Extreme G Racing Association (USA)
+0x001FD040,104,scePadSetWarningLevel,sure,XGRA - Extreme G Racing Association (USA)
+0x001FD0A8,16,sceGifPkInit,sure,XGRA - Extreme G Racing Association (USA)
+0x001FD0B8,16,sceGifPkReset,sure,XGRA - Extreme G Racing Association (USA)
+0x001FD0C8,88,sceGifPkTerminate,sure,XGRA - Extreme G Racing Association (USA)
+0x001FD120,20,sceGifPkSize,sure,XGRA - Extreme G Racing Association (USA)
+0x001FD138,116,sceGifPkCnt,sure,Dakar 2 (Europe)
+0x001FD1B0,152,sceGifPkRef,sure,Dakar 2 (Europe)
+0x001FD248,116,sceGifPkEnd,sure,Dakar 2 (Europe)
+0x001FD2C0,20,sceGifPkReserve,sure,Dakar 2 (Europe)
+0x001FD2D8,24,sceGifPkOpenGifTag,sure,Dakar 2 (Europe)
+0x001FD2F0,164,sceGifPkCloseGifTag,sure,Dakar 2 (Europe)
+0x001FD398,40,sceGifPkAddGsData,sure,Dakar 2 (Europe)
+0x001FD3C0,36,sceGifPkAddGsAD,sure,Dakar 2 (Europe)
+0x001FD3E8,16,sceVif1PkInit,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD3F8,16,sceVif1PkReset,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD408,88,sceVif1PkTerminate,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD460,20,sceVif1PkSize,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD478,88,sceVif1PkCnt,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD4D0,152,sceVif1PkRef,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD568,112,sceVif1PkCall,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD5D8,88,sceVif1PkRet,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD630,88,sceVif1PkEnd,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD688,144,sceVif1PkOpenUpkCode,sure,Ever 17 - The Out of Infinity (Japan)
+0x001FD718,88,sceVif1PkCloseUpkCode,sure,Disney Golf (Europe)
+0x001FD770,88,sceVif1PkOpenDirectCode,sure,Disney Golf (Europe)
+0x001FD7C8,44,sceVif1PkCloseDirectCode,sure,Disney Golf (Europe)
+0x001FD7F8,24,sceVif1PkOpenGifTag,sure,Disney Golf (Europe)
+0x001FD810,164,sceVif1PkCloseGifTag,sure,Disney Golf (Europe)
+0x001FD8B8,124,sceVif1PkAlign,sure,Disney Golf (Europe)
+0x001FD938,20,sceVif1PkAddCode,sure,"its callers here: SetPacketClearStencil and 13 more, whose American source has this name"
+0x001FD950,20,sceVif1PkAddData,sure,"its callers here: ps2DrawSortedAndClippedModel and SetShadowVIFPkt, whose American source has this name"
+0x001FD968,20,sceVif1PkAddUpkData32,likely,Men in Black II - Alien Escape (Europe)
+0x001FD980,80,sceVif1PkAddUpkData128,sure,Men in Black II - Alien Escape (Europe)
+0x001FD9D0,40,sceVif1PkAddGsData,sure,Men in Black II - Alien Escape (Europe)
+0x001FD9F8,48,sceVif1PkAddGsAD,sure,Men in Black II - Alien Escape (Europe)
+0x001FDA28,200,sceVif1PkRefMpg,sure,send_render_code_pkt calls it as the American one does
+0x001FDAF0,116,sceVif1PkAddUpkData128N,sure,Fantastic Fortune 2 (Japan)
+0x001FDB68,44,sceVu0ApplyMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FDB98,68,sceVu0MulMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FDBE0,28,sceVu0OuterProduct,sure,J. League Winning Eleven 6 (Japan)
+0x001FDC00,36,sceVu0InnerProduct,sure,J. League Winning Eleven 6 (Japan)
+0x001FDC28,60,sceVu0Normalize,sure,J. League Winning Eleven 6 (Japan)
+0x001FDC68,68,sceVu0TransposeMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FDCB0,108,sceVu0InversMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FDD20,32,sceVu0DivVector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDD40,32,sceVu0DivVectorXYZ,sure,J. League Winning Eleven 6 (Japan)
+0x001FDD60,40,sceVu0InterVector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDD88,20,sceVu0AddVector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDDA0,20,sceVu0SubVector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDDB8,20,sceVu0MulVector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDDD0,24,sceVu0ScaleVector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDDE8,44,sceVu0TransMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FDE18,12,sceVu0CopyVector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDE28,36,sceVu0CopyMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FDE50,16,sceVu0FTOI4Vector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDE60,16,sceVu0FTOI0Vector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDE70,16,sceVu0ITOF4Vector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDE80,16,sceVu0ITOF0Vector,sure,J. League Winning Eleven 6 (Japan)
+0x001FDE90,40,sceVu0UnitMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FDEB8,116,_sceVu0ecossin,sure,J. League Winning Eleven 6 (Japan)
+0x001FDF30,164,sceVu0RotMatrixZ,sure,J. League Winning Eleven 6 (Japan)
+0x001FDFD8,168,sceVu0RotMatrixX,sure,J. League Winning Eleven 6 (Japan)
+0x001FE080,168,sceVu0RotMatrixY,sure,J. League Winning Eleven 6 (Japan)
+0x001FE128,80,sceVu0RotMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FE178,36,sceVu0ClampVector,sure,J. League Winning Eleven 6 (Japan)
+0x001FE1A0,176,sceVu0CameraMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FE250,192,sceVu0NormalLightMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FE310,104,sceVu0LightColorMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FE378,260,sceVu0ViewScreenMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FE480,400,sceVu0DropShadowMatrix,sure,J. League Winning Eleven 6 (Japan)
+0x001FE610,88,sceVu0RotTransPersN,sure,J. League Winning Eleven 6 (Japan)
+0x001FE668,68,sceVu0RotTransPers,sure,J. League Winning Eleven 6 (Japan)
+0x001FE6B0,28,sceVu0CopyVectorXYZ,sure,J. League Winning Eleven 6 (Japan)
+0x001FE6D0,44,sceVu0InterVectorXYZ,sure,J. League Winning Eleven 6 (Japan)
+0x001FE700,24,sceVu0ScaleVectorXYZ,sure,J. League Winning Eleven 6 (Japan)
+0x001FE718,72,sceVu0ClipScreen,sure,J. League Winning Eleven 6 (Japan)
+0x001FE760,96,sceVu0ClipScreen3,sure,J. League Winning Eleven 6 (Japan)
+0x001FE7C0,140,sceVu0ClipAll,sure,J. League Winning Eleven 6 (Japan)
+0x001FE850,92,sceVpu0Reset,sure,J. League Winning Eleven 6 (Japan)
+0x001FE8B0,36,CB_DelayTh,sure,J. League Winning Eleven 6 (Japan)
+0x001FE8D8,104,sceCdDelayThread,sure,J. League Winning Eleven 6 (Japan)
+0x001FE940,84,sceCdCallback,sure,J. League Winning Eleven 6 (Japan)
+0x001FE998,160,_sceCd_cd_callback,sure,J. League Winning Eleven 6 (Japan)
+0x001FEA38,188,_Cdvd_cbLoop,sure,J. League Winning Eleven 6 (Japan)
+0x001FEAF8,212,sceCdInitEeCB,sure,J. League Winning Eleven 6 (Japan)
+0x001FEBD0,160,_sceCd_cd_read_intr,sure,J. League Winning Eleven 6 (Japan)
+0x001FEC70,148,cmd_sem_init,sure,J. League Winning Eleven 6 (Japan)
+0x001FED08,128,cdvd_exit,sure,J. League Winning Eleven 6 (Japan)
+0x001FED88,108,sceCdPOffCallback,sure,J. League Winning Eleven 6 (Japan)
+0x001FEDF8,60,_sceCd_Poff_Intr,sure,J. League Winning Eleven 6 (Japan)
+0x001FEE38,100,PowerOffCB,sure,J. League Winning Eleven 6 (Japan)
+0x001FEEA0,764,sceCdSearchFile,sure,J. League Winning Eleven 6 (Japan)
+0x001FF1A0,368,_sceCd_ncmd_prechk,sure,J. League Winning Eleven 6 (Japan)
+0x001FF310,152,sceCdNcmdDiskReady,sure,Drome Racers (Europe)
+0x001FF3A8,160,sceCdSync,sure,J. League Winning Eleven 6 (Japan)
+0x001FF448,108,sceCdSyncS,sure,J. League Winning Eleven 6 (Japan)
+0x001FF4B8,368,_sceCd_scmd_prechk,sure,J. League Winning Eleven 6 (Japan)
+0x001FF628,736,sceCdInit,sure,J. League Winning Eleven 6 (Japan)
+0x001FF908,504,sceCdDiskReady,sure,J. League Winning Eleven 6 (Japan)
+0x001FFB00,196,sceCdMmode,sure,J. League Winning Eleven 6 (Japan)
+0x001FFBC8,480,sceCdRead,sure,J. League Winning Eleven 6 (Japan)
+0x001FFDA8,204,sceCdSeek,sure,J. League Winning Eleven 6 (Japan)
+0x001FFE78,152,sceCdGetError,sure,Shining Force Neo (USA)
+0x001FFF10,44,sceCdStInit,sure,Hidden Invasion (USA)
+0x001FFF40,52,sceCdStStart,sure,Hidden Invasion (USA)
+0x001FFF78,44,sceCdStSeekF,sure,Hidden Invasion (USA)
+0x001FFFA8,44,sceCdStSeek,sure,Hidden Invasion (USA)
+0x001FFFD8,56,sceCdStStop,sure,Hidden Invasion (USA)
+0x00200010,392,sceCdStRead,sure,Hidden Invasion (USA)
+0x00200198,80,sceCdStPause,sure,Hidden Invasion (USA)
+0x002001E8,84,sceCdStResume,sure,Hidden Invasion (USA)
+0x00200240,72,sceCdStStat,sure,Hidden Invasion (USA)
+0x00200288,360,sceCdStream,sure,Hidden Invasion (USA)
+0x002003F0,436,sceMcInit,sure,Hidden Invasion (USA)
+0x002005A8,64,sceMcEnd,sure,Hidden Invasion (USA)
+0x002005E8,48,_lmcGetClientPtr,sure,Hidden Invasion (USA)
+0x00200618,180,sceMcChangeThreadPriority,sure,Hidden Invasion (USA)
+0x002006D0,192,sceMcGetSlotMax,sure,Hidden Invasion (USA)
+0x00200790,308,sceMcOpen,sure,Hidden Invasion (USA)
+0x002008C8,52,sceMcMkdir,sure,Hidden Invasion (USA)
+0x00200900,180,sceMcClose,sure,Hidden Invasion (USA)
+0x002009B8,212,sceMcSeek,sure,Hidden Invasion (USA)
+0x00200A90,144,mceIntrReadFixAlign,sure,Hidden Invasion (USA)
+0x00200B20,284,sceMcRead,sure,Hidden Invasion (USA)
+0x00200C40,380,sceMcWrite,sure,Hidden Invasion (USA)
+0x00200DC0,36,mcHearAlarm,sure,Hidden Invasion (USA)
+0x00200DE8,68,mcDelayThread,sure,Hidden Invasion (USA)
+0x00200E30,224,sceMcSync,sure,Hidden Invasion (USA)
+0x00200F10,84,mceGetInfoApdx,sure,Hidden Invasion (USA)
+0x00200F68,388,sceMcGetInfo,sure,Hidden Invasion (USA)
+0x002010F0,108,sceMcUdCheckNewCard,sure,Hidden Invasion (USA)
+0x00201160,344,sceMcGetDir,sure,Hidden Invasion (USA)
+0x002012B8,132,mceStorePwd,sure,Hidden Invasion (USA)
+0x00201340,336,sceMcChdir,sure,Hidden Invasion (USA)
+0x00201490,200,sceMcFormat,sure,Hidden Invasion (USA)
+0x00201558,296,sceMcDelete,sure,Hidden Invasion (USA)
+0x00201680,180,sceMcFlush,sure,Hidden Invasion (USA)
+0x00201738,472,sceMcSetFileInfo,sure,Hidden Invasion (USA)
+0x00201910,360,sceMcRename,sure,Hidden Invasion (USA)
+0x00201A78,200,sceMcUnformat,sure,Hidden Invasion (USA)
+0x00201B40,280,sceMcGetEntSpace,sure,Hidden Invasion (USA)
+0x00201C58,136,_type2id,sure,Hidden Invasion (USA)
+0x00201CE0,508,_id2type,sure,Hidden Invasion (USA)
+0x00201EE0,760,sceMpegDemuxPssRing,sure,Hidden Invasion (USA)
+0x002021D8,32,sceMpegDemuxPss,sure,Hidden Invasion (USA)
+0x002021F8,244,sceMpegAddStrCallback,sure,Hidden Invasion (USA)
+0x002022F0,336,_pack_header,sure,Hidden Invasion (USA)
+0x00202440,108,_system_header,sure,Hidden Invasion (USA)
+0x002024B0,1456,_PES_packet,sure,Hidden Invasion (USA)
+0x00202A60,156,sceMpegInit,sure,Hidden Invasion (USA)
+0x00202B00,520,sceMpegCreate,sure,Hidden Invasion (USA)
+0x00202D08,8,sceMpegDelete,sure,Hidden Invasion (USA)
+0x00202D10,36,sceMpegAddBs,sure,Hidden Invasion (USA)
+0x00202D38,72,sceMpegGetPicture,sure,Hidden Invasion (USA)
+0x00202D80,68,sceMpegGetPictureRAW8,sure,Hidden Invasion (USA)
+0x00202DC8,80,sceMpegGetPictureRAW8xy,sure,Hidden Invasion (USA)
+0x00202E18,20,sceMpegSetDecodeMode,sure,Hidden Invasion (USA)
+0x00202E30,32,sceMpegGetDecodeMode,sure,Hidden Invasion (USA)
+0x00202E50,12,sceMpegIsEnd,sure,Hidden Invasion (USA)
+0x00202E60,16,sceMpegIsRefBuffEmpty,sure,Hidden Invasion (USA)
+0x00202E70,80,sceMpegReset,sure,Hidden Invasion (USA)
+0x00202EC0,84,sceMpegClearRefBuff,sure,Hidden Invasion (USA)
+0x00202F18,36,sceMpegAddCallback,sure,Hidden Invasion (USA)
+0x00202F40,80,_dispatchMpegCallback,sure,Hidden Invasion (USA)
+0x00202F90,36,_dispatchMpegCbNodata,sure,Hidden Invasion (USA)
+0x00202FB8,20,sceMpegSetDefaultPtsGap,sure,Hidden Invasion (USA)
+0x00202FD0,16,sceMpegResetDefaultPtsGap,sure,Hidden Invasion (USA)
+0x00202FE0,12,sceMpegSetImageBuff,sure,Hidden Invasion (USA)
+0x00202FF0,12,sceMpegDispWidth,sure,Hidden Invasion (USA)
+0x00203000,12,sceMpegDispHeight,sure,Hidden Invasion (USA)
+0x00203010,12,sceMpegDispCenterOffX,sure,Hidden Invasion (USA)
+0x00203020,12,sceMpegDispCenterOffY,sure,Hidden Invasion (USA)
+0x00203030,16,sceSetBrokenLink,sure,Hidden Invasion (USA)
+0x00203040,20,sceSetPtm,sure,Hidden Invasion (USA)
+0x00203058,20,_alalcInit,sure,Hidden Invasion (USA)
+0x00203070,12,_alalcSetDynamic,sure,Hidden Invasion (USA)
+0x00203080,12,_alalcFree,sure,Hidden Invasion (USA)
+0x00203090,108,_alalcAlloc,sure,Hidden Invasion (USA)
+0x00203100,24,_alalcRest,sure,Hidden Invasion (USA)
+0x00203118,368,_getpic,sure,Hidden Invasion (USA)
+0x00203288,276,_decodeOrSkipFrame,sure,Hidden Invasion (USA)
+0x002033A0,68,_decodeOrSkip,sure,Hidden Invasion (USA)
+0x002033E8,348,_decodeOrSkipField,sure,Hidden Invasion (USA)
+0x00203548,104,_sceMpegFlush,sure,Hidden Invasion (USA)
+0x002035B0,12,_initSeqAgain,sure,Hidden Invasion (USA)
+0x002035C0,124,_lastFrame,sure,Hidden Invasion (USA)
+0x00203640,96,_clearOnce,sure,Hidden Invasion (USA)
+0x002036A0,188,_clearEach,sure,Hidden Invasion (USA)
+0x00203760,16,_ErrMessage,sure,Hidden Invasion (USA)
+0x00203770,52,_Error1,sure,Hidden Invasion (USA)
+0x002037A8,84,_Error,sure,Hidden Invasion (USA)
+0x00203800,240,_sendDataToIPU,sure,Hidden Invasion (USA)
+0x002038F0,32,_RefImageInit,sure,Hidden Invasion (USA)
+0x00203910,292,_sequenceHeader,sure,Hidden Invasion (USA)
+0x00203A38,680,_initSeq,sure,Hidden Invasion (USA)
+0x00203CE0,224,_initRefImages,sure,Hidden Invasion (USA)
+0x00203DC0,212,_setDefaultQM,sure,Hidden Invasion (USA)
+0x00203E98,304,_sequenceExtension,sure,Hidden Invasion (USA)
+0x00203FC8,140,_sequenceDisplayExtension,sure,Hidden Invasion (USA)
+0x00204058,12,_sequenceScalableExtension,sure,Hidden Invasion (USA)
+0x00204068,12,_unknown_extension,sure,Hidden Invasion (USA)
+0x00204078,12,_pictureSpatialScalableExtension,sure,Hidden Invasion (USA)
+0x00204088,12,_pictureTemporalScalableExtension,sure,Hidden Invasion (USA)
+0x00204098,12,_defStopDMA,sure,Hidden Invasion (USA)
+0x002040A8,12,_defRestartDMA,sure,Hidden Invasion (USA)
+0x002040C0,592,_motionComp0,sure,Hidden Invasion (USA)
+0x00204310,1796,_getAllRefs,sure,Hidden Invasion (USA)
+0x00204A18,1052,_getRef0,sure,Hidden Invasion (USA)
+0x00204E38,540,_doMC,sure,Hidden Invasion (USA)
+0x00205058,116,_rix_000,sure,Hidden Invasion (USA)
+0x002050D0,148,_ri0_000,sure,Hidden Invasion (USA)
+0x00205168,180,_rix_001,sure,Hidden Invasion (USA)
+0x00205220,204,_ri0_001,sure,Hidden Invasion (USA)
+0x002052F0,172,_rix_010,sure,Hidden Invasion (USA)
+0x002053A0,184,_ri0_010,sure,Hidden Invasion (USA)
+0x00205458,248,_rix_011,sure,Hidden Invasion (USA)
+0x00205550,252,_ri0_011,sure,Hidden Invasion (USA)
+0x00205650,156,_rix_100,sure,Hidden Invasion (USA)
+0x002056F0,172,_ri0_100,sure,Hidden Invasion (USA)
+0x002057A0,220,_rix_101,sure,Hidden Invasion (USA)
+0x00205880,228,_ri0_101,sure,Hidden Invasion (USA)
+0x00205968,212,_rix_110,sure,Hidden Invasion (USA)
+0x00205A40,208,_ri0_110,sure,Hidden Invasion (USA)
+0x00205B10,288,_rix_111,sure,Hidden Invasion (USA)
+0x00205C30,276,_ri0_111,sure,Hidden Invasion (USA)
+0x00205D48,92,_copyAddRefImage,sure,Hidden Invasion (USA)
+0x00205DA8,96,_copyRefImage,sure,Hidden Invasion (USA)
+0x00205E08,40,_ipuSetMPEG1,sure,Hidden Invasion (USA)
+0x00205E30,496,_waitBdecOut,sure,Hidden Invasion (USA)
+0x00206020,28,_dmVector,sure,Hidden Invasion (USA)
+0x00206040,388,_dualPrimeVector,sure,Hidden Invasion (USA)
+0x002061C8,272,_mbAddressIncrement,sure,Hidden Invasion (USA)
+0x002062D8,264,_pictureData0,sure,Hidden Invasion (USA)
+0x002063E0,300,_sliceA0,sure,Hidden Invasion (USA)
+0x00206510,496,_slice0,sure,Hidden Invasion (USA)
+0x00206700,188,_skipMB0,sure,Hidden Invasion (USA)
+0x002067C0,1192,_decMB0,sure,Hidden Invasion (USA)
+0x00206C68,136,_decode_motion_vector,sure,Hidden Invasion (USA)
+0x00206CF0,412,_motionVectors,sure,Hidden Invasion (USA)
+0x00206E90,332,_motionVector,sure,Hidden Invasion (USA)
+0x00206FE0,44,_sendIpuCommand,sure,Hidden Invasion (USA)
+0x00207010,164,_waitIpuIdle,sure,Hidden Invasion (USA)
+0x002070B8,176,_waitIpuIdle64,sure,Hidden Invasion (USA)
+0x00207168,376,_ipuVdec,sure,Hidden Invasion (USA)
+0x002072E0,264,_peepBit,sure,Hidden Invasion (USA)
+0x002073E8,240,_flushBuf,sure,Hidden Invasion (USA)
+0x002074D8,336,_nextBit,sure,Hidden Invasion (USA)
+0x00207628,124,_nextStartCode,sure,Hidden Invasion (USA)
+0x002076A8,100,_sliceB,sure,Hidden Invasion (USA)
+0x00207710,268,_nextHeader,sure,Hidden Invasion (USA)
+0x00207820,196,_pictureHeader,sure,Hidden Invasion (USA)
+0x002078E8,296,_extensionAndUserData,sure,Hidden Invasion (USA)
+0x00207A10,496,_pictureCodingExtension,sure,Hidden Invasion (USA)
+0x00207C00,72,_extrainfo,sure,Hidden Invasion (USA)
+0x00207C48,116,_updateTempTackData,sure,Hidden Invasion (USA)
+0x00207CC0,160,_groupOfPicturesHeader,sure,Hidden Invasion (USA)
+0x00207D60,196,_quantMatrixExtension,sure,Hidden Invasion (USA)
+0x00207E28,244,_pictureDisplayExtension,sure,Hidden Invasion (USA)
+0x00207F20,144,_copyrightExtension,sure,Hidden Invasion (USA)
+0x00207FB0,204,_decPicture,sure,Hidden Invasion (USA)
+0x00208080,144,_outputFrame,sure,Hidden Invasion (USA)
+0x00208110,692,_updateRefImage,sure,Hidden Invasion (USA)
+0x002083C8,160,_isOutSizeOK,sure,Hidden Invasion (USA)
+0x00208468,624,_cpr8,sure,Hidden Invasion (USA)
+0x002086D8,40,_markOutput,sure,Hidden Invasion (USA)
+0x00208700,396,_getPtsDtsFlags,sure,Hidden Invasion (USA)
+0x00208890,272,_dispRefImage,sure,Hidden Invasion (USA)
+0x002089A0,440,_dispRefImageField,sure,Hidden Invasion (USA)
+0x00208B58,340,dmaRefImage,sure,Hidden Invasion (USA)
+0x00208CB0,112,receiveDataFromIPU,sure,Hidden Invasion (USA)
+0x00208D20,280,_doCSC,sure,Hidden Invasion (USA)
+0x00208E38,372,_ch3dmaCSC,sure,Hidden Invasion (USA)
+0x00208FB0,432,_doCSC2,sure,Hidden Invasion (USA)
+0x00209160,260,_ch4dma,sure,Hidden Invasion (USA)
+0x00209268,628,_csc_storeRefImage,sure,Hidden Invasion (USA)
+0x002094E0,52,_sysbitInit,sure,Hidden Invasion (USA)
+0x00209518,28,_sysbitNext,sure,Hidden Invasion (USA)
+0x00209538,152,_sysbitFlush,sure,Hidden Invasion (USA)
+0x002095D0,76,_sysbitGet,sure,Hidden Invasion (USA)
+0x00209620,68,_sysbitMarker,sure,Hidden Invasion (USA)
+0x00209668,84,_sysbitJump,sure,Hidden Invasion (USA)
+0x002096C0,44,_sysbitPtr,sure,Hidden Invasion (USA)
+0x002096F0,100,setD3_CHCR,sure,Hidden Invasion (USA)
+0x00209758,100,setD4_CHCR,sure,Hidden Invasion (USA)
+0x002097C0,228,sceIpuStopDMA,sure,Hidden Invasion (USA)
+0x002098A8,336,sceIpuRestartDMA,sure,Hidden Invasion (USA)
+0x002099F8,104,sceIpuSync,sure,Hidden Invasion (USA)
+0x00209A60,100,setD4_CHCR,sure,Hidden Invasion (USA)
+0x00209AC8,568,sceIpuInit,sure,Hidden Invasion (USA)
+0x00209D00,100,scePcStart,sure,Kelly Slater's Pro Surfer (Europe)
+0x00209D68,28,scePcStop,sure,Drome Racers (Europe)
+0x00209D88,264,cos,sure,Alias (Europe)
+0x00209E90,472,floor,sure,Alias (Europe)
+0x0020A068,244,sin,sure,Hard Hitter 2 (Japan)
+0x0020A160,212,ceilf,sure,Hard Hitter 2 (Japan)
+0x0020A238,232,cosf,sure,The Scorpion King - Rise of the Akkadian (Japan)
+0x0020A320,240,sinf,sure,"Mark of Kri, The (Europe) (Demo)"
+0x0020A410,136,tanf,sure,"Mark of Kri, The (Europe) (Demo)"
+0x0020A498,252,acosf,sure,"Mark of Kri, The (Europe) (Demo)"
+0x0020A598,252,asinf,sure,it calls __ieee754_asinf (0x0020B4B0) at 0x0020A5AC
+0x0020A698,296,atan2f,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020A7C0,316,fmodf,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020A900,328,logf,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020AA48,276,sqrtf,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020AB60,1308,__ieee754_rem_pio2,sure,Mace Griffin - Bounty Hunter (Europe)
+0x0020B080,1072,__ieee754_acosf,sure,Dr. Seuss' The Cat in the Hat (USA)
+0x0020B4B0,924,__ieee754_asinf,sure,Dr. Seuss' The Cat in the Hat (USA)
+0x0020B850,744,__ieee754_atan2f,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020BB38,592,__ieee754_fmodf,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020BD88,804,__ieee754_logf,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020C0B0,992,__ieee754_rem_pio2f,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020C490,312,__ieee754_sqrtf,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020C5C8,588,__kernel_cos,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020C818,2920,__kernel_rem_pio2,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020D380,468,__kernel_sin,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020D558,344,__kernel_cosf,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020D6B0,2380,__kernel_rem_pio2f,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020E000,260,__kernel_sinf,sure,K-1 World Grand Prix 2001 (Japan)
+0x0020E108,660,__kernel_tanf,sure,Gravenville Ghost Master Chronicles
+0x0020E3A0,52,fabs,sure,Burnout Dominator
+0x0020E3D8,36,matherr,sure,Exciting Pro Wrestling 3 (Japan) (Limited Edition)
+0x0020E400,436,scalbn,sure,Super Puzzle Bobble Collection (Korea) (Disc 1)
+0x0020E5B8,680,atanf,sure,Super Puzzle Bobble Collection (Korea) (Disc 1)
+0x0020E860,28,fabsf,sure,Super Puzzle Bobble Collection (Korea) (Disc 1)
+0x0020E880,228,floorf,sure,Super Puzzle Bobble Collection (Korea) (Disc 1)
+0x0020E968,36,isnanf,sure,Super Puzzle Bobble Collection (Korea) (Disc 1)
+0x0020E990,352,scalbnf,sure,Super Puzzle Bobble Collection (Korea) (Disc 1)
+0x0020EAF0,68,copysign,sure,Super Puzzle Bobble Collection (Korea) (Disc 1)
+0x0020EB38,48,copysignf,sure,Super Puzzle Bobble Collection (Korea) (Disc 1)
+0x0020EB68,32,abort,sure,"Mark of Kri, The (Europe) (Demo)"
+0x0020EB88,52,__assert,sure,"Mark of Kri, The (Europe) (Demo)"
+0x0020EBE0,40,atoi,sure,"Mark of Kri, The (Europe) (Demo)"
+0x0020EC08,12,__errno,sure,Cool Boarders 2001 (USA)
+0x0020EC18,88,std,sure,Cool Boarders 2001 (USA)
+0x0020EC70,112,__sfmoreglue,sure,Cool Boarders 2001 (USA)
+0x0020ECE0,224,__sfp,sure,Cool Boarders 2001 (USA)
+0x0020EDC0,12,_cleanup_r,sure,Cool Boarders 2001 (USA)
+0x0020EDD0,12,_cleanup,sure,Cool Boarders 2001 (USA)
+0x0020EDE0,140,__sinit,sure,Cool Boarders 2001 (USA)
+0x0020EE70,52,fiprintf,sure,Cool Boarders 2001 (USA)
+0x0020EEA8,148,_fwalk,sure,Cool Boarders 2001 (USA)
+0x0020EF40,28,index,sure,Cool Boarders 2001 (USA)
+0x0020EF60,44,memalign,sure,Cool Boarders 2001 (USA)
+0x0020EF90,464,_memalign_r,sure,Cool Boarders 2001 (USA)
+0x0020F160,40,malloc,sure,Sega Soccer Slam (Europe)
+0x0020F188,16,free,sure,Sega Soccer Slam (Europe)
+0x0020F198,596,malloc_extend_top,sure,Sega Soccer Slam (Europe)
+0x0020F3F0,1912,_malloc_r,sure,Sega Soccer Slam (Europe)
+0x0020FB68,148,memcmp,sure,Sega Soccer Slam (Europe)
+0x0020FBFC,176,memcpy,sure,Sega Soccer Slam (Europe)
+0x0020FCAC,192,memset,sure,Sega Soccer Slam (Europe)
+0x0020FD70,8,__malloc_lock,sure,Sega Soccer Slam (Europe)
+0x0020FD78,8,__malloc_unlock,sure,Sega Soccer Slam (Europe)
+0x0020FD80,2596,qsort,sure,Robot Wars - Arenas of Destruction (UK)
+0x002107A8,16,srand,sure,Robot Wars - Arenas of Destruction (UK)
+0x002107B8,48,rand,sure,Robot Wars - Arenas of Destruction (UK)
+0x002107E8,92,_sbrk_r,sure,Activision Anthology (USA)
+0x00210848,112,_init_signal_r,sure,Activision Anthology (USA)
+0x002108B8,140,_signal_r,sure,Activision Anthology (USA)
+0x00210948,240,_raise_r,sure,Activision Anthology (USA)
+0x00210A38,184,__sigtramp_r,sure,Activision Anthology (USA)
+0x00210AF0,40,raise,sure,Activision Anthology (USA)
+0x00210B18,44,signal,sure,Activision Anthology (USA)
+0x00210B48,36,_init_signal,sure,Activision Anthology (USA)
+0x00210B70,40,__sigtramp,sure,Activision Anthology (USA)
+0x00210B98,92,_kill_r,sure,Activision Anthology (USA)
+0x00210BF8,28,_getpid_r,sure,Activision Anthology (USA)
+0x00210C18,104,_sprintf_r,sure,Activision Anthology (USA)
+0x00210C80,112,sprintf,sure,Activision Anthology (USA)
+0x00210CF0,8,eofread,sure,Activision Anthology (USA)
+0x00210CF8,136,sscanf,sure,Activision Anthology (USA)
+0x00210D80,100,__sread,sure,Activision Anthology (USA)
+0x00210DE8,128,__swrite,sure,Activision Anthology (USA)
+0x00210E68,104,__sseek,sure,Activision Anthology (USA)
+0x00210ED0,32,__sclose,sure,Activision Anthology (USA)
+0x00210EF0,180,strcasecmp,sure,Activision Anthology (USA)
+0x00210FA4,300,strcat,sure,Activision Anthology (USA)
+0x002110D0,400,strchr,sure,Activision Anthology (USA)
+0x00211260,324,strcmp,sure,Activision Anthology (USA)
+0x002113A4,276,strcpy,sure,Activision Anthology (USA)
+0x002114B8,312,strlen,sure,Activision Anthology (USA)
+0x002115F0,440,strncmp,sure,2002 FIFA World Cup (Japan)
+0x002117A8,444,strncpy,sure,2002 FIFA World Cup (Japan)
+0x00211968,80,strrchr,sure,2002 FIFA World Cup (Japan)
+0x002119B8,108,strstr,sure,2002 FIFA World Cup (Japan)
+0x00211A28,3840,_strtod_r,sure,2002 FIFA World Cup (Japan)
+0x00212928,44,strtod,sure,2002 FIFA World Cup (Japan)
+0x00212958,36,strtodf,sure,2002 FIFA World Cup (Japan)
+0x00212980,568,_strtol_r,sure,2002 FIFA World Cup (Japan)
+0x00212BB8,52,strtol,sure,2002 FIFA World Cup (Japan)
+0x00212BF0,68,__sprint,sure,2002 FIFA World Cup (Japan)
+0x00212C38,180,__sbprintf,sure,2002 FIFA World Cup (Japan)
+0x00212CF0,120,vfiprintf,sure,2002 FIFA World Cup (Japan)
+0x00212D68,3020,_vfiprintf_r,sure,2002 FIFA World Cup (Japan)
+0x00213938,68,__sprint,sure,Klonoa 2 (Beta)
+0x00213980,180,__sbprintf,sure,Klonoa 2 (Beta)
+0x00213A38,120,vfprintf,sure,Klonoa 2 (Beta)
+0x00213AB0,5400,_vfprintf_r,sure,Klonoa 2 (Beta)
+0x00214FC8,432,cvt,sure,Klonoa 2 (Beta)
+0x00215178,224,exponent,sure,Klonoa 2 (Beta)
+0x00215258,2824,__svfscanf,sure,Klonoa 2 (Beta)
+0x00215D60,260,__sccl,sure,Klonoa 2 (Beta)
+0x00215E68,96,_write_r,sure,Klonoa 2 (Beta)
+0x00215EC8,268,__swsetup,sure,Klonoa 2 (Beta)
+0x00215FD8,88,_close_r,sure,Klonoa 2 (Beta)
+0x00216030,532,quorem,sure,Klonoa 2 (Beta)
+0x00216248,4556,_dtoa_r,sure,Klonoa 2 (Beta)
+0x00217418,260,fflush,sure,Klonoa 2 (Beta)
+0x00217520,284,fread,sure,Klonoa 2 (Beta)
+0x00217640,796,_free_r,sure,Klonoa 2 (Beta)
+0x00217960,364,_malloc_trim_r,sure,Klonoa 2 (Beta)
+0x00217AD0,984,__sfvwrite,sure,Klonoa 2 (Beta)
+0x00217EA8,132,_setlocale_r,sure,Klonoa 2 (Beta)
+0x00217F30,12,_localeconv_r,sure,Klonoa 2 (Beta)
+0x00217F40,44,setlocale,sure,Klonoa 2 (Beta)
+0x00217F70,36,localeconv,sure,Klonoa 2 (Beta)
+0x00217F98,96,_lseek_r,sure,Klonoa 2 (Beta)
+0x00217FF8,336,__smakebuf,sure,Klonoa 2 (Beta)
+0x00218148,60,_mbtowc_r,sure,Klonoa 2 (Beta)
+0x00218184,224,memchr,sure,Klonoa 2 (Beta)
+0x00218264,260,memmove,sure,Klonoa 2 (Beta)
+0x00218368,168,_Balloc,sure,Klonoa 2 (Beta)
+0x00218410,44,_Bfree,sure,Klonoa 2 (Beta)
+0x00218440,276,_multadd,sure,Klonoa 2 (Beta)
+0x00218558,328,_s2b,sure,Klonoa 2 (Beta)
+0x002186A0,132,_hi0bits,sure,Klonoa 2 (Beta)
+0x00218728,192,_lo0bits,sure,Klonoa 2 (Beta)
+0x002187E8,56,_i2b,sure,Klonoa 2 (Beta)
+0x00218820,556,_multiply,sure,Klonoa 2 (Beta)
+0x00218A50,256,_pow5mult,sure,Klonoa 2 (Beta)
+0x00218B50,376,_lshift,sure,Klonoa 2 (Beta)
+0x00218CC8,104,__mcmp,sure,Klonoa 2 (Beta)
+0x00218D30,400,__mdiff,sure,Klonoa 2 (Beta)
+0x00218EC0,152,_ulp,sure,Klonoa 2 (Beta)
+0x00218F58,380,_b2d,sure,Klonoa 2 (Beta)
+0x002190D8,380,_d2b,sure,Klonoa 2 (Beta)
+0x00219258,192,_ratio,sure,Klonoa 2 (Beta)
+0x00219318,108,_mprec_log10,sure,Klonoa 2 (Beta)
+0x00219388,96,_read_r,sure,Klonoa 2 (Beta)
+0x002193E8,28,lflush,sure,Klonoa 2 (Beta)
+0x00219408,376,__srefill,sure,Klonoa 2 (Beta)
+0x00219580,72,isinf,sure,Klonoa 2 (Beta)
+0x002195C8,56,isnan,sure,Choro Q - High Grade (Japan)
+0x00219600,540,_strtoul_r,sure,Building Baku (Japan)
+0x00219820,52,strtoul,sure,Building Baku (Japan)
+0x00219858,240,__submore,sure,Building Baku (Japan)
+0x00219948,392,ungetc,sure,Building Baku (Japan)
+0x00219AD0,188,_calloc_r,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x00219B90,92,_fstat_r,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x00219BF0,1392,_realloc_r,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A180,16,RFU000_FullReset,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A190,16,ResetEE,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A1A0,16,SetGsCrt,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A1B0,16,RFU003,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A1C0,16,_Exit,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A1D0,16,RFU005,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A1E0,16,_LoadExecPS2,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A1F0,16,_ExecPS2,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A200,16,RFU008,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A210,16,RFU009,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A220,16,AddSbusIntcHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A230,16,RemoveSbusIntcHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A240,16,Interrupt2Iop,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A250,16,SetVTLBRefillHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A260,16,SetVCommonHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A270,16,SetVInterruptHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A280,16,AddIntcHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A290,16,AddIntcHandler2,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A2A0,16,RemoveIntcHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A2B0,16,AddDmacHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A2C0,16,AddDmacHandler2,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A2D0,16,RemoveDmacHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A2E0,16,_EnableIntc,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A2F0,16,_DisableIntc,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A300,16,_EnableDmac,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A310,16,_DisableDmac,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A320,16,SetAlarm,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A330,16,ReleaseAlarm,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A340,16,_iEnableIntc,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A350,16,_iDisableIntc,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A360,16,_iEnableDmac,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A370,16,_iDisableDmac,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A380,16,iSetAlarm,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A390,16,iReleaseAlarm,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A3A0,16,CreateThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A3B0,16,DeleteThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A3C0,16,StartThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A3D0,16,ExitThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A3E0,16,ExitDeleteThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A3F0,16,TerminateThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A400,16,iTerminateThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A410,16,DisableDispatchThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A420,16,EnableDispatchThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A430,16,ChangeThreadPriority,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A440,16,iChangeThreadPriority,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A450,16,RotateThreadReadyQueue,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A460,16,_iRotateThreadReadyQueue,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A470,16,ReleaseWaitThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A480,16,iReleaseWaitThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A490,16,GetThreadId,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A4A0,16,ReferThreadStatus,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A4B0,16,iReferThreadStatus,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A4C0,16,SleepThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A4D0,16,WakeupThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A4E0,16,_iWakeupThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A4F0,16,CancelWakeupThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A500,16,iCancelWakeupThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A510,16,SuspendThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A520,16,_iSuspendThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A530,16,ResumeThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A540,16,iResumeThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A550,16,JoinThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A560,16,RFU060,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A570,16,RFU061,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A580,16,EndOfHeap,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A590,16,RFU063,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A5A0,16,CreateSema,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A5B0,16,DeleteSema,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A5C0,16,SignalSema,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A5D0,16,iSignalSema,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A5E0,16,WaitSema,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A5F0,16,PollSema,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A600,16,iPollSema,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A610,16,ReferSemaStatus,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A620,16,iReferSemaStatus,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A630,16,RFU073,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A640,16,SetOsdConfigParam,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A650,16,GetOsdConfigParam,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A660,16,GetGsHParam,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A670,16,GetGsVParam,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A680,16,SetGsHParam,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A690,16,SetGsVParam,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A6A0,16,RFU080_CreateEventFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A6B0,16,RFU081_DeleteEventFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A6C0,16,RFU082_SetEventFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A6D0,16,RFU083_iSetEventFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A6E0,16,RFU084_ClearEventFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A6F0,16,RFU085_iClearEventFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A700,16,RFU086_WaitEvnetFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A710,16,RFU087_PollEvnetFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A720,16,RFU088_iPollEvnetFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A730,16,RFU089_ReferEventFlagStatus,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A740,16,RFU090_iReferEventFlagStatus,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A750,16,RFU091,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A760,16,EnableIntcHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A770,16,iEnableIntcHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A780,16,DisableIntcHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A790,16,iDisableIntcHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A7A0,16,EnableDmacHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A7B0,16,iEnableDmacHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A7C0,16,DisableDmacHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A7D0,16,iDisableDmacHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A7E0,16,KSeg0,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A7F0,16,EnableCache,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A800,16,DisableCache,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A810,16,GetCop0,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A820,16,FlushCache,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A830,16,CpuConfig,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A840,16,iGetCop0,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A850,16,iFlushCache,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A860,16,iCpuConfig,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A870,16,sceSifStopDma,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A880,16,SetCPUTimerHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A890,16,SetCPUTimer,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A8A0,16,SetOsdConfigParam2,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A8B0,16,GetOsdConfigParam2,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A8C0,16,GsGetIMR,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A8D0,16,iGsGetIMR,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A8E0,16,GsPutIMR,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A8F0,16,iGsPutIMR,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A900,16,SetPgifHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A910,16,SetVSyncFlag,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A920,16,RFU116,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A930,16,_print,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A940,16,sceSifDmaStat,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A950,16,isceSifDmaStat,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A960,16,sceSifSetDma,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A970,16,isceSifSetDma,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A980,16,sceSifSetDChain,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A990,16,isceSifSetDChain,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A9A0,16,sceSifSetReg,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A9B0,16,sceSifGetReg,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A9C0,16,_ExecOSD,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A9D0,16,Deci2Call,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A9E0,16,PSMode,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021A9F0,16,MachineType,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AA00,16,GetMemorySize,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AA10,16,_InitTLB,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AA20,12,sceResetttyinit,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AA30,144,VSync,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AAC0,164,VSync2,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AB68,124,write,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021ABE8,116,read,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AC60,40,open,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AC88,8,close,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AC90,8,ioctl,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AC98,8,lseek,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021ACA0,172,sbrk,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AD50,8,isatty,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AD58,20,fstat,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AD70,8,getpid,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AD78,40,kill,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021ADA0,40,stat,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021ADC8,40,unlink,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021ADF0,164,_sceSDC,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AE98,124,SyncDCache,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AF18,20,iSyncDCache,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AF30,164,_sceIDC,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021AFD8,124,InvalidDCache,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B058,20,iInvalidDCache,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B070,16,QueryIntrContext,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B080,104,DisableIntc,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B0E8,104,EnableIntc,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B150,104,DisableDmac,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B1B8,104,EnableDmac,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B220,32,iEnableIntc,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B240,32,iDisableIntc,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B260,32,iEnableDmac,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B280,32,iDisableDmac,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B2A0,16,setup,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B2B0,16,Copy,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B2C0,56,kCopy,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B2F8,16,GetEntryAddress,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B308,212,InitAlarm,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B3E0,216,topThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B4B8,212,InitThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B590,148,iWakeupThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B628,124,iRotateThreadReadyQueue,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B6A8,152,iSuspendThread,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B740,36,QueueInit,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B768,60,QueuePeekWriteDone,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B7A8,60,QueuePeekReadDone,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B7E8,404,sceTtyHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021B980,336,sceTtyWrite,sure,Shadow Man - 2econd Coming (USA)
+0x0021BAD0,208,sceTtyRead,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021BBA0,188,sceTtyInit,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021BC60,56,kputchar,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021BC98,176,deci2Putchar,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021BD48,52,serialPutchar,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021BD80,144,ftoi,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021BE10,360,printfloat,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021BF78,1480,_printf,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C540,56,kprintf,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C578,96,scePrintf,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C5D8,28,_set_sreg,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C5F8,12,_change_addr,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C608,24,sceSifGetSreg,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C620,28,sceSifSetSreg,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C640,12,sceSifGetDataTable,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C650,640,sceSifInitCmd,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C8D0,52,sceSifExitCmd,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C908,24,sceSifSetCmdBuffer,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C920,24,sceSifSetSysCmdBuffer,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C938,44,sceSifAddCmdHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C968,40,sceSifRemoveCmdHandler,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021C990,308,_sceSifSendCmd,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021CAC8,60,sceSifSendCmd,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021CB08,60,isceSifSendCmd,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021CB48,296,_sceSifCmdIntrHdlr,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021CC70,172,sceSifWriteBackDCache,sure,"Scorpion King, The - Rise of the Akkadian (USA)"
+0x0021CEC0,36,sceSifExitRpc,sure,Activision Anthology (USA)
+0x0021CEE8,168,_sceRpcGetPacket,sure,Activision Anthology (USA)
+0x0021CF90,28,_sceRpcFreePacket,sure,Activision Anthology (USA)
+0x0021CFB0,48,_sceRpcGetFPacket,sure,Activision Anthology (USA)
+0x0021CFE0,64,_sceRpcGetFPacket2,sure,Activision Anthology (USA)
+0x0021D020,180,_request_end,sure,Activision Anthology (USA)
+0x0021D0D8,96,_request_rdata,sure,Activision Anthology (USA)
+0x0021D138,344,sceSifGetOtherData,sure,Activision Anthology (USA)
+0x0021D290,76,_search_svdata,sure,Activision Anthology (USA)
+0x0021D2E0,176,_request_bind,sure,Activision Anthology (USA)
+0x0021D390,320,sceSifBindRpc,sure,Activision Anthology (USA)
+0x0021D4D0,140,_request_call,sure,Activision Anthology (USA)
+0x0021D560,492,sceSifCallRpc,sure,Activision Anthology (USA)
+0x0021D750,60,sceSifCheckStatRpc,sure,Activision Anthology (USA)
+0x0021D790,148,sceSifSetRpcQueue,sure,Activision Anthology (USA)
+0x0021D828,208,sceSifRegisterRpc,sure,Activision Anthology (USA)
+0x0021D8F8,148,sceSifRemoveRpc,sure,Activision Anthology (USA)
+0x0021D990,144,sceSifRemoveRpcQueue,sure,Activision Anthology (USA)
+0x0021DA20,88,sceSifGetNextRequest,sure,Activision Anthology (USA)
+0x0021DA78,452,sceSifExecRequest,sure,Activision Anthology (USA)
+0x0021DC40,64,sceSifRpcLoop,sure,Activision Anthology (USA)
+0x0021DC80,92,_sceFsIobSemaMK,sure,Activision Anthology (USA)
+0x0021DCE0,136,new_iob,sure,Activision Anthology (USA)
+0x0021DD68,108,get_iob,sure,Activision Anthology (USA)
+0x0021DDD8,960,_sceFs_Rcv_Intr,sure,Activision Anthology (USA)
+0x0021E198,76,_sceFsSemInit,sure,Activision Anthology (USA)
+0x0021E1E8,44,_sceFsWaitS,sure,Activision Anthology (USA)
+0x0021E218,12,_sceFsSigSema,sure,Activision Anthology (USA)
+0x0021E228,144,scePowerOffHandler,sure,Activision Anthology (USA)
+0x0021E2B8,44,_sceFs_Poff_Intr,sure,Activision Anthology (USA)
+0x0021E2E8,456,sceFsInit,sure,Activision Anthology (USA)
+0x0021E4B0,140,_fs_version,sure,Activision Anthology (USA)
+0x0021E540,52,sceFsReset,sure,Activision Anthology (USA)
+0x0021E578,644,sceOpen,sure,Activision Anthology (USA)
+0x0021E800,380,sceClose,sure,Activision Anthology (USA)
+0x0021E980,568,sceLseek,sure,Activision Anthology (USA)
+0x0021EBB8,624,sceRead,sure,Activision Anthology (USA)
+0x0021EE28,704,sceWrite,sure,Activision Anthology (USA)
+0x0021F0E8,844,sceIoctl,sure,Activision Anthology (USA)
+0x0021F438,476,sceIoctl2,sure,Activision Anthology (USA)
+0x0021F618,420,_sceCallCode,sure,Activision Anthology (USA)
+0x0021F7C0,28,sceRemove,sure,Activision Anthology (USA)
+0x0021F7E0,428,sceMkdir,sure,Activision Anthology (USA)
+0x0021F990,28,sceRmdir,sure,Activision Anthology (USA)
+0x0021F9B0,620,sceFormat,sure,Activision Anthology (USA)
+0x0021FC20,288,sceAddDrv,sure,Activision Anthology (USA)
+0x0021FD40,28,sceDelDrv,sure,Activision Anthology (USA)
+0x0021FD60,200,sceDopen,sure,Activision Anthology (USA)
+0x0021FE28,360,sceDclose,sure,Activision Anthology (USA)
+0x0021FF90,344,sceDread,sure,Activision Anthology (USA)
+0x002200E8,416,sceGetstat,sure,Activision Anthology (USA)
+0x00220288,572,sceChstat,sure,Activision Anthology (USA)
+0x002204C8,496,sceRename,sure,Activision Anthology (USA)
+0x002206B8,28,sceChdir,sure,Activision Anthology (USA)
+0x002206D8,408,sceSync,sure,Activision Anthology (USA)
+0x00220870,620,sceMount,sure,Activision Anthology (USA)
+0x00220AE0,28,sceUmount,sure,Activision Anthology (USA)
+0x00220B00,568,sceLseek64,sure,Activision Anthology (USA)
+0x00220D38,568,sceDevctl,sure,Activision Anthology (USA)
+0x00220F70,480,sceSymlink,sure,Activision Anthology (USA)
+0x00221150,456,sceReadlink,sure,Activision Anthology (USA)
+0x00221318,136,sceSifInitIopHeap,sure,Activision Anthology (USA)
+0x002213A0,112,sceSifAllocIopHeap,sure,Activision Anthology (USA)
+0x00221410,128,sceSifAllocSysMemory,sure,Activision Anthology (USA)
+0x00221490,120,sceSifFreeSysMemory,sure,Activision Anthology (USA)
+0x00221508,28,sceSifFreeIopHeap,sure,Activision Anthology (USA)
+0x00221528,240,sceSifLoadIopHeap,sure,Activision Anthology (USA)
+0x00221618,256,_lf_bind,sure,Activision Anthology (USA)
+0x00221718,140,_lf_version,sure,Activision Anthology (USA)
+0x002217A8,56,sceSifLoadFileReset,sure,Activision Anthology (USA)
+0x002217E0,520,_sceSifLoadModuleBuffer,sure,Sega Soccer Slam (USA)
+0x002219E8,520,sceSifStopModule,sure,Sega Soccer Slam (USA)
+0x00221BF0,144,sceSifUnloadModule,sure,Activision Anthology (USA)
+0x00221C80,160,sceSifSearchModuleByName,sure,Sega Soccer Slam (USA)
+0x00221D20,144,sceSifSearchModuleByAddress,sure,Activision Anthology (USA)
+0x00221DB0,28,sceSifLoadModuleBuffer,sure,Activision Anthology (USA)
+0x00221DD0,28,sceSifLoadStartModuleBuffer,sure,Activision Anthology (USA)
+0x00221DF0,548,_sceSifLoadModule,sure,Sega Soccer Slam (USA)
+0x00222018,32,sceSifLoadModule,sure,Activision Anthology (USA)
+0x00222038,28,sceSifLoadStartModule,sure,Activision Anthology (USA)
+0x00222058,260,_sceSifLoadElfPart,sure,Sega Soccer Slam (USA)
+0x00222160,28,sceSifLoadElfPart,sure,Activision Anthology (USA)
+0x00222180,40,sceSifLoadElf,sure,Activision Anthology (USA)
+0x002221A8,236,sceSifGetIopAddr,sure,Activision Anthology (USA)
+0x00222298,220,sceSifSetIopAddr,sure,Activision Anthology (USA)
+0x00222378,316,sceSifResetIop,sure,Activision Anthology (USA)
+0x002224B8,40,sceSifIsAliveIop,sure,Activision Anthology (USA)
+0x002224E0,56,sceSifSyncIop,sure,Activision Anthology (USA)
+0x00222518,272,sceSifRebootIop,sure,Activision Anthology (USA)
+0x00222628,72,DIntr,sure,Activision Anthology (USA)
+0x00222670,24,EIntr,sure,Activision Anthology (USA)
+0x00222688,72,supplement_crt0,sure,Activision Anthology (USA)
+0x002226D0,52,kFindAddress,sure,Activision Anthology (USA)
+0x00222708,16,FindAddress,sure,Activision Anthology (USA)
+0x00222718,60,GetSystemCallTableEntry,sure,Activision Anthology (USA)
+0x00222758,16,setup,sure,Activision Anthology (USA)
+0x00222768,28,_setup,sure,Activision Anthology (USA)
+0x00222788,60,_InitSys,sure,Activision Anthology (USA)
+0x002227C8,16,setup,sure,Activision Anthology (USA)
+0x002227D8,16,Copy,sure,Activision Anthology (USA)
+0x002227E8,56,kCopy,sure,Activision Anthology (USA)
+0x00222820,16,GetEntryAddress,sure,Activision Anthology (USA)
+0x00222830,104,PatchIsNeeded,sure,Activision Anthology (USA)
+0x00222898,172,InitExecPS2,sure,Activision Anthology (USA)
+0x00222948,8,TerminateLibrary,sure,Activision Anthology (USA)
+0x00222950,92,ExecPS2,sure,Activision Anthology (USA)
+0x002229B0,72,LoadExecPS2,sure,Activision Anthology (USA)
+0x002229F8,40,Exit,sure,Activision Anthology (USA)
+0x00222A20,56,ExecOSD,sure,Activision Anthology (USA)
+0x00222A58,68,sceDeci2Open,sure,Activision Anthology (USA)
+0x00222AA0,36,sceDeci2Close,sure,Activision Anthology (USA)
+0x00222AC8,48,sceDeci2ReqSend,sure,Activision Anthology (USA)
+0x00222AF8,36,sceDeci2Poll,sure,Activision Anthology (USA)
+0x00222B20,52,sceDeci2ExRecv,sure,Activision Anthology (USA)
+0x00222B58,52,sceDeci2ExSend,sure,Activision Anthology (USA)
+0x00222B90,48,sceDeci2ExReqSend,sure,Activision Anthology (USA)
+0x00222BC0,36,sceDeci2ExLock,sure,Activision Anthology (USA)
+0x00222BE8,36,sceDeci2ExUnLock,sure,Activision Anthology (USA)
+0x00222C10,36,kputs,sure,Activision Anthology (USA)
+0x00222C38,96,SetTLBHandler,sure,Activision Anthology (USA)
+0x00222C98,132,SetDebugHandler,sure,Activision Anthology (USA)
+0x00222D20,16,Copy,sure,Activision Anthology (USA)
+0x00222D30,56,kCopy,sure,Activision Anthology (USA)
+0x00222D68,16,GetEntryAddress,sure,Activision Anthology (USA)
+0x00222D78,16,setup,sure,Activision Anthology (USA)
+0x00222D88,180,InitTLBFunctions,sure,Activision Anthology (USA)
+0x00222E40,16,PutTLBEntry,sure,Activision Anthology (USA)
+0x00222E50,16,iPutTLBEntry,sure,Activision Anthology (USA)
+0x00222E60,16,_SetTLBEntry,sure,Activision Anthology (USA)
+0x00222E70,48,SetTLBEntry,sure,Activision Anthology (USA)
+0x00222EA0,16,iSetTLBEntry,sure,Activision Anthology (USA)
+0x00222EB0,16,GetTLBEntry,sure,Activision Anthology (USA)
+0x00222EC0,16,iGetTLBEntry,sure,Activision Anthology (USA)
+0x00222ED0,16,ProbeTLBEntry,sure,Activision Anthology (USA)
+0x00222EE0,16,iProbeTLBEntry,sure,Activision Anthology (USA)
+0x00222EF0,16,ExpandScratchPad,sure,Activision Anthology (USA)
+0x00222F00,64,InitTLB,sure,Activision Anthology (USA)
+0x00222F40,500,InitTLB32MB,sure,Activision Anthology (USA)
+0x00223140,860,_kTLBException,sure,Activision Anthology (USA)
+0x002234A0,1772,__divdi3,sure,Activision Anthology (USA)
+0x00223B90,92,__fixdfdi,sure,Activision Anthology (USA)
+0x00223BF0,236,__fixunsdfdi,sure,Activision Anthology (USA)
+0x00223CE0,152,__floatdidf,sure,Activision Anthology (USA)
+0x00223D78,1640,__moddi3,sure,Activision Anthology (USA)
+0x002243E0,1488,__udivdi3,sure,NCAA Final Four 2004 (USA)
+0x002249B0,1344,__umoddi3,sure,NCAA Final Four 2004 (USA)
+0x00224EF0,20,sn_reg_frame,sure,EyeToy - Antigrav (USA)
+0x00224F08,12,sn_dereg_frame,sure,EyeToy - Antigrav (USA)

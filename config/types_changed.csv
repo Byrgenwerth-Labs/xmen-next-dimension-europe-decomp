@@ -1,0 +1,174 @@
+structure,change,member,declaration,evidence
+OBJECT_ANIMATION_INFO_STRUCT,remove,frame_hold,,"8 bytes are gone between current_animation and locked: 20 functions read locked, tween_f and the members behind them 8 bytes earlier. Nothing reads frame_hold and new_animation in the sister"
+OBJECT_ANIMATION_INFO_STRUCT,remove,new_animation,,see frame_hold
+OBJECT_ANIMATION_INFO_STRUCT,remove,hidden_pieces2,,"newanim_f and tween_to_move stand 12 bytes earlier (14 functions), so 4 more are gone in front of them"
+OBJECT_ANIMATION_INFO_STRUCT,append,,int foreign_anim_f;    // our name: the animation belongs to another character,"stable_f and all members behind it stand only 8 bytes earlier in the three object structures (SetObjectInformation and 40 others). start_animation sets it to 1 or 0 (main_not.cpp), and tgtAnimate_Object copies it into MODEL_STRUCT.foreign_anim_f"
+G_OBJECT_STRUCT,insert,Transition_On_Frame_f,short sPS_Anim_Count;    // our name: how long the animation shows the shield,"lh and sh at 0x2106 in Do_Triggers, general_triggers, InitCharacter and Update_Projectil_Shield_Counter; Transition_On_Frame_f follows at 0x2108"
+G_OBJECT_STRUCT,insert,bTech_Roll_f,unsigned char opp_ground_react_f;    // our name: the opponent's iGround_React_f when they were hit,"lbu and sb at 0x210D in general_triggers, when_hit and start_anim3; lbu in general_triggers (0x0011117C); when_hit copies iGround_React_f into it, which is an unsigned char, too"
+G_OBJECT_STRUCT,insert,uiCharacter_Height_Offset,int iPelvis_Height_Offset;    // our name: AdjustYOffsets moves the pelvis by it,"lw and sw at 0x2130 in AdjustYOffsets, general_triggers, InitCharacter and start_anim3; hit_sound stands where it did. CHARACTER_HEIGHT_OFFSET_TRIGGER sets it (0x00111374)"
+G_OBJECT_STRUCT,insert,lives,unsigned short energy_loss_count;    // our name: runs for 120 frames when energy is lost,"lhu and sh at 0x2190 in InitCharacter, Control and update_kill_meter; lives follows at 0x2192. Control counts it down with `lhu` (0x00126C5C)"
+G_OBJECT_STRUCT,insert,doing_throw_reaction_f,unsigned char no_damage_scaling_f;    // our name,"lbu and sb at 0x2503 in general_triggers, start_anim3 and update_kill_meter (lbu at 0x0013D494); set by a trigger: the damage is not scaled. NO_DAMAGE_SCALING_TRIGGER sets it (0x00111BE0)"
+G_OBJECT_STRUCT,insert,remulti_delay,int sound_voice;    // our name,"lw and sw at 0x2510 in Do_Triggers, when_hit, InitCharacter and two functions of Sound.cpp. sound_voice: func_00176B78 and func_00176BF0 stop this voice and store -1"
+G_OBJECT_STRUCT,insert,natural_counter,"short multi_hits;    // our name: the hits of animations that hit several times, beside combo_hits","natural_counter stands 14 bytes later, combo_last_hit_timer 8: three shorts more, at 0x2524 to 0x2528 (Do_Triggers, Control, InitCharacter). when_hit counts it for animations with anim_info_struct.pad set"
+G_OBJECT_STRUCT,insert,natural_counter,short multi_hit_anims;    // our name: how many such animations there were in this combo,see multi_hits. multi_hit_scaling goes by it
+G_OBJECT_STRUCT,insert,natural_counter,short multi_hit_new_f;    // our name: a new one of them has begun,see multi_hits
+G_OBJECT_STRUCT,after,empathy_timer,unsigned short empathy_anim_timer;    // our name: how long the animation shows it,"lhu and sh at 0x2738 and at 0x273A in Do_Triggers, general_triggers (EMPATHY_TRIGGER, 0x0011155C: bits 16 to 31 and 0 to 15), FrameBasedTimerAdjust (0x001397D8) and InitCharacter. 0x2738 is empathy_timer: while it runs, update_kill_meter gives a part of the damage back, as in the American build. Do_Triggers tests 0x273A for the animation"
+G_OBJECT_STRUCT,insert,sCombo_Valid_f,short switch_sides_timer;    // our name: runs when the fighters have changed places on the screen,"lh and sh at 0x2766 in general_triggers, Control and Position_Camera. Position_Camera sets it to switch_sides_delay"
+G_OBJECT_STRUCT,insert,dash_direction,char air_seek_f;    // our name: has jumped after the opponent in this combo,"lb and sb at 0x27C0 in general_triggers, when_hit and check_jump. The text ""air seek"" is shown for it (when_hit)"
+G_OBJECT_STRUCT,insert,dash_direction,char hits_air_only_f;    // our name: the attack hits only somebody in the air,"lb and sb at 0x27C1 in general_triggers, when_hit and start_anim3. ONLY_HIT_IN_AIR_TRIGGER sets it (0x0010EC3C)"
+G_OBJECT_STRUCT,insert,dash_direction,short kill_model;    // our name: the model of an effect that has to go,"lh and sh at 0x27C2 in general_triggers, InitCharacter and FX_GSObjectsUpdate. KILL_MODEL_TRIGGER sets it (0x00111B44), FX_GSObjectsUpdate reads and clears it"
+G_OBJECT_STRUCT,insert,dash_direction,short break_group;    // our name: the group of parts that a transition breaks,"lh and sh at 0x27C4 in general_triggers, CheckForInteraction and CheckForTransition. BREAK_GROUP_TRIGGER uses it (0x00111B28)"
+G_OBJECT_STRUCT,insert,dash_direction,char use_camera2_on_flip_f;    // our name,"lb and sb at 0x27C6 in general_triggers, start_anim3, check_for_canned_camera and CannedCameraControl. USE_CAMERA2_ON_FLIP_TRIGGER sets it (0x00111B1C)"
+G_OBJECT_STRUCT,insert,fPartPos,int tail_anim_f;    // our name: the animation moves Nightcrawler's tail,"sw at 0x27D0 in general_triggers and start_anim3; fPartPos follows at 0x27E0 (8 functions). NIGHTCRAWLER_TRIGGER sets it, start_anim3 clears it, and Update_Boned_Hair lets the animation move the tail while it is set"
+CParticleGenerator,remove,m_nSubArena,,"m_nNumParticles to m_nMaxParticles stand 4 bytes earlier (8 members, 11 functions)"
+MEFile,replace,m_iChunkTypeCount,int m_iChunkTypeCount[28];,"m_eError and all members behind it stand 4 bytes later (26 functions), the start of the table doesn't"
+GamePhysic,replace,m_FadeThese,PHYSIC_INFO *m_FadeThese[200];,m_FadeValue stands 288 bytes later (2 functions): 72 pointers more
+GamePhysic,replace,m_FadeValue,char m_FadeValue[200];,"m_NextFade stands 360 bytes later, 72 more than m_FadeValue (Init, BreakingObjectFrameCallback)"
+param_tag,replace,custom_joypads,JOYPADDEF custom_joypads[2];,"cbLoad, cbSave and restore_params copy 0x20 bytes; screen_x follows at 0x78"
+param_tag,remove,char_info,,screen_x and all members behind it stand 312 bytes earlier (8 functions): this table (280 bytes) and two of the joypads
+param_tag,insert,unlockedSkin,int unknown_98;    // our name,0x00164F20 sets a bit of it like UnLockMap; check_unlockskin and init_params use it
+param_tag,insert,unlockedSkin,int unknown_9C;    // our name,0x00164F60 sets a bit of it like UnLockMap; check_unlockskin and init_params use it
+param_tag,replace,unlockedTurbo,int unlockedAssets[4];    // our name,"SaveAssetsUnlockInfo and LoadAssetsUnlockInfo pass the address of 0xA4; movie_flag follows at 0xB4 and movie_volume at 0xB8 (init_params, MoviePlayback)"
+param_tag,replace,survival_wins,int survival_wins[25];,"GameMain, init_params and draw_surv_menu use the address of 0xBC, and the next member stands at 0x120. guess: one for each fighter"
+STRUCT_RENDER_OBJECT,append,,int unknown_14;    // our name,24 bytes for each: tgtSet_Sub_Object_Rotation and tgtSet_Sub_Object_Rotation_World; gRenderObjects[300] has room for exactly that
+IDEC_MOVIE,insert,spr_x,bool bPaused;    // our name,"SetStreamTexSprInfo writes spr_x to spr_h 4 bytes later, and SetStreamTexInfo copies 148 bytes. UpdateTexChannel shows the same picture again while it is set (0x001E941C, func_001BDAC8); Enable/DisableTexChannel, func_001E9278 (1) and func_001E92C0 (0) write it"
+PAD_GENERAL_DATA,remove,repeat,,"8 bytes: raw and debounced (UpdatePadInfo), a counter at 4 and the bits of the connected pads at 5 (CheckPadConnection, Update_Joysticks); pad[0] follows at 8 (ClearPadInfo)"
+PAD_GENERAL_DATA,remove,port_count,,see repeat
+PAD_GENERAL_DATA,remove,active,,"see repeat. guess: which one of vibration, active and active_count is left isn't known"
+PAD_GENERAL_DATA,remove,active_count,,see repeat
+TRANSITION_ITEM,replace,instances,INTERACTION_DEF instances[32];,"InitTransitionInstances and ResetTransitionInstanceFlags go through 32 of them, and 704 bytes further to the next item"
+TRANSITION_DEF,remove,view,,8 bytes: InitTransitionInstances writes the count to 0 and reads the table's address from 4
+TRANSITION_DEF,remove,interaction_view,,see view
+ArenaInfo,insert,iaMaxSubArena,int unknown_8;    // our name,InitSubArenaMenu reads iaMaxSubArena 4 bytes later
+ArenaInfo,append,,int unknown_30;    // our name,"setGameSubArena stores its parameter at 0x30, behind iaMaxSubArena"
+sAudioSetting,replace,iSoundVol,int iSoundVol[4];,"iBackupVol stands 8 bytes later (audio_func, menu_init); the variable has room for 60 bytes"
+sAudioSetting,replace,iBackupVol,int iBackupVol[4];,"iSoundType stands 16 bytes later (ProcessAudioSetting, audio_func)"
+G_Flags2_tag,insert,n_pad_info,int n_unknown_80;    // our name,"opponent_near, opponent_snap_distance and show_animations stand 8 bytes later (do_camera_menu, show_animations_menu and 4 more), eric doesn't; do_game_variables_menu has one entry more"
+G_Flags2_tag,insert,n_pad_info,int unknown_84;    // our name,see n_unknown_80
+MODEL_STRUCT,replace,animation_usage_p,int animation_usage_p[3][150];,"animation_usage_flipped_p stands 600 bytes later, and the second row at the same distance (PxAnim_UnLock_Sub_Object)"
+MODEL_STRUCT,replace,animation_usage_flipped_p,int animation_usage_flipped_p[3][150];,see animation_usage_p
+_SabretoothFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_BastionFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_BeastFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_BishopFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_BlobFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_BpsylockeFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_CyclopsFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_DarkphoenixFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_ForgeFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_GambitFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_HavokFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_JuggernautFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_LadydeathFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_MagnetoFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_MystiqueFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_NightcrawlerFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_PhoenixFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_PsylockeFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_PyroFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_RogueFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_Sentinel_aFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_Sentinel_bFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_StormFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_ToadFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_WolverineFX,replace,pObjectFX,_CharGSObjectFX pObjectFX[48];,"its Init function passes 48 of them instead of 32, and objectContainer stands 3344 bytes later"
+_ARCADE_MATCH_LIST,replace,pMatch,_ARCADE_MATCHES pMatch[10];,"Set_Arcade_Arena_Order works on the last one at 0x78, and g_AC_Match has room for 128 bytes"
+MODEL_STRUCT,insert,base_hierarchy,int unknown_1C[4];    // our name,"base_hierarchy stands 16 bytes later (Get_Sub_Object_MatrixNative, Update_Position), nsections doesn't: 2 to 5 numbers more"
+MODEL_SECTION_STRUCT,insert,data,int unknown_328;    // our name,data stands 8 bytes later (UVScroll_Sub_Object); a section has 848 bytes
+anim_info_struct,remove,attacking_part,,it stands at 0x4A here: Find_Active_Events compares that one with 16 and 17; iY_Offset_f and iY_Offset_Adjust_f stand 2 bytes earlier (AdjustYOffsets)
+anim_info_struct,remove,iNo_Added_Gravity_f,,"it stands at 0x5C here, behind iY_Offset_Adjust_f (when_hit)"
+anim_info_struct,insert,counter_high,short attacking_part;,see attacking_part
+anim_info_struct,append,,char iNo_Added_Gravity_f;,see iNo_Added_Gravity_f
+MODEL_STRUCT,remove,reference_f,,"first_animation_index and the members behind it stand 1,212 bytes later (18 functions), 4 less than the longer tables alone make: one number is gone behind animation_usage_flipped_p. Nothing reads reference_f. guess: it could be animation_p, whose place links_p has"
+C3DFont,replace,m_iFontWidths,int m_iFontWidths[255];,"m_textBuf stands 496 bytes later (GetStrNum, ResetTextBuf, AddStr2TextBuf), m_iFontWidths where it did (GetFontWidth): 124 to 127 widths more, and 255 are as many as m_fTexCoords has"
+ARENA_LIGHT_DEFS,replace,omniLights,OMNI_LIGHT_STRUCT omniLights[120];,"spotLights and directionalLights stand 960 bytes later (BuildLightDefs), 20 lights of 48 bytes"
+ModelLoad_t,replace,current.animation_order_ascii_p,char **animation_order_ascii_p[3];,"tgtSet_Animation_Order_List writes the number of channels 4 bytes later; animation_weapon_ascii_p follows after 8 more: three of each, one for each of the 3 rows of MODEL_STRUCT::animation_usage_p"
+ModelLoad_t,replace,current.animation_num_channels,int animation_num_channels[3];,see animation_order_ascii_p
+ModelLoad_t,replace,current.animation_swap_left_right_p,int *animation_swap_left_right_p[3];,elements begins 12 bytes behind it (tgtSet_Elements)
+ModelLoad_t,replace,current.elements,struct {\n    int final_part;\n    int unknown_4;    // our name\n    int *parts;\n    int num_parts;\n} elements[7];,"tgtSet_Elements multiplies the index by 16 and writes at 0, 8 and 12; default_postion_anim follows 112 bytes behind the first"
+_STORY_CONTINUE,replace,cpType,int iTypeText[4];    // our name,"the initial value has 2, 35, 36 and 0 where the American build has CONTINUE, REMATCH and PAUSE as texts, and iType and all members behind it stand 28 bytes earlier (9 members)"
+my_Event_Container,replace,Event_f,int Event_f[40];,"Active_Count and Set_Seq stand 16 bytes later (AI_Flag_Manage, Choose_Active_Event), and Find_Active_Events writes 40 of them"
+_AI_LEARN,prepend,,int iFar_Attack_f;    // our name: was hit from afar,"AI_Merge_Learned_Values reads fAttack 20 bytes later, and 16 of them are Event's. The meaning from AI_Learn, func_00106E98 and func_00107928"
+_AI_LEARN,append,,int iBlock_Count;    // our name: for how many frames it has been blocking\nint iThrow_Value;    // our name: -3 to 2; above 0 it throws somebody who stands near\nint iThrow_Broken_f;    // our name\nint iAttack_Count;    // our name: for how many frames the opponent has been attacking\nint iCounter_Count;    // our name: how many blocks it has turned into counters\nint iAir_Count;    // our name: for how many frames it still minds what the opponent does in the air\nint unknown_20;    // our name,"iDiff_Menu, iActive_Diff and iActive_Level stand 48 bytes later (Menu_New_AI, Merge_Random_Value, Init_AI_Character). The meaning from AI_Learn, func_00106E98 and func_00107928"
+my_AI_Container,insert,Diff,"int iCounter_Anim;    // our name: the counter that do_block is to start, or 0","Diff and all members behind it stand 56 bytes later (Menu_New_AI, Merge_Random_Value). func_00106E98 puts the counter there (0x0010739C), do_block starts it (0x00140CE0)"
+my_AI_Container,insert,Diff,int iHas_Hit_f;    // our name: the blow of the animation that runs has hit,"see iCounter_Anim. start_anim3 clears it, when_hit sets it (0x00141E70), AI_Learn reads it"
+MODEL_LOAD_DEF,prepend,,int group;    // our name,"the initial value of model_load_info is the same table with 0, 1 and 2 in front of the rows, and tgtResetLoadingModel multiplies by 52"
+CHARACDEF,remove,idleAnim,,"6 bytes: LoadCharacterData and LoadCharacterData4Fe multiply the character by 6, and 25 entries with the three files of each character end where the next variable begins"
+ALLOC_DEF,remove,minAvail,,"40 bytes: all 8 functions that use alloc_blocks multiply by 40, and the first ten members stand where they did"
+ALLOC_DEF,remove,file,,see minAvail
+ALLOC_DEF,remove,function,,see minAvail
+ALLOC_DEF,remove,line,,see minAvail
+_BAMF,append,,char cAir_Bamf_f;    // our name: has come back in the air and not landed since,"16 bytes: NightCrAnimControl, RogueAnimControl and Nightcrawler_Bamf multiply by 16, two entries end where the next variable begins, and lb and sb at 0xC in func_001F1A68 and Nightcrawler_Bamf. Nightcrawler_Bamf sets it, start_anim3 clears it on the ground, func_001F1A68 asks for it"
+FE_TEXTURE_INFO,add,,struct FE_TEXTURE_INFO {\n    int name;\n    int type;\n    int count;\n};,"InGame_Sprites.cpp and spritesUtil.cpp have the same one here: LoadInGameMenuTexture goes on by 12 bytes in inGameTexInfo, as the functions of spritesUtil.cpp do in texture_info. In the American build the first has no count, so each file declares its own"
+anim_info_struct,replace,pad,unsigned char pad;,"lbu in check_throw (0x0012BE3C, 0x0012BE78), when_hit, do_block and check_throw_hit"
+JOYPADDEF,remove,punch3,,"key_setting_menu has the texts ""punch1"", ""punch2"", ""kick1"", ""kick2"", ""throw"", ""counter"", ""meter trans"", ""8-way walk"", and draw_key_preset_menu (0x001D5750) prints line n beside the short at 2 * n; SetControllersConfig reads them in this order"
+JOYPADDEF,remove,kick3,,see punch3
+JOYPADDEF,remove,counter,,it stands behind b_throw: see punch3
+JOYPADDEF,append,,short counter;,see punch3
+JOYPADDEF,append,,short meter_transfer;    // our name,see punch3
+JOYPADDEF,append,,short eight_way_walk;    // our name,see punch3
+PLATFORM_PAD_DEF,insert,vibration_enabled,unsigned char analog_enabled;    // our name,"JoyPad_UpdateInfo stores a byte at 2 (0x001BEA90, 0x001BEA9C)"
+PLATFORM_PAD_DEF,replace,vibration_enabled,unsigned char vibration_enabled;,"JoyPad_UpdateInfo stores a byte at 3 (0x001BEA54, 0x001BEA58), not a short at 2"
+PAD_CONTROL_DATA,insert,vibration_init,unsigned char analog_enabled;    // our name,"Read_Joystick stores it at 0xD (0x001374C0), Update_Analogue_Navigation reads it (0x0012AAC4)"
+PAD_CONTROL_DATA,insert,vibration_init,unsigned char vibration_enabled;    // our name,"the byte behind it: Read_Joystick stores it (0x001374AC), JoyPad_SetShockValue, JoyPad_UpdateShockValues and JoyPad_StopAllShocks read it"
+texturecontainer_s,insert,pTIM2Header,unsigned short nMemoryType;    // our name,"CreateTexture and New_CreateTexture store m_nBufferType at 0x234 (sh), func_00198190 compares it; ReadTIM2File stores the header at 0x238"
+VoData,replace,v,unsigned char *v;,"4 bytes for each in ps2Movie.cpp and vobuf.cpp, not 307,200"
+VoTag,replace,v,unsigned int v[2][29248];,"0x39240 bytes for each: voBufCreate, voBufGetTag, voBufIncCount"
+SPU_TRANS_DEF,replace,state,volatile int state;,see SPU_TRANS_DEF.state in config/accepted.csv
+_UnLockDlg,replace,unLockCharMsgBuf,char unLockCharMsgBuf[256];,"InitUnLockDlg clears 256 bytes at 0x26FBF0 (0x1E37CC), and the next text begins at 0x26FCF8"
+_UnLockDlg,replace,unLockMapMsgBuf,char unLockMapMsgBuf[256];,the same at 0x26FCF8 (0x1E37E4)
+_UnLockDlg,insert,iCmdX,int iUnLockSkinMsgX;    // our name,"DrawUnLockDlg has a third text, for the costumes; the two ints in front of it are 320 and 260 in g_UnLockDlg"
+_UnLockDlg,insert,iCmdX,int iUnLockSkinMsgY;    // our name,see iUnLockSkinMsgX
+_UnLockDlg,insert,iCmdX,char unLockSkinMsgBuf[256];    // our name,InitUnLockDlg clears 256 bytes at 0x26FE00 (0x1E37FC); check_unlockskin writes there. The whole has 0x33C bytes
+S_Asset,add,,struct S_Asset {    // our name\n    bool bLocked;    // our name\n    int type;    // our name\n};,"our name. 128 elements of 8 bytes at 0x26F768: func_001CFE08 stores 1 at +0, func_001DDFD0 tests +4 for 0 (a film)"
+RandomSelect,add,,"class RandomSelect {    // our name\npublic:\n    int m_state;    // our name\n    int m_value;    // our name\n    int m_count;    // our name\n    int m_delay;    // our name\n    int m_timer;    // our name\n    int m_time;    // our name\n    int (*m_pfnIsLocked)(int);    // our name\n\n    RandomSelect();\n    void func_001E50A0(int count, int delay, int (*pfnIsLocked)(int), int state);\n    void func_001E50F0();\n    bool func_001E5280();\n    bool func_001E52D0();\n    int func_001E5320();\n};","our name. 28 bytes (0x001E5058 constructs three): five methods at the end of the file with `this` in a0, as inline methods of a class stand at -O0"
+S_OutfitMenu,add,,struct S_OutfitMenu {    // our name\n    int count;    // our name\n    int select;    // our name\n    int preset;    // our name\n    int locked[8];    // our name\n};,"our name. 44 bytes for each pad (mult by 0x2C in func_001E2B48, 0x1E2BB4): count, select, preset, locked[8]"
+param_tag,append,,StoryProgData story_progression;    // our name,"0x128, size 0x160: InitStoryProgression and UpdateStoryProgression copy the 56 bytes of g_StoryProgression to 0x2F66D8, restore_params reads them there, and joypad_data follows at 0x2F6710. _StoryProgData has to stand in front of param_tag in types.h"
+_StoryFMVData,append,,short outroAsset[25];    // our name,"0x32, size 0x64: StoryOutroMoviePlay reads it (0x001EC468, lh v0,0x32(v0)) and gives it to func_001CFE60"
+_SS_TIMER_POS,append,,char bOpponent_Beaten_f;    // our name,"0x80, size 0x84: Story_Survival_Timer reads it with lb, isStory_Timed_Survival_Round clears it (0x001EBFA0), update_kill_meter stores 1 at 0x00277D68"
+_PAUSE_OPTIONS,replace,cpType,int iText;    // our name,"its number in InGame_Text: IGM_Do_Menu_Text loads a word and takes InGame_Text[..] (char cpType[11] in the American build). g_Con has 32, 33, 34 and 130, 129 there: RESUME, MOVES, EXIT, NO, YES; vecPos stays at 0x10. present.cpp initialises it with numbers now"
+CALLOUT,add,,struct CALLOUT {    // our name\n    int iStart_x;    // our name\n    int iStart_y;    // our name\n    int iEnd_x;    // our name\n    int iSpeed;    // our name\n    int iTime;    // our name\n    int iCount;    // our name\n    char text[56];    // our name\n    pxVec4i colour;    // our name\n    pxVec4i pos;    // our name\n    int iState;    // our name\n};,"128 bytes, two of them at 0x00237B20; func_00164A98 fills one, func_00164B68 clears iState (0x70) of both, func_00164BA0 moves and draws them; when_hit reads iState"
+STORY_LEVEL,add,,struct STORY_LEVEL {    // our name\n    int iDifficulty;    // our name\n    int iStage;    // our name\n};,GetStoryDifficulty (0x001EBE10) and GetStoryStage (0x001EBE28): 25 elements of 8 bytes at 0x00277C20
+_StoryProgData,front,param_tag,,param_tag.story_progression is one
+_STUNS,replace,iAnim,int iAnim[17];,"0x00235088: 17 animations, and Process_Stun_Reaction (0x00146A00) counts to 17"
+_STUNS,replace,iCount,int iCount[2][17];,"the same; 204 bytes in all, up to defense_modifier"
+G_OBJECT_STRUCT,insert,armor_start_frame,unsigned char at_wall_f;    // our name: check_perimeter has found a wall and pushed the fighter away in this frame,"ProcessArmor reads the first frame at 0x24FE and the last one at 0x24FF, armor_strength stays at 0x2500. 0x24FD is what check_perimeter (collide.cpp) sets to 1, Uncollide asks for and FrameBasedTimerAdjust clears"
+anim_info_struct,append,,char interrupt_with_jump_f;    // our name,"0x5D: find_distancing (0x0015F4B8) sets it for INTERRUPT_WITH_JUMP_TRIGGER, AI_Learn (0x001068AC) and when_hit (0x00141ED0) read it with lb"
+anim_info_struct,append,,short attacker_freeze;    // our name,0x5E: find_distancing (0x0015F4A8) stores the bits 24 to 31 of ATTACKER_FREEZE_TRIGGER's value there; Anim.cpp reads it (0x0010B8F0)
+_gBurrEffect,insert,active_f,int unknown_0;    // our name,"in front of active_f: Do_Triggers (BLUR_EFFECT_TRIGGER, 0x0010DCB4) writes active_f, count, expand, max_alpha and speed 4 bytes later; anti_alias_or_blur (0x001A1530) tests +0 for 1 and 2 first, and active_f behind it (0x001A1658)"
+_gBurrEffect,append,,float unknown_1C;    // our name,"anti_alias_or_blur gives +0x1C to func_0019B0F0 in f12 (0x001A162C). With it the size is 0x20, and Spheres follows at 0x0032A0B8"
+G_OBJECT_STRUCT,replace,elemental_type,char no_tech_roll_f;    // our name,"0x27CF isn't elemental_type. general_triggers stores nothing there: TECH_ROLL_TRIGGER's case (0x00111478) does nothing when it is set, and Do_Tech_Roll (0x0010C3F8) returns; set by start_anim3 against a throw, when_hit for an animation with several hits, do_block for a counter, ProcessTransitions for both fighters (0x0017DC34)"
+_CharGSObjectFX,append,,unsigned short iReuseDelay;    // our name,"FX_GetAvailableGSObjectStruct lhu and sh at 0xA0 (0x001C77D8, 0x001C77E0, 0x001C77F8): it counts it down and only takes the element at 0; FX_GSObjectsUpdate stores 4 when an effect ends (0x001C89EC)"
+_CharGSObjectFX,append,,short iModelID;    // our name,FX_AttachModelToLimb stores the model's number (sh at 0xA2); FX_GSObjectsUpdate compares it & 0x1F with G_OBJECT_STRUCT.kill_model (0x001C89A0)
+_CharParticleFXContainer,insert,iProjectileDirection,int iProjectileFlip_f;    // our name,0x28: FX_SetProjectileDirection stores its second argument; FX_StartProjectile turns iZDir round when the fighter is flipped and it is set (0x001C9A6C to 0x001C9A7C)
+CParticleGenerator,insert,m_bArenaParticle,int m_nVisibleFlags;    // our name,"0xE4: ArenaParticles_StartEffect stores iVisibleFlags (0x001CFBF4), func_001CF4C0 shifts it by Visibility_Sub_Number (0x001CF5D0). m_bArenaParticle follows at 0xE8: ArenaParticles_StartEffect stores 1 (0x001CFBE8), func_001CF4C0 tests it for 1 (0x001CF5C4), both Initialize clear it (0x001CDAD8, 0x001CDBCC)"
+CParticleGenerator,insert,m_nActiveParticles,bool m_bHidden;    // our name,"0xEC: func_001CF4C0 sets it to 1 or 0 (0x001CF65C to 0x001CF67C), Initialize() clears it (0x001CDAD4)"
+PHYSIC_INFO,append,,PHYSIC_INFO *pCollidedObject;    // our name,0x138: ObjectsToObjectsCollision writes NULL (0x00169BC8) and the object that hit this one (0x00169D14); Explode_Bomb reads it (0x001C9324). The structure keeps its 0x140 bytes
+_TR_Trail,replace,pBuff_Out,TR_VERTS pBuff_Out[5];,"0x12C0: TR_Make_Trail 0x0017C3F8, 0x0017C400"
+_TR_Trail,replace,pBuff_Inn,TR_VERTS pBuff_Inn[5];,"0x12FC: TR_Make_Trail 0x0017C464, 0x0017C47C"
+_TR_Trail,replace,pOffset_Out,_TR_Verts pOffset_Out[1];,0x1338: TR_Make_Trail; the files of trails have #define TRAIL_OFFSETS 1 (our name)
+_TR_Trail,replace,pOffset_Inn,_TR_Verts pOffset_Inn[1];,0x1344: see pOffset_Out
+VU_VECTOR,add,,typedef float VU_VECTOR __attribute__((mode(TI)));    // our name: four floats in one register of 128 bits (src/PS2/Maths/ps2vector.h),"21 functions of the program have pextlw, pcpyld and qmtc2 with changing registers of vector unit 0, and func_0015EC50 gets such a vector in a1 (0x0015EC64). No function of the American build has it"
+TURNING_SUB,add,,struct TURNING_SUB {    // our name\n    short sub_num;    // our name\n    short angle;    // our name\n};,"58 elements of 4 bytes at 0x0022B598 (UpdateXMansionArena, 0x001153EC to 0x001154CC)"
+G_OBJECT_STRUCT,replace,force_type,char unblockable_f;    // our name,"0x27CE isn't force_type any more: UNBLOCKABLE_TRIGGER sets it (0x0010EC68), choose_block and func_00106E98 test it, and ENVIRONMENT_ELEMENTAL_TRIGGER does nothing"
+MODEL_STRUCT,replace,animation_p,int *links_p;    // our name,0x1020: Process_Character_Data copies links_to_from0 behind the model and stores its address there
+MODEL_STRUCT,insert,cloak_verts,int *hair_bones_p;    // our name,"0x105C and 0x1060: Process_Character_Data writes both, Update_Boned_Hair goes through them (0x001AF344, 0x001AF360). Update_Cloak takes cloak_verts from 0x1064 and their number from 0x106C (0x00189D40, 0x00189D48)"
+MODEL_STRUCT,insert,cloak_verts,int num_hair_bones;    // our name,see hair_bones_p
+MODEL_STRUCT,insert,animation_info,int foreign_anim_f;    // our name: as in OBJECT_ANIMATION_INFO_STRUCT,"0x1074: tgtAnimate_Object writes object + 0x128 to it (0x00182164), Get_Animation_Usage_Lookup takes the third table when it is set (0x00183428). animation_info stands at 0x1078: tgtAnimate_Object compares and copies 0x40 bytes there (0x00182290, 0x001822E4)"
+MODEL_STRUCT,append,,char *grid_p;    // our name: the packet of a flat grid,"0x10BC: func_001AE3E8 makes the packet, func_0019D278 calls it"
+MODEL_STRUCT,append,,int unknown_10C0[2];    // our name,nothing shows them
+MODEL_STRUCT,append,,short num_skins;    // our name,0x10C8: Process_Character_Data stores the number of skins
+MODEL_STRUCT,append,,short unknown_10CA;    // our name,nothing shows it
+MODEL_STRUCT,append,,int unknown_10CC[9];    // our name,4336 bytes for each: PxAnim_Get_Sub_Object_Volume and PxAnim_UnLock_Sub_Object
+MODEL_STRUCT,append,,MODEL_STRUCT();,the static constructor of pxAnimate.cpp (0x001883D0) goes over 40 elements: config/by_hand.csv. Its body stands in ps2model.h: in types.h it would take the two jumps in front of the epilogue away from 24 functions of fe_menu.cpp
+MODEL_SECTION_STRUCT,replace,bone1,unsigned int bone1;,"compared with 0xFFFFFFFF as `lui; ori`, where an int gives `li -1`"
+MODEL_SECTION_STRUCT,replace,bone2,unsigned int bone2;,"compared with 0xFFFFFFFF as `lui; ori`, where an int gives `li -1`"
+MODEL_SECTION_STRUCT,replace,bone3,unsigned int bone3;,"compared with 0xFFFFFFFF as `lui; ori`, where an int gives `li -1`"
+MODEL_SECTION_STRUCT,replace,bone4,unsigned int bone4;,"compared with 0xFFFFFFFF as `lui; ori`, where an int gives `li -1`"
+MODEL_SECTION_STRUCT,insert,scr_z,"int versions;    // our name: a bit for each set of parts that the section belongs to, compared with model2_f","0xF0: scr_z stands 4 bytes later (compare_section_z_blockers and compare_section_z_alpha), as do vertex_count and num_textures to clip_type (UVScroll_Sub_Object, Update_Textures); bounds doesn't. Set to 1 for each section; Freeze_Parts_To_Single_Parts gives its sections 0x02, 0x08, 0x04, 0x10 or 0x80, and those that they replace the same 16 bits higher"
+MODEL_SECTION_STRUCT,remove,data2,,"import_chunk_p stands at 0x330 (0x001B0CD8 and 0x001B0E88, New_Process_Background), model_color at 0x334 (0x001B0E98 and 0x001A5508)"
+MODEL_SECTION_STRUCT,append,,MODEL_STRUCT *model_p;    // our name,0x338: Process_Character_Data stores the model (0x001AF0A8)
+MODEL_SECTION_STRUCT,append,,int unknown_33C[5];    // our name,a section has 848 bytes (UVScroll_Sub_Object and others)
+gsDrawDecalQuad,add,,struct gsDrawDecalQuad {    // our name\n    sceGifTag giftag0;    // our name\n    unsigned long testa;    // our name\n    long testaaddr;    // our name\n    sceGsTex1 tex1;    // our name\n    long tex1addr;    // our name\n    sceGsTex0 tex0;    // our name\n    long tex0addr;    // our name\n    unsigned long prim;    // our name\n    long primaddr;    // our name\n    unsigned long uv0;    // our name\n    long uv0addr;    // our name\n    unsigned long rgbaq0;    // our name\n    long rgbaq0addr;    // our name\n    unsigned long xyz0;    // our name\n    long xyz0addr;    // our name\n    unsigned long uv1;    // our name\n    long uv1addr;    // our name\n    unsigned long xyz1;    // our name\n    long xyz1addr;    // our name\n    unsigned long uv2;    // our name\n    long uv2addr;    // our name\n    unsigned long xyz2;    // our name\n    long xyz2addr;    // our name\n    unsigned long uv3;    // our name\n    long uv3addr;    // our name\n    unsigned long xyz3;    // our name\n    long xyz3addr;    // our name\n    unsigned long testb;    // our name\n    long testbaddr;    // our name\n    long pad[10];    // our name\n};,"func_0019B0F0 fills it (0x0019B2BC to 0x0019B624), NLOOP 14: gsDrawDecalSprite with four corners in place of two. The buffer for it is 0x0039A800 to 0x0039A940, 0x140 bytes (tgtInitGraphics, 0x0019DA30)"
+Camera_Mats_t,insert,vup,float unknown_3C0[4][4];    // our name,"vup, vfwd and vright stand 128 bytes later (tgtGet_Camera_Vectors and 6 more), World2Screen doesn't. Nothing reads or writes this one"
+Camera_Mats_t,insert,vup,float World2TotalClip2[4][4];    // our name,"0x400: ps2Init_Camera writes CameraView2TotalClip * World2CameraView there (0x0019E130 to 0x0019E13C), as into World2TotalClip. The structure has 0x470 bytes: MmatRot follows at 0x0038FCD0"

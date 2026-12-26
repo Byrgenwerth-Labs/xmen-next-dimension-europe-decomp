@@ -1,0 +1,88 @@
+address,name,file,evidence
+,PS2/mpegmovie/mpegmovie.cpp,PS2/mpegmovie/ps2Movie.cpp,the file has another name here: Alloc_Buf and Free_Buf pass C:/Projects/ps2/mpegmovie/ps2Movie.cpp
+0x00106E98,,XMen3/SOURCE/Gamecode/AI.cpp,"uses AI and g_Gen_Seq, which only AI.cpp does; Get_AI calls it"
+0x00107928,,XMen3/SOURCE/Gamecode/AI.cpp,"uses AI and g_Gen_Seq, which only AI.cpp does; AI_Learn calls it"
+0x00113C30,,XMen3/SOURCE/Gamecode/unnamed_00113C30.cpp,the 16 functions up to 0x00114638 call each other and nothing of Async.cpp: they start a film or a fight when nobody plays. The file's name isn't known; it stands between Async.cpp and Backgrnd.cpp
+0x00114638,,XMen3/SOURCE/Gamecode/unnamed_00113C30.cpp,see 0x00113C30
+0x00116320,,XMen3/SOURCE/Gamecode/camera.cpp,"sets two floats at 0x0022B74C, among the variables of camera.cpp"
+0x0011E610,,XMen3/SOURCE/Gamecode/charact.cpp,works on Hidden_Pieces like Hide_And_Unhide_Parts in front of it
+0x00138838,IsUnLockButtonComboPressed__Fi,,"tests the same three buttons at once (0x4A), and stands in front of the three with R1"
+0x00138918,IsButtonComboR1CrossPressed__Fi,,passes the bits of R1 and cross (8 and 0x40)
+0x00138968,IsButtonComboR1SquarePressed__Fi,,passes the bits of R1 and square (8 and 0x80)
+0x001389B8,IsButtonComboR1CirclePressed__Fi,,passes the bits of R1 and circle (8 and 0x20)
+0x00138EA0,,XMen3/SOURCE/Gamecode/joypadShared.cpp,reads joypad_data like IsSoftReset in front of it
+0x001391B8,,XMen3/SOURCE/Gamecode/joypadShared.cpp,the functions for two buttons in this file call it
+0x0015EC50,,XMen3/SOURCE/Gamecode/Obj_Proc.cpp,calls UpdateVisibiltyGroup
+0x00164A98,,XMen3/SOURCE/Gamecode/Panel.cpp,"its variable 0x00237B20 stands in front of g_Panel_Pos, the first one of Panel.cpp"
+0x00164BA0,,XMen3/SOURCE/Gamecode/Panel.cpp,"its variable 0x00237B20 stands in front of g_Panel_Pos, the first one of Panel.cpp"
+0x001733B0,,XMen3/SOURCE/Gamecode/present.cpp,"its variables 0x0024C820 to 0x0024C830 stand behind iOffset_Heading_y, the last one of present.cpp"
+0x00176B78,,XMen3/SOURCE/Gamecode/Sound.cpp,goes through the sounds of the fighters; its neighbour 0x00176C48 is called by StopGameSounds
+0x00176C48,,XMen3/SOURCE/Gamecode/Sound.cpp,StopGameSounds calls it
+0x0017CAA0,-,XMen3/SOURCE/Gamecode/trails_game.cpp,"clears g_Sub_Char_Trail_RGBS for the costume of one fighter, and stands right behind the last function of trails_game.cpp; it matches there"
+0x00180B58,decompose_matrixZYX__FPA3_fPf,Paradox/Math/matrixmath.cpp,the same 45 instructions; it stands in front of matrixmath.cpp's functions
+0x001816F0,,Paradox/Math/matrixmath.cpp,works on a vector like the functions in front of it; ps2math.cpp's functions call it
+0x00181780,,Paradox/Math/matrixmath.cpp,calls the same pxMath_ functions as pxMath_ProjectPointOntoSegment in front of it
+0x00187DB0,,Paradox/Anim/pxAnimate.cpp,an assert of the next function gives this file
+0x00188430,,Paradox/Anim/pxAnimate.cpp,the file's static constructor stands at its end
+0x0018C688,Memory_AssignBlock__Fv,,"the same loop over alloc_block_f, without the assert"
+0x0018C6D8,Memory_UnAssignBlock__Fi,,"clears alloc_block_f[id], without the assert"
+0x0018CB90,,Paradox/Debug/PxDebug.cpp,takes the calls of printf and does nothing. The variable of PxDebug.cpp (0x0026AD30) stands behind those of Memory_Manager.cpp as this function does behind its functions; in the sister the file has no functions
+0x0018CBE0,,Paradox/unnamed_0018CBE0.cpp,"unoptimised, plays a film. The file's name isn't known; it stands between PxErrors.cpp and pxSound.cpp"
+0x0018CC58,init_rand__Fv,Paradox/unnamed_0018CC58.cpp,"fills the table of rand_pete with rand(), and GameMain calls it. The two have left main_not.cpp for a file whose name isn't known"
+0x0018CCE0,rand_pete__Fv,Paradox/unnamed_0018CC58.cpp,the same instructions; its 66 callers
+0x0018CD58,,Paradox/unnamed_0018CC58.cpp,calls init_rand
+0x0018D228,,Paradox/pxSound.cpp,"hands on to PS2SoundBackupPlayerSounds, as the functions of this file do"
+0x0018D248,,Paradox/pxSound.cpp,"hands on to PS2SoundRestorePlayerSounds, as the functions of this file do"
+0x0018D268,-,Paradox/unnamed_0018D268.cpp,"a file of their own between pxSound.cpp and VariableLink.cpp: a stopwatch. The last one is a header's, of which ps2Timer.cpp has a copy, too. The file's name isn't known"
+0x0018D2A0,,Paradox/unnamed_0018D268.cpp,"a file of their own between pxSound.cpp and VariableLink.cpp: a stopwatch. The last one is a header's, of which ps2Timer.cpp has a copy, too. The file's name isn't known"
+0x0018D318,,Paradox/unnamed_0018D268.cpp,"a file of their own between pxSound.cpp and VariableLink.cpp: a stopwatch. The last one is a header's, of which ps2Timer.cpp has a copy, too. The file's name isn't known"
+0x001929B0,tgtAdd_In_Particles__FP17PARTICLECOMMAND_sPfT1,PS2/Renderer/Effects/particlesystem.cpp,the same instructions and the same callers; it stands behind the functions of particlesystem.cpp
+0x001986D8,,PS2/Renderer/Texture/TextureSort.cpp,its asserts give the file
+0x00198EF0,,PS2/Renderer/Texture/TextureSort.cpp,its asserts give the file
+0x0019B9C0,,PS2/Renderer/Character/framebuf.cpp,"uses gTest_anti_x, gTest_anti_y and vif_matrix_pkt like the functions in front of it"
+0x001A2E40,ps2DrawLightVolumes__FP15tgt_Object_TypeP12MODEL_STRUCTT1i,PS2/Renderer/Character/ps2render.cpp,"empty here, but the same caller gives it the same four arguments, and it stands in front of ps2DrawCharacterShadowReflections as there"
+0x001B3E68,,PS2/Renderer/ps2Timer.cpp,reads the timer like tgtReadTimer in front of it
+0x001B3EB8,,PS2/Renderer/ps2Timer.cpp,uses the variables of tgtStartTimer
+0x001B5130,tgtSideOfLine2D__FPfN20,PS2/Maths/ps2math.cpp,its three callers; the functions up to 0x001B55D0 left ps2render.cpp together for the end of ps2math.cpp
+0x001B51E8,tgtPoint2LineSquared__FPfN30,PS2/Maths/ps2math.cpp,"the same steps, with calls in place of the vector unit's instructions; it stands between tgtSideOfLine2D and tgtPoint2LineLimitedSquared"
+0x001B5440,tgtIntersectLineLineXZ__FPfN30,PS2/Maths/ps2math.cpp,the same 40 instructions
+0x001B54E0,tgtGet_Camera_VectorFwd__FPf,PS2/Maths/ps2math.cpp,"the same instructions; the three functions of this kind stand together, in the sister's order"
+0x001B5500,tgtGet_Camera_VectorRight__FPf,PS2/Maths/ps2math.cpp,"the same instructions; the three functions of this kind stand together, in the sister's order"
+0x001B5520,tgtGet_Camera_VectorUp__FPf,PS2/Maths/ps2math.cpp,"the same instructions; the three functions of this kind stand together, in the sister's order"
+0x001B55D0,tgtTransMatrixW__FPA3_fT0Pf,PS2/Maths/ps2math.cpp,the same 12 instructions of the vector unit
+0x001B7CC8,,PS2/mpegmovie/ps2Movie.cpp,"its variable 0x0026C388 stands in front of isWithAudio, the first one of this file"
+0x001B8060,,PS2/mpegmovie/ps2Movie.cpp,the static constructor that calls 0x001B7CC8
+0x001BFC00,PS2SoundStreamVolume__Fi,,"pxSoundStreamVolume calls it, and it turns a percentage into a volume as in the sister"
+0x001C00B8,,PS2/Sound/PS2Sound.cpp,"its asserts give the file; 0x001C0000 in front of it uses effects_info_list, too"
+0x001C1088,,XMen3/SOURCE/Gamecode/fx_gen.cpp,starts an effect with the same three calls as StartBlockEffect behind it
+0x001CA940,,XMen3/SOURCE/Gamecode/newfx_mystique.cpp,FX_MYSTIQUE_GameTaskUpdate calls it
+0x001CA988,,XMen3/SOURCE/Gamecode/newfx_mystique.cpp,FX_MYSTIQUE_ProcessEffectTrigger calls it
+0x001CB7B8,,XMen3/SOURCE/Gamecode/newfx_sentinel_a.cpp,FX_SENTINEL_A_GameTaskUpdate calls it
+0x001CB818,,XMen3/SOURCE/Gamecode/newfx_sentinel_a.cpp,FX_SENTINEL_A_ProcessEffectTrigger calls it
+0x001CF4C0,,XMen3/SOURCE/Gamecode/particles.cpp,"goes through g_ManagedGens, a variable of particles.cpp"
+0x001CFE08,,XMen3/SOURCE/Gamecode/fe_Assets.cpp,asserts of 0x001CFF20 and 0x001D0070 give the file; all of them use 0x0026F768
+0x001D01B8,,XMen3/SOURCE/Gamecode/fe_Assets.cpp,the copy of a header's assert that only this file's functions call
+0x001D0D20,check_unlockskin__Fv,,"stands behind check_unlock_character as there, fills g_UnLockDlg, and frontend calls it"
+0x001D7628,,XMen3/SOURCE/Gamecode/fe_draw.cpp,"stands between DrawUnLockDlg and 0x001D7A28, which belongs to fe_draw.cpp"
+0x001D7A28,,XMen3/SOURCE/Gamecode/fe_draw.cpp,"its variable 0x00271018 stands in front of mc_op_f, the first one of fe_mcutil.cpp"
+0x001E38F0,MemCardCheck__FP6T_Menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,"calls MCReadInit, PrntWarningMsg, mc_read, strlen, strchr and strcpy in the same order, and uses the same texts"
+0x001E4338,check_unlockmap__Fv,XMen3/SOURCE/Gamecode/fe_menu.cpp,"begins with the same 25 statements: a bit, a flag, g_UnLockDlg and a text of fe_text; frontend and UnLockAll call it. It has left Frontend.cpp"
+0x001E44C8,,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,"methods of classes that the sister doesn't have, up to the static constructor 0x001E5368. The file's name isn't known; it stands between fe_sound.cpp and fe_spr_lst.cpp"
+0x001E5368,,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,the static constructor of the classes' objects
+0x001E53B0,,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,works on char_spr_lst
+0x001E5A00,,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,works on char_spr_lst
+0x001E91F8,DisableAllTexChannels__Fv,XMen3/SOURCE/Gamecode/feStreamTex.cpp,"clears bActive of all channels, stands behind EnableTexChannel as in the American file, and menu_init calls it (0x001DA970) where the American one calls DisableAllTexChannels"
+0x001E92C0,-,XMen3/SOURCE/Gamecode/feStreamTex.cpp,"only clears bPaused, the counterpart of func_001E9278: func_001E44C8 calls the two around its message. The American build has no such function"
+0x001EAD60,,XMen3/SOURCE/Gamecode/Frontend.cpp,frontend calls it; it matches in Frontend.cpp
+0x001EAE18,,XMen3/SOURCE/Gamecode/Frontend.cpp,frontend calls it; it matches in Frontend.cpp
+0x001EAEA0,,XMen3/SOURCE/Gamecode/Frontend.cpp,frontend calls it; it matches in Frontend.cpp
+0x001EAF68,,XMen3/SOURCE/Gamecode/Frontend.cpp,"frontend calls it, and it has the two jumps in front of the epilogue that the functions of unnamed_001EB0A8.cpp behind it lack; it matches in Frontend.cpp"
+0x001EB0A8,,XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,"the constants of a file stand between those of Frontend.cpp and story.cpp (0x002B1B90 to 0x002B1CC0), and from here on the functions lack the two jumps in front of the epilogue. The file's name isn't known"
+0x001EB2C0,,XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,"the constants of a file stand between those of Frontend.cpp and story.cpp (0x002B1B90 to 0x002B1CC0), and from here on the functions lack the two jumps in front of the epilogue. The file's name isn't known"
+0x001EB4D8,,XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,"the constants of a file stand between those of Frontend.cpp and story.cpp (0x002B1B90 to 0x002B1CC0), and from here on the functions lack the two jumps in front of the epilogue. The file's name isn't known"
+0x001EB528,,XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,"the constants of a file stand between those of Frontend.cpp and story.cpp (0x002B1B90 to 0x002B1CC0), and from here on the functions lack the two jumps in front of the epilogue. The file's name isn't known"
+0x001EB6E0,,XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,"the constants of a file stand between those of Frontend.cpp and story.cpp (0x002B1B90 to 0x002B1CC0), and from here on the functions lack the two jumps in front of the epilogue. The file's name isn't known"
+0x001EB828,,XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,"the constants of a file stand between those of Frontend.cpp and story.cpp (0x002B1B90 to 0x002B1CC0), and from here on the functions lack the two jumps in front of the epilogue. The file's name isn't known"
+0x001EB8F0,,XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,"the constants of a file stand between those of Frontend.cpp and story.cpp (0x002B1B90 to 0x002B1CC0), and from here on the functions lack the two jumps in front of the epilogue. The file's name isn't known"
+0x001F0528,,XMen3/SOURCE/Gamecode/story.cpp,"its variables 0x002791D4 to 0x002791DC stand behind siSuper_Time, the last one of story.cpp"
+0x001F0768,,XMen3/SOURCE/Gamecode/story.cpp,uses g_Con; IGM_Do_Menu_Exit calls it

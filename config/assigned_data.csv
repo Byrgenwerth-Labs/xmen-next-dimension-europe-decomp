@@ -1,0 +1,1400 @@
+address,sister,size,name,file,sure,why
+0x00228F30,0x00245F80,80,pcFileName,XMen3/SOURCE/Gamecode/AI.cpp,sure,1 of 1 uses in 1 function
+0x00228F80,0x00245FD0,52,pcDiff_FileName,XMen3/SOURCE/Gamecode/AI.cpp,sure,1 of 1 uses in 1 function
+0x00228FB8,0x00246008,100,pcAI_Char_Name,XMen3/SOURCE/Gamecode/AI.cpp,sure,2 of 2 uses in 2 functions
+0x00229020,0x00246070,8,Null_Sequence,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229028,0x00246078,8,Seq_Crouch,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229030,0x00246080,8,Seq_Block,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229038,0x00246088,8,Seq_Block_High,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229040,0x00246090,8,Seq_Counter,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229060,0x00246098,8,Seq_Idle,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229068,0x002460A0,16,Seq_Throw,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229078,0x002460B0,8,Seq_B_Throw,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229090,0x002460C8,8,Seq_Jump_Up,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229098,0x002460D0,32,Seq_Dash_Front,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002290B8,0x002460F0,32,Seq_Dash_Back,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002290D8,0x00246110,16,Seq_Step_Left,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002290E8,0x00246120,16,Seq_Step_Right,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002290F8,0x00246130,8,Seq_Walk_Front,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229100,0x00246138,8,Seq_Walk_Back,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229108,0x00246140,8,Seq_Walk_Left,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229110,0x00246148,8,Seq_Walk_Right,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229140,0x00246178,8,Seq_spa,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229148,0x00246180,8,Seq_xpo,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229150,0x00246188,8,Seq_apx,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229158,0x00246190,16,Seq_f_s,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229168,0x002461A0,16,Seq_f_a,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229178,0x002461B0,16,Seq_f_x,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229188,0x002461C0,16,Seq_f_o,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229198,0x002461D0,16,Seq_b_s,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x002291A8,0x002461E0,16,Seq_b_a,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x002291B8,0x002461F0,16,Seq_b_x,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x002291C8,0x00246200,16,Seq_b_o,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x002291D8,0x00246210,24,Seq_bf_s,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002291F0,0x00246228,24,Seq_bf_a,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229208,0x00246240,24,Seq_bf_x,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229220,0x00246258,24,Seq_bf_o,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229238,0x00246270,24,Seq_bf_spa,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229250,0x00246288,24,Seq_bf_xpo,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229268,0x002462A0,24,Seq_fb_s,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229280,0x002462B8,24,Seq_fb_a,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229298,0x002462D0,24,Seq_fb_x,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002292B0,0x002462E8,24,Seq_fb_o,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002292C8,0x00246300,24,Seq_fb_spa,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002292E0,0x00246318,24,Seq_fb_xpo,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002292F8,0x00246330,32,Seq_ff_s,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229318,0x00246350,32,Seq_ff_a,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229338,0x00246370,32,Seq_ff_x,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229358,0x00246390,32,Seq_ff_o,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229378,0x002463B0,32,Seq_ff_spa,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229398,0x002463D0,32,Seq_ff_xpo,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002293B8,0x002463F0,32,Seq_bb_s,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002293D8,0x00246410,32,Seq_bb_a,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002293F8,0x00246430,32,Seq_bb_x,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229418,0x00246450,32,Seq_bb_o,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229438,0x00246470,32,Seq_bb_spa,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229458,0x00246490,32,Seq_bb_xpo,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229478,0x002464B0,32,Seq_qcf_s,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229498,0x002464D0,32,Seq_qcf_a,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002294B8,0x002464F0,32,Seq_qcf_x,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002294D8,0x00246510,32,Seq_qcf_o,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002294F8,0x00246530,32,Seq_qcf_spa,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229518,0x00246550,32,Seq_qcf_xpo,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229538,0x00246570,32,Seq_qcb_s,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229558,0x00246590,32,Seq_qcb_a,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229578,0x002465B0,32,Seq_qcb_x,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229598,0x002465D0,32,Seq_qcb_o,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002295B8,0x002465F0,32,Seq_qcb_spa,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002295D8,0x00246610,32,Seq_qcb_xpo,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002295F8,0x00246630,16,Seq_d_s,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229608,0x00246640,16,Seq_d_a,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229618,0x00246650,16,Seq_d_x,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229628,0x00246660,16,Seq_d_o,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229638,0x00246670,16,Seq_df_s,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229648,0x00246680,16,Seq_df_a,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229658,0x00246690,16,Seq_df_x,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229668,0x002466A0,16,Seq_df_o,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229678,0x002466B0,16,Seq_db_s,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229688,0x002466C0,16,Seq_db_a,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229698,0x002466D0,16,Seq_db_x,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002296A8,0x002466E0,16,Seq_db_o,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002296B8,0x002466F0,24,Seq_ws_s,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002296D0,0x00246708,24,Seq_ws_a,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002296E8,0x00246720,24,Seq_ws_x,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229700,0x00246738,24,Seq_ws_o,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229718,0x00246750,40,Seq_sss,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229740,0x00246778,40,Seq_aaa,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229768,0x002467A0,40,Seq_ooo,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229790,0x002467C8,40,Seq_xxx,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002297B8,0x002467F0,32,Seq_f_ss,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x002297D8,0x00246810,32,Seq_f_aa,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x002297F8,0x00246830,32,Seq_f_xx,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229818,0x00246850,32,Seq_f_oo,XMen3/SOURCE/Gamecode/AI.cpp,likely,contents and place
+0x00229838,0x00246870,48,Seq_ff_ss,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229868,0x002468A0,48,Seq_ff_aa,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x00229898,0x002468D0,48,Seq_ff_xx,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002298C8,0x00246900,48,Seq_ff_oo,XMen3/SOURCE/Gamecode/AI.cpp,sure,"the same contents, between its neighbours"
+0x002298F8,0x00246930,1980,g_Single_Seq,XMen3/SOURCE/Gamecode/AI.cpp,likely,1 of 1 uses in 1 function
+0x0022A0F0,0x002470EC,4,iWrap,XMen3/SOURCE/Gamecode/AI.cpp,sure,2 of 2 uses in 1 function
+0x0022A0F4,0x002470F0,4,index,XMen3/SOURCE/Gamecode/AI.cpp,sure,13 of 13 uses in 1 function
+0x0022A0F8,0x002470F4,4,iPlayer,XMen3/SOURCE/Gamecode/AI.cpp,sure,85 of 85 uses in 1 function
+0x002E56C8,0x002470F8,11760,AI,XMen3/SOURCE/Gamecode/AI.cpp,sure,114 of 115 uses in 26 functions
+0x002E8528,0x00249EE8,3960,g_Gen_Seq,XMen3/SOURCE/Gamecode/AI.cpp,sure,9 of 9 uses in 9 functions
+0x002B6C00,0x0024AE60,4,g_iTest_Rec_f,XMen3/SOURCE/Gamecode/AI.cpp,sure,3 of 3 uses in 2 functions
+0x002E9518,0x0024AE68,92,g_Diff_Global,XMen3/SOURCE/Gamecode/AI.cpp,likely,2 of 2 uses in 1 function
+0x002E9578,0x0024AEC8,92,g_Diff_Stage,XMen3/SOURCE/Gamecode/AI.cpp,likely,2 of 2 uses in 1 function
+0x0022A120,0x0024AF28,4,slomo_f,XMen3/SOURCE/Gamecode/Anim.cpp,sure,9 of 9 uses in 8 functions
+0x0022A124,0x0024AF2C,4,AIR_COMBO_PELVIS_OFFSET,XMen3/SOURCE/Gamecode/Anim.cpp,sure,1 of 1 uses in 1 function
+0x002FC158,0x0024AF30,14820,abs_to_rel_anim,XMen3/SOURCE/Gamecode/Anim.cpp,sure,11 of 11 uses in 9 functions
+0x0022A130,0x0024E920,8,trig_last_frame,XMen3/SOURCE/Gamecode/Animtrig.cpp,likely,1 of 2 uses in 1 function
+0x0022A138,0x0024E930,92,right_left_flip,XMen3/SOURCE/Gamecode/Animtrig.cpp,sure,7 of 7 uses in 6 functions
+0x0022A194,0x0024E98C,4,iLast_Combo_Trig_Frame,XMen3/SOURCE/Gamecode/Animtrig.cpp,likely,1 of 1 uses in 1 function
+0x0022A198,0x0024E990,4,last_hit_sound,XMen3/SOURCE/Gamecode/Animtrig.cpp,sure,2 of 2 uses in 1 function
+0x0022A19C,0x0024E994,4,last_high_hit_sound,XMen3/SOURCE/Gamecode/Animtrig.cpp,sure,2 of 2 uses in 1 function
+0x0022A1A0,0x0024E998,4,fDist,XMen3/SOURCE/Gamecode/Animtrig.cpp,likely,1 of 1 uses in 1 function
+0x002B6C48,0x0024E99C,4,show_anim_once_f,XMen3/SOURCE/Gamecode/Animtrig.cpp,likely,1 of 1 uses in 1 function
+0x0022A1B0,0x0024E9A0,200,g_Boss_Match,XMen3/SOURCE/Gamecode/arcade.cpp,likely,1 of 1 uses in 1 function
+0x0022A280,0x0024EA70,96,g_Start_Taunt,XMen3/SOURCE/Gamecode/arcade.cpp,sure,8 of 8 uses in 3 functions
+0x0032A820,0x0024EAD0,608,g_AC_Match,XMen3/SOURCE/Gamecode/arcade.cpp,sure,4 of 5 uses in 11 functions
+0x0022A2E8,0x0024ED38,18,intro_camera_list,XMen3/SOURCE/Gamecode/Async.cpp,likely,1 of 1 uses in 1 function
+0x0022A300,0x0024ED50,18,arena_events_list,XMen3/SOURCE/Gamecode/Async.cpp,likely,1 of 1 uses in 1 function
+0x0022A318,0x0024ED68,18,arena_event_ptr_list,XMen3/SOURCE/Gamecode/Async.cpp,likely,1 of 1 uses in 1 function
+0x0022A330,0x0024ED80,18,arena_sets_list,XMen3/SOURCE/Gamecode/Async.cpp,likely,1 of 1 uses in 1 function
+0x0022A348,0x0024ED98,18,arena_anim_list,XMen3/SOURCE/Gamecode/Async.cpp,likely,1 of 1 uses in 1 function
+0x0022A360,0x0024EDB0,200,charac_data_list,XMen3/SOURCE/Gamecode/Async.cpp,sure,3 of 3 uses in 3 functions
+0x002B6C84,0x0024F1F8,4,loading_file,XMen3/SOURCE/Gamecode/Async.cpp,likely,1 of 1 uses in 1 function
+0x002B6C74,0x0024F1FC,4,load_sound_count,XMen3/SOURCE/Gamecode/Async.cpp,sure,7 of 7 uses in 2 functions
+0x002B6C80,0x0024F200,4,load_anims_count,XMen3/SOURCE/Gamecode/Async.cpp,sure,35 of 35 uses in 5 functions
+0x002B6C78,0x0024F210,8,load_sound_info,XMen3/SOURCE/Gamecode/Async.cpp,sure,3 of 3 uses in 1 function
+0x0032A9D8,0x0024F218,48,load_anims_info,XMen3/SOURCE/Gamecode/Async.cpp,sure,16 of 16 uses in 12 functions
+0x0022A418,0x0024F250,1120,G_Lights_XMansion,XMen3/SOURCE/Gamecode/Backgrnd.cpp,sure,2 of 2 uses in 1 function
+0x0022A878,0x0024F6B0,1120,G_Lights_Eygpt,XMen3/SOURCE/Gamecode/Backgrnd.cpp,sure,2 of 2 uses in 1 function
+0x0022ACD8,0x0024FB10,1120,G_Lights_Morlock,XMen3/SOURCE/Gamecode/Backgrnd.cpp,sure,2 of 2 uses in 1 function
+0x0022B138,0x0024FF70,1120,G_Lights_Default,XMen3/SOURCE/Gamecode/Backgrnd.cpp,sure,8 of 8 uses in 1 function
+0x002B6C9C,0x002503D4,4,numOfArenaSubs,XMen3/SOURCE/Gamecode/Backgrnd.cpp,sure,15 of 15 uses in 13 functions
+0x0022B688,0x002503D8,4,ollie_test,XMen3/SOURCE/Gamecode/beamsystem.cpp,sure,2 of 2 uses in 1 function
+0x0032C420,0x002503E0,40,g_BeamArray,XMen3/SOURCE/Gamecode/beamsystem.cpp,sure,8 of 8 uses in 8 functions
+0x002B6CA4,0x00250408,4,g_nNumBeams,XMen3/SOURCE/Gamecode/beamsystem.cpp,sure,4 of 4 uses in 4 functions
+0x0022B6A0,0x00250420,16,g_vecRealdown,XMen3/SOURCE/Gamecode/camera.cpp,sure,2 of 2 uses in 1 function
+0x0022B6B0,0x00250430,112,camera_info,XMen3/SOURCE/Gamecode/camera.cpp,sure,30 of 30 uses in 14 functions
+0x0022B720,0x002504A0,4,furthest_obj,XMen3/SOURCE/Gamecode/camera.cpp,sure,6 of 6 uses in 1 function
+0x0022B724,0x002504A4,4,lastcentx,XMen3/SOURCE/Gamecode/camera.cpp,sure,5 of 6 uses in 1 function
+0x0022B728,0x002504A8,4,lastcentz,XMen3/SOURCE/Gamecode/camera.cpp,sure,5 of 6 uses in 1 function
+0x0022B72C,0x002504AC,4,focusx,XMen3/SOURCE/Gamecode/camera.cpp,sure,3 of 3 uses in 1 function
+0x0022B730,0x002504B0,4,focusy,XMen3/SOURCE/Gamecode/camera.cpp,likely,2 of 2 uses in 1 function
+0x0022B734,0x002504B4,4,focusz,XMen3/SOURCE/Gamecode/camera.cpp,sure,3 of 3 uses in 1 function
+0x0022B738,0x002504B8,4,campos_init,XMen3/SOURCE/Gamecode/camera.cpp,sure,9 of 9 uses in 7 functions
+0x0022B73C,0x002504BC,4,game_camera_height,XMen3/SOURCE/Gamecode/camera.cpp,likely,contents and place
+0x0022B740,0x002504C0,4,x_base,XMen3/SOURCE/Gamecode/camera.cpp,sure,6 of 7 uses in 1 function
+0x0022B744,0x002504C4,4,G_Free_Camera,XMen3/SOURCE/Gamecode/camera.cpp,sure,2 of 2 uses in 2 functions
+0x0022B748,0x002504C8,4,world_coords,XMen3/SOURCE/Gamecode/camera.cpp,likely,5 of 6 uses in 3 functions
+0x0022B754,0x00250754,4,shake_frame_delay,XMen3/SOURCE/Gamecode/camera.cpp,sure,2 of 2 uses in 1 function
+0x0032A6A0,0x00250758,392,G_Camera,XMen3/SOURCE/Gamecode/camera.cpp,sure,38 of 38 uses in 39 functions
+0x002B6CD8,0x002508E4,4,G_No_Canned_Camera_f,XMen3/SOURCE/Gamecode/camera.cpp,sure,2 of 2 uses in 2 functions
+0x0032C8E0,0x002508F0,16,interaction_info,XMen3/SOURCE/Gamecode/camera.cpp,sure,9 of 9 uses in 5 functions
+0x002B6CBC,0x00250900,4,target_angle,XMen3/SOURCE/Gamecode/camera.cpp,sure,9 of 9 uses in 5 functions
+0x002B6CD0,0x00250904,4,CCC_p,XMen3/SOURCE/Gamecode/camera.cpp,sure,9 of 9 uses in 8 functions
+0x002B6CB4,0x00250908,4,furthest_opp,XMen3/SOURCE/Gamecode/camera.cpp,sure,6 of 6 uses in 1 function
+0x002B6CAC,0x0025090C,4,focus_count,XMen3/SOURCE/Gamecode/camera.cpp,sure,2 of 2 uses in 2 functions
+0x002B6CA8,0x00250910,2,excluded,XMen3/SOURCE/Gamecode/camera.cpp,sure,5 of 5 uses in 2 functions
+0x002B6CC8,0x00250914,4,target_xpos,XMen3/SOURCE/Gamecode/camera.cpp,sure,2 of 2 uses in 2 functions
+0x002B6CF4,0x00250918,4,target_ypos,XMen3/SOURCE/Gamecode/camera.cpp,likely,1 of 1 uses in 1 function
+0x002B6CCC,0x0025091C,4,target_zpos,XMen3/SOURCE/Gamecode/camera.cpp,sure,2 of 2 uses in 2 functions
+0x002B6CC4,0x00250920,4,target_yrot,XMen3/SOURCE/Gamecode/camera.cpp,likely,2 of 2 uses in 1 function
+0x002B6CB8,0x00250924,4,target_dist,XMen3/SOURCE/Gamecode/camera.cpp,sure,4 of 4 uses in 2 functions
+0x0032C448,0x00250928,1176,sub_pelvis,XMen3/SOURCE/Gamecode/camera.cpp,sure,6 of 6 uses in 1 function
+0x002B6CB0,0x00250DC0,4,camera_effect_adjust_y,XMen3/SOURCE/Gamecode/camera.cpp,likely,2 of 2 uses in 1 function
+0x0032C8C8,0x00250DC8,24,camera_target,XMen3/SOURCE/Gamecode/camera.cpp,likely,2 of 2 uses in 1 function
+0x002B6CC0,0x00250DE0,4,absolute_angle,XMen3/SOURCE/Gamecode/camera.cpp,sure,3 of 3 uses in 2 functions
+0x002B6CDC,0x00250DE4,4,cam,XMen3/SOURCE/Gamecode/camera.cpp,likely,2 of 2 uses in 1 function
+0x002B6CD4,0x00250DE8,4,cam_frame,XMen3/SOURCE/Gamecode/camera.cpp,sure,3 of 4 uses in 2 functions
+0x002B6CE4,0x00250DEC,4,y_base,XMen3/SOURCE/Gamecode/camera.cpp,sure,3 of 4 uses in 1 function
+0x002B6CE8,0x00250DF0,4,z_base,XMen3/SOURCE/Gamecode/camera.cpp,sure,3 of 4 uses in 1 function
+0x002B6CF0,0x00250DF4,4,dir_base,XMen3/SOURCE/Gamecode/camera.cpp,likely,1 of 1 uses in 1 function
+0x002B6CEC,0x00250DF8,4,G_Canned_Camera_Animation,XMen3/SOURCE/Gamecode/camera.cpp,likely,1 of 1 uses in 1 function
+0x002B6CE0,0x00250DFC,4,G_Canned_Follow,XMen3/SOURCE/Gamecode/camera.cpp,sure,4 of 5 uses in 2 functions
+0x002B6CE0,0x00250E00,4,last_cam_frame,XMen3/SOURCE/Gamecode/camera.cpp,likely,1 of 1 uses in 1 function
+0x0022B762,0x00250E12,1,black_smoke_f,XMen3/SOURCE/Gamecode/charact.cpp,sure,3 of 3 uses in 1 function
+0x0022B768,0x00250E18,16,block_stand_high_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,1 of 1 uses in 1 function
+0x0022B778,0x00250E28,16,block_stand_mid_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,1 of 1 uses in 1 function
+0x0022B788,0x00250E38,16,block_crouch_mid_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,"the same contents, between its neighbours"
+0x0022B798,0x00250E48,16,block_crouch_low_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,1 of 1 uses in 1 function
+0x0022B7A8,0x00250E58,16,block_air_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022B7B8,0x00250E68,4,g_snap_to_face_flag,XMen3/SOURCE/Gamecode/charact.cpp,sure,3 of 3 uses in 2 functions
+0x0022B7C0,0x00250E70,100,Char_Type_To_Size,XMen3/SOURCE/Gamecode/charact.cpp,sure,1 of 1 uses in 1 function
+0x0022B828,0x00250ED8,100,character_radius,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022B890,0x00250F40,50,Jump_Hands,XMen3/SOURCE/Gamecode/charact.cpp,sure,"the same contents, between its neighbours"
+0x0022B8C8,0x00250F78,50,Stand_Hands,XMen3/SOURCE/Gamecode/charact.cpp,sure,"the same contents, between its neighbours"
+0x0022B900,0x00250FB0,50,Block_Hands,XMen3/SOURCE/Gamecode/charact.cpp,sure,"the same contents, between its neighbours"
+0x00330FE8,0x00250FE8,50,Recoil_Hands,XMen3/SOURCE/Gamecode/charact.cpp,likely,1 of 1 uses in 1 function
+0x0022B970,0x00251020,144,hit_range,XMen3/SOURCE/Gamecode/charact.cpp,sure,3 of 3 uses in 3 functions
+0x0022BA00,0x002510B0,144,hit_range_recoil,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022BA90,0x00251140,144,collision_range,XMen3/SOURCE/Gamecode/charact.cpp,sure,4 of 4 uses in 3 functions
+0x0022BB20,0x002511D0,144,collision_range_toes,XMen3/SOURCE/Gamecode/charact.cpp,likely,2 of 2 uses in 1 function
+0x0022BBB0,0x00251260,144,collision_range_crouch,XMen3/SOURCE/Gamecode/charact.cpp,likely,2 of 2 uses in 1 function
+0x0022BC40,0x002512F0,576,g_Collision_Range_Offset,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022BE80,0x00251530,576,g_Throw_Range_Offset,XMen3/SOURCE/Gamecode/charact.cpp,sure,4 of 4 uses in 2 functions
+0x0022C0C0,0x00251770,288,g_Camera_Offsets,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022C1E0,0x00251890,144,g_Sort_Weapon_Part2,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022C270,0x00251920,160,id_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,3 of 3 uses in 1 function
+0x0022C310,0x002519C0,148,character_text,XMen3/SOURCE/Gamecode/charact.cpp,sure,6 of 7 uses in 5 functions
+0x0022C3A8,0x00251A58,250,gSMICommands,XMen3/SOURCE/Gamecode/charact.cpp,sure,"the same contents, between its neighbours"
+0x0022C4A8,0x00251B58,144,absolute_anim_ranges_start,XMen3/SOURCE/Gamecode/charact.cpp,sure,16 of 17 uses in 13 functions
+0x0022C538,0x00251BE8,144,absolute_anim_ranges_end,XMen3/SOURCE/Gamecode/charact.cpp,sure,13 of 13 uses in 12 functions
+0x0022C5C8,0x00251C78,144,absolute_fx_anim_start,XMen3/SOURCE/Gamecode/charact.cpp,likely,1 of 1 uses in 1 function
+0x0022C658,0x00251D08,100,dash_bk_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022C6C0,0x00251D70,100,dash_ft_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,3 of 3 uses in 3 functions
+0x0022C728,0x00251DD8,100,walk_bk_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022C790,0x00251E40,100,walk_ft_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022C7F8,0x00251EA8,100,step_lf_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022C860,0x00251F10,100,step_rt_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022C8C8,0x00251F78,100,left_8_way_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022C930,0x00251FE0,100,right_8_way_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022C998,0x00252048,100,forward_right_8_way_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022CA00,0x002520B0,100,backward_right_8_way_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022CA68,0x00252118,100,forward_left_8_way_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022CAD0,0x00252180,100,backward_left_8_way_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022CB48,0x00252240,24,male_hit_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,"the same contents, between its neighbours"
+0x0022CB60,0x00252258,144,charact_hit_sounds,XMen3/SOURCE/Gamecode/charact.cpp,sure,1 of 1 uses in 1 function
+0x0022CBF0,0x002522E8,144,pain_sound_list,XMen3/SOURCE/Gamecode/charact.cpp,likely,1 of 1 uses in 1 function
+0x0022CC80,0x00252378,288,vag_sound_list,XMen3/SOURCE/Gamecode/charact.cpp,sure,2 of 2 uses in 2 functions
+0x0022CDA0,0x00252498,204,object_anim_control,XMen3/SOURCE/Gamecode/charact.cpp,likely,2 of 3 uses in 1 function
+0x0022CE70,0x00252568,204,object_end_anim_control,XMen3/SOURCE/Gamecode/charact.cpp,sure,1 of 1 uses in 1 function
+0x0022CF40,0x00252638,24,beam_to_body_part_table,XMen3/SOURCE/Gamecode/charact.cpp,sure,1 of 1 uses in 1 function
+0x002FFD68,0x00252650,144,pelvis_offsets,XMen3/SOURCE/Gamecode/charact.cpp,sure,3 of 3 uses in 2 functions
+0x002FBF20,0x002526E0,184,body_part,XMen3/SOURCE/Gamecode/charact.cpp,sure,37 of 37 uses in 36 functions
+0x0032A2B8,0x00252798,1000,Hidden_Pieces,XMen3/SOURCE/Gamecode/charact.cpp,sure,27 of 27 uses in 5 functions
+0x0022CF58,0x00252B80,108,gpChunkHoldsDataTbl,XMen3/SOURCE/Gamecode/Chunk_Container.cpp,sure,2 of 2 uses in 2 functions
+0x002B6CA0,0x00252BEC,4,gpChunkContainer,XMen3/SOURCE/Gamecode/Chunk_Container.cpp,sure,28 of 28 uses in 22 functions
+0x0032F638,0x00252BF0,32,gComboRating,XMen3/SOURCE/Gamecode/cmb_rate.cpp,sure,12 of 12 uses in 11 functions
+0x002B6D38,0x00252C10,4,g_Merged_Collision_Offset,XMen3/SOURCE/Gamecode/collide.cpp,sure,4 of 4 uses in 3 functions
+0x002B6D34,0x00252C14,4,g_Last_Collision_Offset,XMen3/SOURCE/Gamecode/collide.cpp,likely,2 of 2 uses in 1 function
+0x0022CFC8,0x00252C20,4,character_seperation,XMen3/SOURCE/Gamecode/control.cpp,sure,9 of 9 uses in 5 functions
+0x0022CFD0,0x00252C28,80,cyclops_move_speeds,XMen3/SOURCE/Gamecode/control.cpp,likely,contents and place
+0x0022D020,0x00252CC8,80,gambit_move_speeds,XMen3/SOURCE/Gamecode/control.cpp,likely,contents and place
+0x0022D110,0x00252D68,80,beast_move_speeds,XMen3/SOURCE/Gamecode/control.cpp,sure,"the same contents, between its neighbours"
+0x0022D160,0x00252DB8,80,phoenix_move_speeds,XMen3/SOURCE/Gamecode/control.cpp,likely,contents and place
+0x0022D750,0x00252F48,80,nightcrawler_move_speeds,XMen3/SOURCE/Gamecode/control.cpp,sure,"the same contents, between its neighbours"
+0x0022D7A0,0x002533F8,100,character_speed_list,XMen3/SOURCE/Gamecode/control.cpp,sure,5 of 5 uses in 5 functions
+0x0022D808,0x00253460,64,button_dir_abs_to_rel,XMen3/SOURCE/Gamecode/control.cpp,sure,2 of 2 uses in 1 function
+0x0022D850,0x002534A0,4,IFLASH,XMen3/SOURCE/Gamecode/control.cpp,sure,1 of 1 uses in 1 function
+0x0022D860,0x002534A8,4,ed_event_ind,XMen3/SOURCE/Gamecode/Debug.cpp,sure,67 of 67 uses in 2 functions
+0x0022D864,0x002534AC,4,ed_what_ind,XMen3/SOURCE/Gamecode/Debug.cpp,sure,42 of 42 uses in 2 functions
+0x0022D868,0x002534B0,4,c_char,XMen3/SOURCE/Gamecode/Debug.cpp,sure,30 of 30 uses in 2 functions
+0x0022D86C,0x002534B4,4,c_anim,XMen3/SOURCE/Gamecode/Debug.cpp,sure,85 of 85 uses in 2 functions
+0x0022D870,0x002534B8,4,c_frame,XMen3/SOURCE/Gamecode/Debug.cpp,sure,28 of 28 uses in 2 functions
+0x0022D874,0x002534BC,4,single_step_f,XMen3/SOURCE/Gamecode/Debug.cpp,sure,13 of 13 uses in 2 functions
+0x0022D878,0x002534C0,4,gUnpause_assert,XMen3/SOURCE/Gamecode/Debug.cpp,likely,2 of 2 uses in 1 function
+0x00331998,0x002534C8,100,hide,XMen3/SOURCE/Gamecode/Debug.cpp,sure,5 of 5 uses in 4 functions
+0x002B6D84,0x0025352C,4,hide_text_f,XMen3/SOURCE/Gamecode/Debug.cpp,sure,10 of 10 uses in 3 functions
+0x0022D880,0x00253540,16,org,XMen3/SOURCE/Gamecode/DRAW.CPP,sure,"the same contents, between its neighbours"
+0x0022D890,0x00253550,16,mins,XMen3/SOURCE/Gamecode/DRAW.CPP,sure,"the same contents, between its neighbours"
+0x0022D8A0,0x00253560,16,maxs,XMen3/SOURCE/Gamecode/DRAW.CPP,sure,"the same contents, between its neighbours"
+0x0022D8B0,0x00253570,16,colors,XMen3/SOURCE/Gamecode/DRAW.CPP,sure,"the same contents, between its neighbours"
+0x0022D8C0,0x00253580,16,angs,XMen3/SOURCE/Gamecode/DRAW.CPP,sure,"the same contents, between its neighbours"
+0x002B6DDC,0x00253590,4,paused_f,XMen3/SOURCE/Gamecode/DRAW.CPP,sure,3 of 4 uses in 2 functions
+0x0022D8D0,0x002535A0,4,gpLargeFont,XMen3/SOURCE/Gamecode/drawtext.cpp,sure,7 of 7 uses in 6 functions
+0x0022D8D4,0x002535A4,4,gpSmallFont,XMen3/SOURCE/Gamecode/drawtext.cpp,sure,8 of 8 uses in 6 functions
+0x00339500,0x002535B0,30992,gLargeFont,XMen3/SOURCE/Gamecode/drawtext.cpp,sure,3 of 3 uses in 2 functions
+0x00225FA8,0x0025AEC0,30992,gSmallFont,XMen3/SOURCE/Gamecode/drawtext.cpp,likely,2 of 3 uses in 7 functions
+0x002B6DE8,0x002627D0,4,G_Text_Transparency,XMen3/SOURCE/Gamecode/drawtext.cpp,sure,4 of 4 uses in 4 functions
+0x002B6DF4,0x002627D4,4,G_Text_Sort_Adjust,XMen3/SOURCE/Gamecode/drawtext.cpp,likely,1 of 1 uses in 1 function
+0x00341000,0x002627D8,16,load_font_info,XMen3/SOURCE/Gamecode/drawtext.cpp,likely,1 of 1 uses in 1 function
+0x002B6DE4,0x002627E8,4,load_font_count,XMen3/SOURCE/Gamecode/drawtext.cpp,sure,4 of 4 uses in 1 function
+0x0022D8D8,0x002627F0,100,g_cpApoc_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022D940,0x00262858,24,g_cpRat_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022D958,0x00262870,72,g_cpPtera_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022D9A0,0x002628B8,88,g_cpSchoolgirlA_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022D9F8,0x00262910,88,g_cpSchoolgirlB_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022DA50,0x00262968,248,g_cpChariot_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022DB48,0x00262A60,80,g_cpMorlock_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022DB98,0x00262AB0,56,g_cpBot1_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022DBD0,0x00262AE8,12,g_cpBot2_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022DBE0,0x00262AF8,40,g_cpBot3_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,likely,contents and place
+0x0022DC08,0x00262B20,20,g_cpHelicopter_Animation_Order,XMen3/SOURCE/Gamecode/Extras.cpp,sure,"the same contents, between its neighbours"
+0x0022DC20,0x00262B38,7380,g_Extras,XMen3/SOURCE/Gamecode/Extras.cpp,sure,7 of 7 uses in 6 functions
+0x0022F8F8,0x00264810,32,repeat,XMen3/SOURCE/Gamecode/Extras.cpp,sure,1 of 1 uses in 1 function
+0x0022F918,0x00264830,4,fade_brightness,XMen3/SOURCE/Gamecode/Fade.cpp,sure,14 of 14 uses in 6 functions
+0x0022F91C,0x00264834,4,fade_active_f,XMen3/SOURCE/Gamecode/Fade.cpp,sure,13 of 13 uses in 8 functions
+0x0022F920,0x00264838,4,fade_object_p,XMen3/SOURCE/Gamecode/Fade.cpp,sure,5 of 5 uses in 2 functions
+0x0022F928,0x00264840,5088,hd_file_names,XMen3/SOURCE/Gamecode/Filename.cpp,sure,6 of 6 uses in 2 functions
+0x00231290,0x00265C20,4,g_iGameEventCount,XMen3/SOURCE/Gamecode/GameEvents.cpp,likely,2 of 2 uses in 1 function
+0x00231294,0x00265C24,4,g_pGameEvents,XMen3/SOURCE/Gamecode/GameEvents.cpp,sure,13 of 13 uses in 12 functions
+0x00231298,0x00265C28,4,g_pGameEventLast,XMen3/SOURCE/Gamecode/GameEvents.cpp,sure,5 of 5 uses in 2 functions
+0x0023129C,0x00265C2C,4,g_bGameEvent_FullReset,XMen3/SOURCE/Gamecode/GameEvents.cpp,likely,1 of 1 uses in 1 function
+0x002B6DF8,0x0026B3C0,4,gTest_extras_on,XMen3/SOURCE/Gamecode/GameEvents.cpp,sure,3 of 3 uses in 1 function
+0x00346C60,0x0026B3D0,16,g_ClassChunkContainer,XMen3/SOURCE/Gamecode/GameInit.cpp,likely,2 of 2 uses in 1 function
+0x00346C70,0x0026B3E0,236,g_ClassVarLink,XMen3/SOURCE/Gamecode/GameInit.cpp,likely,2 of 2 uses in 1 function
+0x00346790,0x0026B4D0,880,g_ClassGamePhysic,XMen3/SOURCE/Gamecode/GameInit.cpp,sure,3 of 3 uses in 2 functions
+0x00346D60,0x0026B840,88,g_ClassDustSystem,XMen3/SOURCE/Gamecode/GameInit.cpp,likely,2 of 2 uses in 1 function
+0x002312A8,0x0026B8A0,4100,Character_Model_Load,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,2 of 2 uses in 2 functions
+0x00232320,0x0026C918,204,use_num_swap_left_right_standard,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x002323F0,0x0026C9E8,560,use_num_swap_left_right_detailed,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,2 of 2 uses in 1 function
+0x00232620,0x0026CC18,36,Hair_parts,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x00232658,0x0026CC40,80,Elements_Left_Hand,XMen3/SOURCE/Gamecode/Gameload.cpp,likely,1 of 1 uses in 1 function
+0x002326B0,0x0026CC90,80,Elements_Right_Hand,XMen3/SOURCE/Gamecode/Gameload.cpp,likely,1 of 1 uses in 1 function
+0x00232708,0x0026CCE0,188,Elements_Head,XMen3/SOURCE/Gamecode/Gameload.cpp,likely,1 of 1 uses in 1 function
+0x002327D0,0x0026CDA0,100,elements_mouth,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x00232838,0x0026CE08,104,elements_eyes,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x002328A0,0x0026CE70,156,frontend_animation_order,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x00232940,0x0026CF10,152,animation_order_standard,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x002329E8,0x0026CFA8,508,animation_order_detailed,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,3 of 3 uses in 1 function
+0x00232BF8,0x0026D1A8,200,toad_animation_order,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x00232CC0,0x0026D270,136,magneto_animation_order,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,"the same contents, between its neighbours"
+0x00232D48,0x0026D2F8,172,nightcrawler_animation_order_standard,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x00232DF8,0x0026D3A8,528,nightcrawler_animation_order_detailed,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x002331F8,0x0026D5B8,172,nightcrawler_use_num_swap_left_right_standard,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x002332A8,0x0026D668,528,nightcrawler_use_num_swap_left_right_detailed,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x002334B8,0x0026D878,40,weapons_to_animate,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,2 of 2 uses in 1 function
+0x002334E0,0x0026D8A0,100,default_position_anims,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x002335C0,0x0026D958,36,cloth_param_phoenix,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,"the same contents, between its neighbours"
+0x00233610,0x0026D980,36,cloth_param_magneto,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,"the same contents, between its neighbours"
+0x00233660,0x0026D9A8,152,cloak_subset_ladydeath,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,"the same contents, between its neighbours"
+0x002336F8,0x0026DA40,4,load_obj_tex_count,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,9 of 9 uses in 3 functions
+0x002336FC,0x0026DA44,4,g_IsFirstCharacterModel,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,1 of 1 uses in 1 function
+0x002B6E18,0x0026DA48,8,Camera_Sequence_Addrs,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,6 of 6 uses in 3 functions
+0x002B6E24,0x0026DA50,4,gBodge_Magneto_f,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,2 of 2 uses in 2 functions
+0x002B6E20,0x0026DAA8,2,load_camera_info,XMen3/SOURCE/Gamecode/Gameload.cpp,likely,2 of 2 uses in 1 function
+0x00346DB8,0x0026DAB0,1280,load_obj_model_info,XMen3/SOURCE/Gamecode/Gameload.cpp,likely,1 of 1 uses in 1 function
+0x002B6E28,0x0026DFB0,4,load_obj_model_count,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,5 of 5 uses in 2 functions
+0x003472B8,0x0026DFB8,384,load_obj_effects_info,XMen3/SOURCE/Gamecode/Gameload.cpp,likely,1 of 1 uses in 1 function
+0x002B6E2C,0x0026E138,4,load_obj_effects_count,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,5 of 5 uses in 2 functions
+0x00347438,0x0026E140,2624,load_front_sprite_info,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,2 of 2 uses in 2 functions
+0x002B6E30,0x0026EB80,4,load_front_sprite_count,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,9 of 9 uses in 3 functions
+0x00233700,0x0026EB88,72,vram_init_list,XMen3/SOURCE/Gamecode/GameMem.cpp,sure,2 of 2 uses in 1 function
+0x00233748,0x0026EBD0,4,control_version,XMen3/SOURCE/Gamecode/Gamepsx.cpp,likely,contents and place
+0x002B6C44,0x0026EBD4,4,joy_block,XMen3/SOURCE/Gamecode/Gamepsx.cpp,sure,5 of 5 uses in 5 functions
+0x002B6E48,0x0026EBE0,4,node_array_p,XMen3/SOURCE/Gamecode/Gamepsx.cpp,likely,2 of 2 uses in 1 function
+0x00233750,0x0026EBE8,40,in_game_text,XMen3/SOURCE/Gamecode/Gametext.cpp,likely,1 of 1 uses in 1 function
+0x00233778,0x0026EC18,88,g_sPracOptionsTextIdx,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,2 of 2 uses in 1 function
+0x002337D0,0x0026EC70,16,g_sInGameMenuInfo,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,27 of 27 uses in 35 functions
+0x002337E0,0x0026EC80,160,g_sPauseMenu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x00233880,0x0026ED20,160,g_sPause2Menu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x00233920,0x0026EDC0,160,g_sPractice2Menu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x002339C0,0x0026EE60,160,g_sConfirmMenu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x00233A60,0x0026EF00,160,g_sMoveLstMenu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x00233B00,0x0026EFA0,160,g_sCcfgMenu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x00233BA0,0x0026F040,160,g_sTestingMenu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x00233C40,0x0026F0E0,160,g_sContinueMenu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x00233CE0,0x0026F180,160,g_sRematchMenu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x00233EC0,0x0026F360,28,p_RootMenuTbl,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,"the same contents, between its neighbours"
+0x00233EE0,0x0026F380,92,p_InGameMenuTbl,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,2 of 2 uses in 1 function
+0x00233FA8,0x0026F448,36,g_Arena_Unlock,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,2 of 2 uses in 1 function
+0x00233FD0,0x0026F470,28,g_eaRandomArenaTbl,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,5 of 5 uses in 1 function
+0x00234054,0x0026F48C,4,iFrameCount,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,6 of 6 uses in 1 function
+0x00234058,0x0026F490,100,g_ArcadeWinningFMV,XMen3/SOURCE/Gamecode/ingame_menu.cpp,likely,1 of 1 uses in 1 function
+0x00347EC8,0x0026F4F8,24,g_iaPracInfoIndex,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,7 of 7 uses in 3 functions
+0x00347EE0,0x0026F510,24,g_iaPracInfoMaxOptions,XMen3/SOURCE/Gamecode/ingame_menu.cpp,likely,2 of 2 uses in 1 function
+0x002B6E54,0x0026F528,4,p_sCurrMenu,XMen3/SOURCE/Gamecode/ingame_menu.cpp,sure,3 of 3 uses in 1 function
+0x00234120,0x0026F530,4,g_iInGameSprites,XMen3/SOURCE/Gamecode/InGame_Sprites.cpp,sure,3 of 3 uses in 2 functions
+0x00234128,0x0026F538,8,inGameTexInfo,XMen3/SOURCE/Gamecode/InGame_Sprites.cpp,likely,1 of 1 uses in 1 function
+0x00234138,0x0026F540,240,inGame_Ccfg_Spr_Lst,XMen3/SOURCE/Gamecode/InGame_Sprites.cpp,sure,"the same contents, between its neighbours"
+0x00347F30,0x0026F630,40,InGameSprites,XMen3/SOURCE/Gamecode/InGame_Sprites.cpp,sure,3 of 3 uses in 2 functions
+0x00234228,0x0026F660,208,ingame_text,XMen3/SOURCE/Gamecode/ingame_text.cpp,sure,2 of 3 uses in 1 function
+0x00234328,0x0026F730,672,InGame_Text,XMen3/SOURCE/Gamecode/ingame_text.cpp,sure,29 of 29 uses in 17 functions
+0x00234618,0x0026F9D0,12,cpNo_Controller_Msg,XMen3/SOURCE/Gamecode/ingame_text.cpp,sure,1 of 1 uses in 1 function
+0x00234628,0x0026F9E0,12,cpMiss_Controller0_Msg,XMen3/SOURCE/Gamecode/ingame_text.cpp,sure,1 of 1 uses in 1 function
+0x00234638,0x0026F9F0,12,cpMiss_Controller1_Msg,XMen3/SOURCE/Gamecode/ingame_text.cpp,sure,1 of 1 uses in 1 function
+0x002346B0,0x0026FA00,4,intro_f,XMen3/SOURCE/Gamecode/INTRO.cpp,sure,21 of 23 uses in 19 functions
+0x002346B4,0x0026FA04,4,intro_ending_f,XMen3/SOURCE/Gamecode/INTRO.cpp,sure,8 of 8 uses in 3 functions
+0x002346C8,0x0026FA18,36,g_Cam_Ref_Lookup,XMen3/SOURCE/Gamecode/INTRO.cpp,likely,1 of 2 uses in 1 function
+0x002B6E74,0x0026FA60,4,door_open_effect_channel_1,XMen3/SOURCE/Gamecode/INTRO.cpp,likely,1 of 1 uses in 1 function
+0x002B6E78,0x0026FA64,4,door_open_effect_channel_2,XMen3/SOURCE/Gamecode/INTRO.cpp,likely,1 of 1 uses in 1 function
+0x002B6E7C,0x0026FA68,4,door_slide_effect_channel_1,XMen3/SOURCE/Gamecode/INTRO.cpp,likely,1 of 1 uses in 1 function
+0x002B6E80,0x0026FA6C,4,door_slide_effect_channel_2,XMen3/SOURCE/Gamecode/INTRO.cpp,likely,1 of 1 uses in 1 function
+0x002F6710,0x0026FA70,164,joypad_data,XMen3/SOURCE/Gamecode/JoyPad.cpp,sure,26 of 33 uses in 19 functions
+0x002346F0,0x0026FB18,32,preset_joypads,XMen3/SOURCE/Gamecode/joypadShared.cpp,likely,1 of 2 uses in 1 function
+0x00234730,0x0026FB38,32,custom_joypads,XMen3/SOURCE/Gamecode/joypadShared.cpp,sure,8 of 8 uses in 6 functions
+0x00234750,0x0026FB60,63,gCharTable,XMen3/SOURCE/Gamecode/joypadShared.cpp,sure,"the same contents, between its neighbours"
+0x00234790,0x0026FBA0,68,gPadInputDialog,XMen3/SOURCE/Gamecode/joypadShared.cpp,sure,12 of 12 uses in 25 functions
+0x00347F68,0x0026FBE8,28,g_sJoypadInfo,XMen3/SOURCE/Gamecode/joypadShared.cpp,sure,13 of 13 uses in 20 functions
+0x002347D8,0x0026FC10,4,G_Pal_Flag,XMen3/SOURCE/Gamecode/Main.cpp,sure,10 of 13 uses in 11 functions
+0x002347DC,0x0026FC14,4,arcade_continued_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 1 function
+0x002347E0,0x0026FC18,4,loop,XMen3/SOURCE/Gamecode/Main.cpp,sure,32 of 32 uses in 23 functions
+0x002347E4,0x0026FC1C,4,g_game_frame_count,XMen3/SOURCE/Gamecode/Main.cpp,sure,26 of 26 uses in 11 functions
+0x002347E8,0x0026FC24,4,sfx_test_repeat,XMen3/SOURCE/Gamecode/Main.cpp,likely,contents and place
+0x002347EC,0x0026FC28,4,sfx_test_snd,XMen3/SOURCE/Gamecode/Main.cpp,likely,contents and place
+0x002347F0,0x0026FC2C,4,second_game_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,31 of 33 uses in 3 functions
+0x002347F8,0x0026FC30,16,arena_music,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x00234808,0x0026FC40,4,iDelayed_Controller_Check,XMen3/SOURCE/Gamecode/Main.cpp,sure,4 of 4 uses in 1 function
+0x0032FC78,0x0026FC48,1008,Node_Types,XMen3/SOURCE/Gamecode/Main.cpp,sure,19 of 20 uses in 7 functions
+0x002B6E4C,0x0027003C,4,character_node_base_p,XMen3/SOURCE/Gamecode/Main.cpp,sure,4 of 4 uses in 2 functions
+0x002FFD38,0x00270040,48,nav_anim_lookup,XMen3/SOURCE/Gamecode/Main.cpp,sure,18 of 19 uses in 4 functions
+0x0032A0B8,0x00270070,512,Spheres,XMen3/SOURCE/Gamecode/Main.cpp,sure,34 of 34 uses in 20 functions
+0x002B6C70,0x00270270,4,Exit_Set,XMen3/SOURCE/Gamecode/Main.cpp,sure,18 of 18 uses in 10 functions
+0x0032D450,0x00270278,8296,default_reaction,XMen3/SOURCE/Gamecode/Main.cpp,sure,14 of 14 uses in 15 functions
+0x002E95E0,0x002722E0,53040,G_Objects,XMen3/SOURCE/Gamecode/Main.cpp,sure,402 of 453 uses in 219 functions
+0x00347F88,0x0027F210,98000,GS_Objects,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x0032B7F0,0x002970E0,1120,G_Lights,XMen3/SOURCE/Gamecode/Main.cpp,sure,22 of 22 uses in 5 functions
+0x0032B020,0x00297540,2000,arena_subs_hidden_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,6 of 6 uses in 6 functions
+0x0032BC50,0x00297D10,2000,arena_subs_transparency,XMen3/SOURCE/Gamecode/Main.cpp,sure,13 of 13 uses in 10 functions
+0x0032D130,0x002984E0,800,character_adjust,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6D0C,0x00298948,4,Menu_Flag,XMen3/SOURCE/Gamecode/Main.cpp,sure,10 of 10 uses in 7 functions
+0x002FFF98,0x00298950,14820,event_pointers,XMen3/SOURCE/Gamecode/Main.cpp,sure,70 of 71 uses in 10 functions
+0x002B6C4C,0x0029C334,4,display_character_animations_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,14 of 15 uses in 8 functions
+0x002B6EF4,0x0029C338,4,show_anim_movehips_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 2 functions
+0x002B6D74,0x0029C340,4,Killer,XMen3/SOURCE/Gamecode/Main.cpp,sure,6 of 6 uses in 4 functions
+0x002B6EFC,0x0029C344,4,Victim,XMen3/SOURCE/Gamecode/Main.cpp,sure,2 of 2 uses in 2 functions
+0x002B6D48,0x0029C348,4,Victim_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6C2C,0x0029C34C,4,Kill_Time_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,6 of 6 uses in 6 functions
+0x002B6DD0,0x0029C354,4,Hide_Panel_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 3 functions
+0x002B6C54,0x0029C35C,4,Camera_Shake,XMen3/SOURCE/Gamecode/Main.cpp,sure,6 of 6 uses in 6 functions
+0x002B6D04,0x0029C360,4,Camera_Shake_x,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 1 function
+0x002B6D00,0x0029C364,4,Camera_Shake_z,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 1 function
+0x002B6F24,0x0029C3A8,4,super_combo_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x00330068,0x0029C3B0,1568,tfoot,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x0032F678,0x0029C9D0,1568,otfoot,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 3 functions
+0x002B6D70,0x0029CFF4,4,killer_pause_count,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6D78,0x0029CFF8,4,victims_pause_count,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6C24,0x0029D008,4,joy_crouch,XMen3/SOURCE/Gamecode/Main.cpp,sure,8 of 8 uses in 6 functions
+0x002B6C3C,0x0029D00C,4,joy_jump,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 3 functions
+0x002B6C28,0x0029D010,4,joy_toggle,XMen3/SOURCE/Gamecode/Main.cpp,sure,11 of 11 uses in 6 functions
+0x0032F4B8,0x0029D018,392,attack_part,XMen3/SOURCE/Gamecode/Main.cpp,sure,7 of 8 uses in 6 functions
+0x002B6D2C,0x0029D1A0,4,g_hit_part,XMen3/SOURCE/Gamecode/Main.cpp,sure,5 of 5 uses in 4 functions
+0x0032CA70,0x0029D1A8,1728,Jump_Info,XMen3/SOURCE/Gamecode/Main.cpp,sure,15 of 15 uses in 4 functions
+0x002B6D98,0x0029D898,4,milestone_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6D9C,0x0029D89C,4,high_res,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6DA0,0x0029D8A0,4,milestone_kill_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6DD8,0x0029D8A4,4,dta_header_mismatch_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6EC0,0x0029D904,4,frame_skip,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 2 functions
+0x002B6D80,0x0029D90C,4,temp,XMen3/SOURCE/Gamecode/Main.cpp,sure,4 of 4 uses in 2 functions
+0x002FBFD8,0x0029D918,392,tsobject,XMen3/SOURCE/Gamecode/Main.cpp,sure,46 of 47 uses in 27 functions
+0x002FFE18,0x0029DAA0,392,sub_object,XMen3/SOURCE/Gamecode/Main.cpp,sure,21 of 21 uses in 12 functions
+0x0032C8F0,0x0029DC28,392,sub_object2,XMen3/SOURCE/Gamecode/Main.cpp,sure,7 of 7 uses in 5 functions
+0x002F8538,0x0029DDB0,14820,anim_p_info,XMen3/SOURCE/Gamecode/Main.cpp,sure,118 of 122 uses in 52 functions
+0x002B6DA4,0x002A17F0,4,no_kill_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 2 functions
+0x002B6DD4,0x002A17F4,4,start_ai_on_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002FFB40,0x002A17F8,400,combo_store,XMen3/SOURCE/Gamecode/Main.cpp,sure,8 of 8 uses in 6 functions
+0x002B6DB8,0x002A1988,4,no_intro_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,7 of 8 uses in 7 functions
+0x002B6C64,0x002A198C,4,iNo_Map_Camera_Intro_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,5 of 5 uses in 4 functions
+0x002F67B0,0x002A1998,7560,moves_to_anims,XMen3/SOURCE/Gamecode/Main.cpp,sure,25 of 25 uses in 20 functions
+0x002B6DA8,0x002A3720,4,fast_to_kills_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,2 of 4 uses in 2 functions
+0x002B6EB8,0x002A3724,4,g_Danger_Transition_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,2 of 2 uses in 2 functions
+0x002B7D78,0x002A3728,4,frameNum,XMen3/SOURCE/Gamecode/Main.cpp,likely,4 of 8 uses in 1 function
+0x002B6D60,0x002A3734,4,Practice_Move_Num,XMen3/SOURCE/Gamecode/Main.cpp,sure,5 of 5 uses in 3 functions
+0x002B6D64,0x002A373C,4,G_Dont_Face,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6D50,0x002A3740,4,G_Practice_No_Play_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,8 of 8 uses in 5 functions
+0x002B6D7C,0x002A3748,4,G_ai_hold_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6D6C,0x002A374C,4,bad_button,XMen3/SOURCE/Gamecode/Main.cpp,likely,2 of 2 uses in 1 function
+0x002B6D58,0x002A3750,4,bad_button_index,XMen3/SOURCE/Gamecode/Main.cpp,sure,7 of 7 uses in 3 functions
+0x002B6D68,0x002A3754,4,bad_button_count,XMen3/SOURCE/Gamecode/Main.cpp,likely,2 of 2 uses in 1 function
+0x002B6C50,0x002A3758,1,hide_trigger_sound_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,4 of 4 uses in 1 function
+0x002B6EC8,0x002A375C,4,font_loaded_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6D5C,0x002A3760,4,button_store_ind,XMen3/SOURCE/Gamecode/Main.cpp,sure,5 of 5 uses in 3 functions
+0x00330668,0x002A3768,70,button_store,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 1 function
+0x002B6D54,0x002A37B0,4,button_store_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,6 of 6 uses in 3 functions
+0x002B6C20,0x002A37B4,1,do_kill_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,5 of 5 uses in 5 functions
+0x002B6FF4,0x002A37C0,4,display_arena_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 3 functions
+0x002B6EBC,0x002A37CC,4,G_Block_Once_count,XMen3/SOURCE/Gamecode/Main.cpp,sure,5 of 5 uses in 3 functions
+0x002B6EC4,0x002A37D4,4,G_Skip_Frame,XMen3/SOURCE/Gamecode/Main.cpp,likely,2 of 2 uses in 1 function
+0x002B6DBC,0x002A37D8,4,G_fast_to_matrix_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,2 of 2 uses in 2 functions
+0x002B6D90,0x002A37DC,4,gEvadeTimer,XMen3/SOURCE/Gamecode/Main.cpp,sure,2 of 2 uses in 2 functions
+0x002B6DCC,0x002A37E0,4,fast_to_final_kill_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,2 of 2 uses in 2 functions
+0x002B6C30,0x002A37E4,4,Living_Players,XMen3/SOURCE/Gamecode/Main.cpp,sure,2 of 2 uses in 2 functions
+0x002B6C40,0x002A37E8,4,get_up_count,XMen3/SOURCE/Gamecode/Main.cpp,likely,2 of 2 uses in 1 function
+0x002B6D94,0x002A37F8,4,nosky_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6DAC,0x002A37FC,4,test_attack_delay_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6E10,0x002A3800,4,frontend_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,5 of 5 uses in 4 functions
+0x002B7014,0x002A3808,4,bootstrap_demo_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,2 of 2 uses in 1 function
+0x002B7018,0x002A380C,4,bootstrap_mode,XMen3/SOURCE/Gamecode/Main.cpp,likely,2 of 2 uses in 1 function
+0x002B701C,0x002A3810,4,bootstrap_timeout,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 1 function
+0x002B6DB0,0x002A382C,4,no_hit_sprite,XMen3/SOURCE/Gamecode/Main.cpp,sure,2 of 2 uses in 2 functions
+0x002B6DB4,0x002A3830,4,iInfinite_Counters_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6C38,0x002A3838,4,FAST_FALL_TRANSITION_HEIGHT,XMen3/SOURCE/Gamecode/Main.cpp,sure,6 of 6 uses in 4 functions
+0x002B6EE0,0x002A383C,4,gDisplayMove,XMen3/SOURCE/Gamecode/Main.cpp,sure,6 of 6 uses in 3 functions
+0x002B6ECC,0x002A3840,4,gMC_Checked_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 3 functions
+0x002B6DC0,0x002A3844,4,show_padd_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6DC4,0x002A3848,4,gShowSuperNumbers_f,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6DC8,0x002A384C,4,gInfiniteSupers_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,4 of 4 uses in 3 functions
+0x002B704C,0x002A385C,4,g_collision_range,XMen3/SOURCE/Gamecode/Main.cpp,sure,10 of 10 uses in 2 functions
+0x002B6D28,0x002A3860,4,g_collision_y_range,XMen3/SOURCE/Gamecode/Main.cpp,sure,15 of 15 uses in 5 functions
+0x002B7050,0x002A3864,4,g_collision_z_range,XMen3/SOURCE/Gamecode/Main.cpp,sure,8 of 8 uses in 2 functions
+0x002B6D30,0x002A3868,4,g_collision_dist_range,XMen3/SOURCE/Gamecode/Main.cpp,sure,15 of 15 uses in 3 functions
+0x002B6EA4,0x002A3870,4,gCurrentRound,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 3 uses in 2 functions
+0x002B7058,0x002A3874,4,gSkipOutro_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,4 of 4 uses in 5 functions
+0x002B6ED0,0x002A3880,4,Play_FMV,XMen3/SOURCE/Gamecode/Main.cpp,sure,3 of 4 uses in 2 functions
+0x002B6C94,0x002A3890,4,G_No_Anim_Names_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,4 of 4 uses in 3 functions
+0x002B6EA0,0x002A38B0,4,input_disabled,XMen3/SOURCE/Gamecode/Main.cpp,sure,11 of 11 uses in 8 functions
+0x002B6E60,0x002A38C0,8,gPracticeInfo,XMen3/SOURCE/Gamecode/Main.cpp,sure,8 of 8 uses in 14 functions
+0x0035F688,0x002A38C8,40,New_GS_Objects,XMen3/SOURCE/Gamecode/Main.cpp,sure,5 of 5 uses in 7 functions
+0x002B6ED8,0x002A38F0,8,gWins,XMen3/SOURCE/Gamecode/Main.cpp,likely,2 of 3 uses in 2 functions
+0x002B6C10,0x002A38F8,4,G_Match_Number,XMen3/SOURCE/Gamecode/Main.cpp,sure,36 of 36 uses in 16 functions
+0x0035F6B0,0x002A3900,40,survival_info,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6C98,0x002A3928,4,Background_Number,XMen3/SOURCE/Gamecode/Main.cpp,sure,55 of 55 uses in 43 functions
+0x002B6C5C,0x002A392C,4,Background_Sub_Number,XMen3/SOURCE/Gamecode/Main.cpp,sure,53 of 54 uses in 36 functions
+0x002B6DE0,0x002A3930,4,skip_frame_f,XMen3/SOURCE/Gamecode/Main.cpp,sure,4 of 4 uses in 3 functions
+0x002B6D4C,0x002A3934,4,g_Do_Ceiling_Collision,XMen3/SOURCE/Gamecode/Main.cpp,likely,1 of 1 uses in 1 function
+0x002B6E68,0x002A3938,4,GAME_FPS,XMen3/SOURCE/Gamecode/Main.cpp,sure,2 of 2 uses in 2 functions
+0x00234820,0x002A3950,4,game_paused_f,XMen3/SOURCE/Gamecode/main_not.cpp,likely,1 of 1 uses in 1 function
+0x00234824,0x002A3954,4,g_anim_request_f,XMen3/SOURCE/Gamecode/main_not.cpp,sure,8 of 8 uses in 3 functions
+0x00234828,0x002A3958,16,hard_high_hit_list,XMen3/SOURCE/Gamecode/main_not.cpp,sure,1 of 1 uses in 1 function
+0x00234838,0x002A3968,16,hard_mid_hit_list,XMen3/SOURCE/Gamecode/main_not.cpp,sure,1 of 1 uses in 1 function
+0x00234848,0x002A3978,16,high_hit_list,XMen3/SOURCE/Gamecode/main_not.cpp,sure,1 of 1 uses in 1 function
+0x00234858,0x002A3988,16,mid_hit_list,XMen3/SOURCE/Gamecode/main_not.cpp,sure,1 of 1 uses in 1 function
+0x00234868,0x002A3998,16,low_hit_list,XMen3/SOURCE/Gamecode/main_not.cpp,sure,1 of 1 uses in 1 function
+0x00234878,0x002A39A8,16,hard_crouch_hit_list,XMen3/SOURCE/Gamecode/main_not.cpp,sure,1 of 1 uses in 1 function
+0x00234888,0x002A39B8,16,high_crouch_hit_list,XMen3/SOURCE/Gamecode/main_not.cpp,sure,1 of 1 uses in 1 function
+0x00234898,0x002A39C8,16,low_crouch_hit_list,XMen3/SOURCE/Gamecode/main_not.cpp,sure,1 of 1 uses in 1 function
+0x002348A8,0x002A39D8,4,left_dir_adjust,XMen3/SOURCE/Gamecode/main_not.cpp,sure,2 of 2 uses in 2 functions
+0x002348B0,0x002A39E0,4,right_dir_adjust,XMen3/SOURCE/Gamecode/main_not.cpp,sure,4 of 4 uses in 2 functions
+0x002348B8,0x002A39E8,2000,reaction_anim_convert,XMen3/SOURCE/Gamecode/main_not.cpp,likely,1 of 1 uses in 1 function
+0x00235088,0x002A41B8,132,g_pStun_Types,XMen3/SOURCE/Gamecode/main_not.cpp,sure,4 of 4 uses in 1 function
+0x002351C0,0x002A42A8,48,damage_scaling,XMen3/SOURCE/Gamecode/main_not.cpp,sure,"the same contents, between its neighbours"
+0x00235200,0x002A42D8,16,pBase_End_Reaction,XMen3/SOURCE/Gamecode/main_not.cpp,likely,1 of 1 uses in 1 function
+0x00235218,0x002A42E8,120,survival_order,XMen3/SOURCE/Gamecode/main_not.cpp,sure,2 of 2 uses in 1 function
+0x002B707C,0x002A4380,4,practice_player,XMen3/SOURCE/Gamecode/main_not.cpp,sure,3 of 4 uses in 1 function
+0x002B6C08,0x002A4384,4,human_player,XMen3/SOURCE/Gamecode/main_not.cpp,sure,44 of 44 uses in 21 functions
+0x002B6C04,0x002A4388,4,dummy_player,XMen3/SOURCE/Gamecode/main_not.cpp,sure,42 of 43 uses in 22 functions
+0x002B7080,0x002A43C0,4,practice_opponent,XMen3/SOURCE/Gamecode/main_not.cpp,likely,1 of 1 uses in 1 function
+0x002B6D20,0x002A43D0,8,hit_power,XMen3/SOURCE/Gamecode/main_not.cpp,likely,2 of 3 uses in 2 functions
+0x002B6D18,0x002A43D8,8,hit_total,XMen3/SOURCE/Gamecode/main_not.cpp,sure,6 of 8 uses in 5 functions
+0x0038F030,0x002A43E8,1024,rtable,XMen3/SOURCE/Gamecode/main_not.cpp,likely,2 of 2 uses in 1 function
+0x002352A8,0x002A47E8,2616,sound_names,XMen3/SOURCE/Gamecode/Menu.cpp,sure,6 of 6 uses in 2 functions
+0x00235D9C,0x002A5224,4,sub_exited_f,XMen3/SOURCE/Gamecode/Menu.cpp,sure,14 of 14 uses in 10 functions
+0x00235DA0,0x002A5228,16,control_list,XMen3/SOURCE/Gamecode/Menu.cpp,sure,14 of 15 uses in 6 functions
+0x00235DB4,0x002A523C,4,show_events_menu_f,XMen3/SOURCE/Gamecode/Menu.cpp,sure,4 of 4 uses in 2 functions
+0x00235DB8,0x002A5240,480,personality_strings,XMen3/SOURCE/Gamecode/Menu.cpp,sure,1 of 1 uses in 1 function
+0x00235F98,0x002A5420,320,body_strings,XMen3/SOURCE/Gamecode/Menu.cpp,sure,4 of 4 uses in 1 function
+0x002360D8,0x002A5560,60,resName,XMen3/SOURCE/Gamecode/Menu.cpp,sure,1 of 1 uses in 1 function
+0x00236118,0x002A55A0,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,28 of 28 uses in 1 function
+0x00236120,0x002A55A8,16,walk_dir_strings,XMen3/SOURCE/Gamecode/Menu.cpp,sure,2 of 2 uses in 1 function
+0x00236130,0x002A55B8,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,9 of 9 uses in 1 function
+0x00236134,0x002A55BC,4,ind_character,XMen3/SOURCE/Gamecode/Menu.cpp,sure,8 of 8 uses in 1 function
+0x00236138,0x002A55C0,4,ind_dir,XMen3/SOURCE/Gamecode/Menu.cpp,sure,8 of 8 uses in 1 function
+0x0023613C,0x002A55C4,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,24 of 24 uses in 1 function
+0x00236140,0x002A55C8,4,ind_character,XMen3/SOURCE/Gamecode/Menu.cpp,sure,8 of 8 uses in 1 function
+0x00236148,0x002A55D0,16,Test_State_Strings,XMen3/SOURCE/Gamecode/Menu.cpp,sure,1 of 1 uses in 1 function
+0x00236158,0x002A55E0,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,20 of 20 uses in 1 function
+0x0023615C,0x002A55E4,4,ind_character,XMen3/SOURCE/Gamecode/Menu.cpp,sure,22 of 22 uses in 1 function
+0x00236160,0x002A55E8,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,12 of 12 uses in 1 function
+0x00236164,0x002A55EC,4,effect,XMen3/SOURCE/Gamecode/Menu.cpp,sure,14 of 14 uses in 1 function
+0x00236168,0x002A55F0,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,11 of 11 uses in 1 function
+0x00236170,0x002A55F8,12,Nav_Strings,XMen3/SOURCE/Gamecode/Menu.cpp,sure,1 of 1 uses in 1 function
+0x00236180,0x002A5608,12,Block_Strings,XMen3/SOURCE/Gamecode/Menu.cpp,sure,1 of 1 uses in 1 function
+0x00236190,0x002A5618,16,Info_Strings,XMen3/SOURCE/Gamecode/Menu.cpp,sure,1 of 1 uses in 1 function
+0x002361A0,0x002A5628,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,25 of 25 uses in 1 function
+0x002361A8,0x002A5630,84,flag_menu_text,XMen3/SOURCE/Gamecode/Menu.cpp,sure,1 of 1 uses in 1 function
+0x00236200,0x002A5688,84,flag_menu_type,XMen3/SOURCE/Gamecode/Menu.cpp,sure,3 of 3 uses in 1 function
+0x00236254,0x002A56DC,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,14 of 14 uses in 1 function
+0x00236258,0x002A56E0,16,res,XMen3/SOURCE/Gamecode/Menu.cpp,sure,2 of 2 uses in 1 function
+0x00236268,0x002A56F0,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,36 of 36 uses in 1 function
+0x00236270,0x002A56F8,16,Camera_Strings,XMen3/SOURCE/Gamecode/Menu.cpp,sure,"the same contents, between its neighbours"
+0x00236280,0x002A5708,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,16 of 16 uses in 1 function
+0x00236288,0x002A5710,860,event_strings,XMen3/SOURCE/Gamecode/Menu.cpp,sure,1 of 1 uses in 1 function
+0x00236620,0x002A5A70,186,move_chrs,XMen3/SOURCE/Gamecode/Menu.cpp,sure,1 of 1 uses in 1 function
+0x002366DC,0x002A5B2C,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,17 of 17 uses in 1 function
+0x002366E0,0x002A5B30,4,index,XMen3/SOURCE/Gamecode/Menu.cpp,sure,16 of 16 uses in 1 function
+0x002B7090,0x002A5B34,4,step_frame,XMen3/SOURCE/Gamecode/Menu.cpp,sure,18 of 18 uses in 2 functions
+0x002B7094,0x002A5B3C,4,Anim_tween_flip,XMen3/SOURCE/Gamecode/Menu.cpp,sure,4 of 4 uses in 2 functions
+0x002B7098,0x002A5B40,4,Anim_tween_lock,XMen3/SOURCE/Gamecode/Menu.cpp,sure,10 of 10 uses in 2 functions
+0x00361910,0x002A5B48,60,stringBuffer,XMen3/SOURCE/Gamecode/Menu.cpp,sure,343 of 343 uses in 14 functions
+0x002B70A0,0x002A5B84,4,gTest_cloth_char,XMen3/SOURCE/Gamecode/Menu.cpp,likely,2 of 2 uses in 1 function
+0x002B709C,0x002A5B88,4,gTest_cloth_type,XMen3/SOURCE/Gamecode/Menu.cpp,likely,2 of 2 uses in 1 function
+0x00361960,0x002A5B90,40,g_AnimArray,XMen3/SOURCE/Gamecode/meshanimate.cpp,sure,2 of 2 uses in 2 functions
+0x002B70A8,0x002A5BB8,4,g_nLastTick,XMen3/SOURCE/Gamecode/meshanimate.cpp,sure,3 of 3 uses in 2 functions
+0x002B70AC,0x002A5BBC,4,g_fFrameTime,XMen3/SOURCE/Gamecode/meshanimate.cpp,sure,3 of 3 uses in 2 functions
+0x002366E8,0x002A5BC8,124,CyclopsMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236768,0x002A5C48,124,WolverineMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x002367E8,0x002A5CC8,124,GambitMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236868,0x002A5D48,124,StormMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x002368E8,0x002A5DC8,124,BeastMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236968,0x002A5E48,124,PhoenixMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x002369E8,0x002A5EC8,124,ToadMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236A68,0x002A5F48,124,MystiquMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236AE8,0x002A5FC8,124,SabretoMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236B68,0x002A6048,124,MagnetoMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236BE8,0x002A60C8,124,NightcrMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236C68,0x002A6148,124,RogueMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236CE8,0x002A61C8,124,ForgeMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236D68,0x002A6248,124,JuggernMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236DE8,0x002A62C8,124,PsylockMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236E68,0x002A6348,124,HavokMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236EE8,0x002A63C8,124,LadyDeaMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236F68,0x002A6448,124,BPsylocMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00236FE8,0x002A64C8,124,BishopMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00237068,0x002A6548,124,DarkphoMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x002370E8,0x002A65C8,124,SentinaMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00237168,0x002A6648,124,SentinbMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x002371E8,0x002A66C8,124,BastionMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x00237268,0x002A6748,124,BlobMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,likely,contents and place
+0x002372E8,0x002A67C8,124,PyroMoveLst,XMen3/SOURCE/Gamecode/movelst.cpp,sure,"the same contents, between its neighbours"
+0x00237368,0x002A6848,300,g_sMoveLstInfo,XMen3/SOURCE/Gamecode/movelst.cpp,sure,1 of 1 uses in 1 function
+0x00237498,0x002A6978,4,g_nPartIterator,XMen3/SOURCE/Gamecode/newcharacter.cpp,sure,4 of 4 uses in 2 functions
+0x002374A0,0x002A6980,1288,interaction_parameter_list,XMen3/SOURCE/Gamecode/Obj_Proc.cpp,sure,"the same contents, between its neighbours"
+0x002379A8,0x002A6E88,296,spline_parameter_list,XMen3/SOURCE/Gamecode/Obj_Proc.cpp,sure,1 of 1 uses in 1 function
+0x00237AD0,0x002A6FB0,4,gTestLineOfSight,XMen3/SOURCE/Gamecode/Obj_Proc.cpp,likely,contents and place
+0x002B70B8,0x002A6FB8,8,object_process_list,XMen3/SOURCE/Gamecode/Obj_Proc.cpp,sure,7 of 8 uses in 2 functions
+0x00237AD8,0x002A6FC8,8,in_game_combo_flag,XMen3/SOURCE/Gamecode/Opponent.cpp,likely,1 of 1 uses in 1 function
+0x00237C20,0x002A6FD0,376,g_Panel_Pos,XMen3/SOURCE/Gamecode/Panel.cpp,sure,74 of 74 uses in 26 functions
+0x00237D98,0x002A7148,16,g_Panel_Slide,XMen3/SOURCE/Gamecode/Panel.cpp,sure,4 of 4 uses in 3 functions
+0x00237DA8,0x002A7158,4,GameTimer_Pause_f,XMen3/SOURCE/Gamecode/Panel.cpp,sure,6 of 6 uses in 6 functions
+0x00237DB0,0x002A7160,40,g_PN_Sprite_Lookup,XMen3/SOURCE/Gamecode/Panel.cpp,sure,4 of 4 uses in 2 functions
+0x00237DD8,0x002A7188,16,panel_texture_list,XMen3/SOURCE/Gamecode/Panel.cpp,sure,4 of 4 uses in 3 functions
+0x00237DE8,0x002A7200,36,PM_Rgb,XMen3/SOURCE/Gamecode/Panel.cpp,sure,8 of 8 uses in 4 functions
+0x00237E40,0x002A7228,324,panel_sprites,XMen3/SOURCE/Gamecode/Panel.cpp,sure,2 of 2 uses in 2 functions
+0x00237F88,0x002A7370,52,g_CD_Values,XMen3/SOURCE/Gamecode/Panel.cpp,sure,4 of 4 uses in 5 functions
+0x00237FC0,0x002A73A8,168,g_Bishop_Display,XMen3/SOURCE/Gamecode/Panel.cpp,sure,6 of 6 uses in 2 functions
+0x00238068,0x002A7450,4,temp,XMen3/SOURCE/Gamecode/Panel.cpp,sure,5 of 5 uses in 1 function
+0x002380A0,0x002A7458,28,g_Flash,XMen3/SOURCE/Gamecode/Panel.cpp,sure,7 of 7 uses in 3 functions
+0x0032A8A0,0x002A7478,308,gPanel,XMen3/SOURCE/Gamecode/Panel.cpp,sure,20 of 20 uses in 9 functions
+0x002FFD10,0x002A75B0,40,gXMeter,XMen3/SOURCE/Gamecode/Panel.cpp,sure,5 of 5 uses in 3 functions
+0x002FFCD0,0x002A75D8,60,gSuperBar,XMen3/SOURCE/Gamecode/Panel.cpp,sure,12 of 12 uses in 8 functions
+0x002B70C0,0x002A7618,2,super_4_active,XMen3/SOURCE/Gamecode/Panel.cpp,sure,4 of 4 uses in 3 functions
+0x002B70C8,0x002A761C,4,g_Sprite_Flash_Loop,XMen3/SOURCE/Gamecode/Panel.cpp,likely,2 of 2 uses in 1 function
+0x0032F658,0x002A7620,32,gComboCounter,XMen3/SOURCE/Gamecode/Panel.cpp,sure,7 of 7 uses in 6 functions
+0x00361B10,0x002A7640,16,gEnergyMeter,XMen3/SOURCE/Gamecode/Panel.cpp,sure,3 of 3 uses in 3 functions
+0x00361CB8,0x002A7650,224,g_Sprite_Flash,XMen3/SOURCE/Gamecode/Panel.cpp,sure,2 of 2 uses in 2 functions
+0x00361C88,0x002A7730,48,g_Panel_Numbers,XMen3/SOURCE/Gamecode/Panel.cpp,sure,7 of 7 uses in 5 functions
+0x00361B48,0x002A7760,320,g_Sup_Num,XMen3/SOURCE/Gamecode/Panel.cpp,sure,11 of 11 uses in 6 functions
+0x00361B20,0x002A78A0,40,g_SL_Sprite,XMen3/SOURCE/Gamecode/Panel.cpp,sure,6 of 6 uses in 4 functions
+0x002F6594,0x002A78D4,4,gSuperBarArrowYPos,XMen3/SOURCE/Gamecode/panel2.cpp,likely,1 of 1 uses in 1 function
+0x002B70D0,0x002A78E8,4,load_panel_texture_info,XMen3/SOURCE/Gamecode/PanelLoad.cpp,likely,2 of 2 uses in 1 function
+0x002F65B0,0x002A78F0,496,params2,XMen3/SOURCE/Gamecode/params.cpp,sure,66 of 76 uses in 114 functions
+0x002380C0,0x002A7B90,52,g_iPhysicPartList,XMen3/SOURCE/Gamecode/Physics.cpp,sure,1 of 1 uses in 1 function
+0x002380F8,0x002A7BC8,208,g_PhysicParticleInfo,XMen3/SOURCE/Gamecode/Physics.cpp,sure,2 of 2 uses in 1 function
+0x002381C8,0x002A7C98,240,g_PhysicSoundInfo,XMen3/SOURCE/Gamecode/Physics.cpp,sure,3 of 3 uses in 1 function
+0x002382B8,0x002A7D88,12,g_fCollisionAngleVel,XMen3/SOURCE/Gamecode/Physics.cpp,sure,2 of 2 uses in 1 function
+0x002382C8,0x002A7D98,12,g_fCollisionAngleStart,XMen3/SOURCE/Gamecode/Physics.cpp,likely,2 of 2 uses in 1 function
+0x002382D4,0x002A7DA4,4,g_fCollisionBounce,XMen3/SOURCE/Gamecode/Physics.cpp,sure,1 of 1 uses in 1 function
+0x002382D8,0x002A7DA8,4,g_fCollisionAngleReduction,XMen3/SOURCE/Gamecode/Physics.cpp,sure,3 of 3 uses in 1 function
+0x002382DC,0x002A7DAC,4,g_fCollisionReverseAngleReduction,XMen3/SOURCE/Gamecode/Physics.cpp,sure,4 of 4 uses in 1 function
+0x002382E0,0x002A7DB0,4,g_debugPhysicSubID,XMen3/SOURCE/Gamecode/Physics.cpp,likely,contents and place
+0x002382E8,0x002A7DB8,16,g_Physics_Menu_Info,XMen3/SOURCE/Gamecode/Physics.cpp,sure,18 of 18 uses in 9 functions
+0x00238300,0x002A7DD0,4,g_fCharCamOffset,XMen3/SOURCE/Gamecode/Physics.cpp,sure,1 of 1 uses in 1 function
+0x00238308,0x002A7DD8,32,g_iXPosEdgeList,XMen3/SOURCE/Gamecode/Physics.cpp,sure,1 of 1 uses in 1 function
+0x00238328,0x002A7DF8,32,g_iXNegEdgeList,XMen3/SOURCE/Gamecode/Physics.cpp,sure,1 of 1 uses in 1 function
+0x002B6C0C,0x002A7E18,4,gpGamePhysic,XMen3/SOURCE/Gamecode/Physics.cpp,sure,35 of 35 uses in 20 functions
+0x002B70D4,0x002A7E20,4,g_pPMHeap,XMen3/SOURCE/Gamecode/PhysicsModel.cpp,sure,3 of 3 uses in 1 function
+0x002B70D8,0x002A7E24,4,g_pPMInActive,XMen3/SOURCE/Gamecode/PhysicsModel.cpp,sure,6 of 6 uses in 3 functions
+0x002B70B4,0x002A7E28,4,g_pPMActive,XMen3/SOURCE/Gamecode/PhysicsModel.cpp,sure,6 of 6 uses in 5 functions
+0x002B70DC,0x002A7E2C,4,g_iPMActiveCount,XMen3/SOURCE/Gamecode/PhysicsModel.cpp,sure,5 of 5 uses in 3 functions
+0x002F65F0,0x002A7E34,4,practice_info,XMen3/SOURCE/Gamecode/Practice.cpp,likely,1 of 1 uses in 1 function
+0x00238350,0x002A7E40,512,g_Kd,XMen3/SOURCE/Gamecode/Practice.cpp,sure,3 of 3 uses in 2 functions
+0x00238550,0x002A8128,2,gShoutTime,XMen3/SOURCE/Gamecode/Practice.cpp,sure,8 of 8 uses in 1 function
+0x00238558,0x002A8130,80,gShoutSeq1,XMen3/SOURCE/Gamecode/Practice.cpp,sure,3 of 3 uses in 1 function
+0x002385A8,0x002A8180,80,gShoutSeq2,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002385F8,0x002A81D0,80,gShoutSeq3,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238648,0x002A8220,80,gShoutSeq4,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238698,0x002A8270,80,gShoutSeq5,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002386E8,0x002A82C0,8,gShout1,XMen3/SOURCE/Gamecode/Practice.cpp,sure,3 of 3 uses in 1 function
+0x002386F0,0x002A82C8,47,gShout12,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238720,0x002A82F8,7,gShout13,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238728,0x002A8300,44,gShout2,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238758,0x002A8330,52,gShout22,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238790,0x002A8368,50,gShout23,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002387C8,0x002A83A0,31,gShout24,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002387E8,0x002A83C0,16,gShout25,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002387F8,0x002A83D0,46,gShout3,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238828,0x002A8400,7,gShout4,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238830,0x002A8408,30,gShout42,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238850,0x002A8428,35,gShout43,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x00238878,0x002A8450,42,gShout44,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002388A8,0x002A8480,32,gShout45,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002388C8,0x002A84A0,14,gShout46,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002388D8,0x002A84B0,6,gShout47,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002388E0,0x002A84B8,32,gShout5,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 1 function
+0x002B70E2,0x002A8588,2,gShoutOut_f,XMen3/SOURCE/Gamecode/Practice.cpp,sure,3 of 3 uses in 1 function
+0x002B70E0,0x002A858A,2,gShoutCurrButton,XMen3/SOURCE/Gamecode/Practice.cpp,sure,12 of 12 uses in 3 functions
+0x00361D98,0x002A8590,80,gShoutBuffer,XMen3/SOURCE/Gamecode/Practice.cpp,sure,6 of 6 uses in 3 functions
+0x002B70E4,0x002A85E0,2,gShoutSeqMatch,XMen3/SOURCE/Gamecode/Practice.cpp,sure,2 of 2 uses in 2 functions
+0x00238900,0x002A85F0,1580,g_PM_Lookup,XMen3/SOURCE/Gamecode/present.cpp,sure,6 of 6 uses in 3 functions
+0x00238F30,0x002A8C20,400,g_Char_Pres_Lookup,XMen3/SOURCE/Gamecode/present.cpp,sure,3 of 3 uses in 3 functions
+0x002390C0,0x002A8DB0,79248,g_Con,XMen3/SOURCE/Gamecode/present.cpp,sure,58 of 64 uses in 41 functions
+0x0024C650,0x002BC340,452,g_WS_Move,XMen3/SOURCE/Gamecode/present.cpp,sure,10 of 10 uses in 12 functions
+0x0024C814,0x002BC504,4,iFrame_f,XMen3/SOURCE/Gamecode/present.cpp,likely,2 of 2 uses in 1 function
+0x0024C818,0x002BC508,4,iOffset_Confirm_y,XMen3/SOURCE/Gamecode/present.cpp,sure,2 of 2 uses in 1 function
+0x0024C81C,0x002BC50C,4,iOffset_Heading_y,XMen3/SOURCE/Gamecode/present.cpp,sure,2 of 2 uses in 1 function
+0x00361DE8,0x002BC510,340,g_Word_Slide,XMen3/SOURCE/Gamecode/present.cpp,sure,14 of 14 uses in 5 functions
+0x0024C840,0x002BC670,4,gNumOfRounds,XMen3/SOURCE/Gamecode/rounds.cpp,sure,13 of 13 uses in 7 functions
+0x0024C844,0x002BC674,4,gTimer,XMen3/SOURCE/Gamecode/rounds.cpp,sure,15 of 15 uses in 8 functions
+0x0024C848,0x002BC678,20,gRoundEnd,XMen3/SOURCE/Gamecode/rounds.cpp,sure,17 of 20 uses in 17 functions
+0x002B70E8,0x002BC69C,4,Will_Exit,XMen3/SOURCE/Gamecode/rounds.cpp,sure,10 of 10 uses in 4 functions
+0x0024C880,0x002BC6B8,432,citadel_sound_list,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,likely,1 of 1 uses in 1 function
+0x0024CA30,0x002BC868,1152,danger_sound_list,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,likely,1 of 1 uses in 1 function
+0x0024CEB0,0x002BCCE8,2448,egypt_sound_list,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,likely,1 of 1 uses in 1 function
+0x0024D840,0x002BD678,240,manhattan_sound_list,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,likely,1 of 1 uses in 1 function
+0x0024D930,0x002BD768,1344,morlock_sound_list,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,likely,1 of 1 uses in 1 function
+0x0024DE70,0x002BDCA8,528,savage_sound_list,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,likely,1 of 1 uses in 1 function
+0x0024E080,0x002BDEB8,1872,space_sound_list,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,likely,1 of 1 uses in 1 function
+0x0024E7D0,0x002BE608,192,xmansion_sound_list,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,likely,1 of 1 uses in 1 function
+0x0024E950,0x002BE6C8,4,Sound_Sub_Number,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,sure,4 of 4 uses in 4 functions
+0x0024E958,0x002BE6D0,228,g_sCtrlConfig,XMen3/SOURCE/Gamecode/sharedGlobal.cpp,sure,66 of 66 uses in 44 functions
+0x0024EA40,0x002BE7B8,44,g_sAudioSettingInfo,XMen3/SOURCE/Gamecode/sharedGlobal.cpp,sure,6 of 8 uses in 10 functions
+0x0024EA80,0x002BE860,4,block_sound_info,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EA84,0x002BE870,4,sound,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EA88,0x002BE874,4,volume,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EA8C,0x002BE878,4,pitch,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EA90,0x002BE87C,4,sound,XMen3/SOURCE/Gamecode/Sound.cpp,likely,2 of 2 uses in 1 function
+0x0024EA94,0x002BE880,4,volume,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EA98,0x002BE884,4,pitch,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EA9C,0x002BE888,4,sound,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EAA0,0x002BE88C,4,volume,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EAA4,0x002BE890,4,pitch,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EAA8,0x002BE894,4,sound,XMen3/SOURCE/Gamecode/Sound.cpp,likely,2 of 2 uses in 1 function
+0x0024EAAC,0x002BE898,4,volume,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x0024EAB0,0x002BE89C,4,pitch,XMen3/SOURCE/Gamecode/Sound.cpp,sure,2 of 2 uses in 1 function
+0x002B6E98,0x002BE8A0,4,effect_channel_1,XMen3/SOURCE/Gamecode/Sound.cpp,sure,9 of 9 uses in 5 functions
+0x002B6E9C,0x002BE8A4,4,effect_channel_2,XMen3/SOURCE/Gamecode/Sound.cpp,sure,9 of 9 uses in 5 functions
+0x0024EAB8,0x002BE8A8,4,g_iCurrentPedVert,XMen3/SOURCE/Gamecode/Splines.cpp,sure,3 of 3 uses in 3 functions
+0x0024EABC,0x002BE8AC,4,fMod_Rot,XMen3/SOURCE/Gamecode/Splines.cpp,sure,1 of 1 uses in 1 function
+0x0024EAC0,0x002BE8B0,4,g_fPedestrianSpeed,XMen3/SOURCE/Gamecode/Splines.cpp,likely,contents and place
+0x002B6DFC,0x002BE8BC,4,g_iSplineTempData,XMen3/SOURCE/Gamecode/Splines.cpp,sure,4 of 4 uses in 3 functions
+0x002B7110,0x002BE8C0,4,gTest_spline_avoid_corners,XMen3/SOURCE/Gamecode/Splines.cpp,likely,1 of 1 uses in 1 function
+0x0024EAD8,0x002BE8D0,4,g_LoadBgTexture,XMen3/SOURCE/Gamecode/spritesUtil.cpp,sure,3 of 3 uses in 2 functions
+0x0024EAE0,0x002BE8D8,1032,texture_info,XMen3/SOURCE/Gamecode/spritesUtil.cpp,likely,3 of 4 uses in 1 function
+0x0024EBA0,0x002BECE0,4,MAX_TEX_FILES,XMen3/SOURCE/Gamecode/spritesUtil.cpp,likely,1 of 1 uses in 1 function
+0x0024EF50,0x002BECE4,4,gpCurrObj,XMen3/SOURCE/Gamecode/spritesUtil.cpp,sure,7 of 7 uses in 2 functions
+0x0024EF54,0x002BECE8,4,g_nTotalSprites,XMen3/SOURCE/Gamecode/spritesUtil.cpp,sure,6 of 6 uses in 4 functions
+0x0024EF58,0x002BECF0,84,sub_texture_UVs,XMen3/SOURCE/Gamecode/spritesUtil.cpp,sure,3 of 3 uses in 1 function
+0x0024EFB0,0x002BF468,36,g_eaFeSprites,XMen3/SOURCE/Gamecode/spritesUtil.cpp,sure,3 of 3 uses in 1 function
+0x00362398,0x002BF490,400,feSprites,XMen3/SOURCE/Gamecode/spritesUtil.cpp,sure,20 of 20 uses in 17 functions
+0x00361F90,0x002BF620,904,textureNum,XMen3/SOURCE/Gamecode/spritesUtil.cpp,sure,9 of 10 uses in 5 functions
+0x0024EFF0,0x002BF9B0,192,G_Flags2,XMen3/SOURCE/Gamecode/STUBS.cpp,sure,27 of 34 uses in 41 functions
+0x0024F0B8,0x002BFA70,40,SV_Game_Over,XMen3/SOURCE/Gamecode/survival.cpp,sure,2 of 2 uses in 1 function
+0x0024F0E0,0x002BFA98,16,Enable_Arena,XMen3/SOURCE/Gamecode/survival.cpp,likely,1 of 1 uses in 1 function
+0x00362558,0x002BFAA8,108,SV_Opp_List,XMen3/SOURCE/Gamecode/survival.cpp,sure,6 of 6 uses in 3 functions
+0x00362528,0x002BFB18,48,SV_Arena_List,XMen3/SOURCE/Gamecode/survival.cpp,sure,8 of 8 uses in 3 functions
+0x00303980,0x002BFB48,122592,g_TR_Trail,XMen3/SOURCE/Gamecode/trails_game.cpp,sure,8 of 9 uses in 5 functions
+0x002B7118,0x002DDA28,4,g_Last_Frames_Camera_f,XMen3/SOURCE/Gamecode/trails_game.cpp,likely,1 of 1 uses in 1 function
+0x0024F0F0,0x002DDA30,4,G_Transition_f,XMen3/SOURCE/Gamecode/Transition.cpp,sure,14 of 16 uses in 15 functions
+0x00379BF8,0x002DDA38,87584,game_transition_list,XMen3/SOURCE/Gamecode/Transition.cpp,likely,1 of 1 uses in 1 function
+0x0026ABB8,0x002F3058,16,transition_list,XMen3/SOURCE/Gamecode/Transition.cpp,sure,5 of 5 uses in 2 functions
+0x0026ABC0,0x002F3068,9,background_transition_start,XMen3/SOURCE/Gamecode/Transition.cpp,sure,1 of 1 uses in 1 function
+0x0026ABD0,0x002F3078,9,background_transition_end,XMen3/SOURCE/Gamecode/Transition.cpp,sure,1 of 1 uses in 1 function
+0x0026ABDC,0x002F3084,4,g_last_transition,XMen3/SOURCE/Gamecode/Transition.cpp,sure,3 of 3 uses in 2 functions
+0x0026ABE0,0x002F3088,4,lift_ypos,XMen3/SOURCE/Gamecode/Transition.cpp,sure,4 of 4 uses in 2 functions
+0x0026ABE4,0x002F308C,4,lift_offset,XMen3/SOURCE/Gamecode/Transition.cpp,likely,2 of 2 uses in 1 function
+0x0026ABE8,0x002F3090,4,lift_control_ypos,XMen3/SOURCE/Gamecode/Transition.cpp,sure,4 of 4 uses in 2 functions
+0x0026ABEC,0x002F3094,4,lift_control_offset,XMen3/SOURCE/Gamecode/Transition.cpp,likely,2 of 2 uses in 1 function
+0x0026ABF0,0x002F3098,4,orig_sort,XMen3/SOURCE/Gamecode/Transition.cpp,likely,1 of 1 uses in 1 function
+0x0026AC00,0x002F30A0,144,g_Dan_Tran,XMen3/SOURCE/Gamecode/Transition.cpp,sure,26 of 26 uses in 7 functions
+0x002B7130,0x002F3130,4,G_Transition_Number,XMen3/SOURCE/Gamecode/Transition.cpp,sure,2 of 2 uses in 2 functions
+0x002B6D08,0x002F3134,4,G_Transition_ptr,XMen3/SOURCE/Gamecode/Transition.cpp,sure,4 of 4 uses in 3 functions
+0x00361AF0,0x002F3138,32,transition_spline_list,XMen3/SOURCE/Gamecode/Transition.cpp,sure,3 of 3 uses in 4 functions
+0x002B711C,0x002F3158,4,trans_obj_x,XMen3/SOURCE/Gamecode/Transition.cpp,sure,2 of 2 uses in 2 functions
+0x002B7120,0x002F315C,4,trans_obj_y,XMen3/SOURCE/Gamecode/Transition.cpp,sure,3 of 3 uses in 2 functions
+0x002B7128,0x002F3160,4,trans_obj_z,XMen3/SOURCE/Gamecode/Transition.cpp,sure,2 of 2 uses in 2 functions
+0x002B7124,0x002F3164,4,trans_obj_yr,XMen3/SOURCE/Gamecode/Transition.cpp,sure,2 of 2 uses in 2 functions
+0x002B712C,0x002F3168,4,g_last_transition_time,XMen3/SOURCE/Gamecode/Transition.cpp,likely,2 of 2 uses in 1 function
+0x002B7134,0x002F3174,4,node_array_store,XMen3/SOURCE/Gamecode/Tweak.cpp,sure,3 of 3 uses in 2 functions
+0x003625C8,0x002F3178,144,event_start_pointers,XMen3/SOURCE/Gamecode/Tweak.cpp,sure,4 of 5 uses in 4 functions
+0x00362658,0x002F3208,144,event_end_pointers,XMen3/SOURCE/Gamecode/Tweak.cpp,sure,4 of 4 uses in 3 functions
+0x002B7138,0x002F32A8,4,last_loaded_event_ptr,XMen3/SOURCE/Gamecode/Tweak.cpp,sure,2 of 2 uses in 2 functions
+0x003626E8,0x002F32B0,16,tweak_info_list,XMen3/SOURCE/Gamecode/Tweak.cpp,sure,2 of 2 uses in 2 functions
+0x0026AC90,0x002F32C0,4,gParticleBodge,XMen3/SOURCE/Gamecode/VarLink.cpp,sure,3 of 3 uses in 2 functions
+0x0026AC94,0x002F32C4,4,gpVarLink,XMen3/SOURCE/Gamecode/VarLink.cpp,sure,10 of 10 uses in 7 functions
+0x0026AC9C,0x002F32C8,4,g_egypt_hole_f,XMen3/SOURCE/Gamecode/wall.cpp,sure,4 of 4 uses in 3 functions
+0x0026ACA0,0x002F32CC,4,g_xmansion_court_f,XMen3/SOURCE/Gamecode/wall.cpp,sure,6 of 6 uses in 3 functions
+0x002B714C,0x002F32D0,4,WallIntersectionX,XMen3/SOURCE/Gamecode/wall.cpp,sure,3 of 3 uses in 2 functions
+0x002B7148,0x002F32D4,4,WallIntersectionZ,XMen3/SOURCE/Gamecode/wall.cpp,likely,2 of 2 uses in 1 function
+0x00361A08,0x002F32D8,48,G_Arena_Collision,XMen3/SOURCE/Gamecode/wall.cpp,sure,6 of 6 uses in 2 functions
+0x0026ACA8,0x002F3308,4,widescreen_f,XMen3/SOURCE/Gamecode/WideScrn.cpp,sure,2 of 2 uses in 2 functions
+0x002B6C68,0x002F3310,8,widescreen_list,XMen3/SOURCE/Gamecode/WideScrn.cpp,sure,12 of 12 uses in 12 functions
+0x002B6EA8,0x002F3318,4,BORDER_HEIGHT,XMen3/SOURCE/Gamecode/WideScrn.cpp,likely,5 of 7 uses in 3 functions
+0x002B7150,0x002F331C,4,border_pos_top,XMen3/SOURCE/Gamecode/WideScrn.cpp,sure,3 of 4 uses in 3 functions
+0x002B7154,0x002F3320,4,border_pos_bottom,XMen3/SOURCE/Gamecode/WideScrn.cpp,sure,3 of 4 uses in 3 functions
+0x00362710,0x002F3330,122880,model_info,Paradox/Anim/pxAnimate.cpp,sure,13 of 16 uses in 14 functions
+0x0032AD88,0x00311330,20,Initialized_Info,Paradox/Anim/pxAnimate.cpp,sure,13 of 13 uses in 8 functions
+0x002B6C34,0x00311344,4,Global_Half_Frame,Paradox/Anim/pxAnimate.cpp,sure,10 of 10 uses in 7 functions
+0x0026ACB0,0x00311360,4,gTest_ang_limit,Paradox/ClothHair/BonedAnim.cpp,likely,contents and place
+0x002B7178,0x00311364,4,cloak_vert_widest,Paradox/ClothHair/BonedAnim.cpp,sure,7 of 7 uses in 4 functions
+0x002B717C,0x00311368,4,cloak_vert_highest_y,Paradox/ClothHair/BonedAnim.cpp,sure,4 of 4 uses in 4 functions
+0x002B7180,0x0031136C,4,cloak_vert_lowest_y,Paradox/ClothHair/BonedAnim.cpp,sure,7 of 7 uses in 4 functions
+0x002B7170,0x00311378,8,gCloakLoad,Paradox/ClothHair/BonedAnim.cpp,sure,36 of 37 uses in 6 functions
+0x002B7164,0x00311380,4,gCloth_rand_wind,Paradox/ClothHair/BonedAnim.cpp,likely,1 of 1 uses in 1 function
+0x0038EA28,0x00311610,16,gDeflectors_p,Paradox/ClothHair/BonedAnim.cpp,sure,2 of 2 uses in 2 functions
+0x00361950,0x00311620,16,gCloth_Params,Paradox/ClothHair/BonedAnim.cpp,sure,3 of 3 uses in 2 functions
+0x002B7160,0x00311640,4,gNum_collision_checks,Paradox/ClothHair/BonedAnim.cpp,likely,1 of 1 uses in 1 function
+0x0038EA40,0x00311650,480,cloak_bones,Paradox/ClothHair/BonedAnim.cpp,likely,1 of 1 uses in 1 function
+0x002B7190,0x00311840,4,array_count,Paradox/Array_Manager.cpp,sure,5 of 5 uses in 2 functions
+0x002B718C,0x00311844,4,protected_array_count,Paradox/Array_Manager.cpp,sure,3 of 3 uses in 3 functions
+0x0038EFB0,0x00311848,128,array_list,Paradox/Array_Manager.cpp,sure,4 of 4 uses in 3 functions
+0x0026ACC8,0x003118C8,4,org_size,Paradox/Async_Manager.cpp,likely,1 of 1 uses in 1 function
+0x003306B0,0x003118D0,4840,async_info,Paradox/Async_Manager.cpp,sure,9 of 9 uses in 11 functions
+0x0026ACCC,0x00312BB8,4,pChunk,Tools/ParadoxME/PME_Source/MEFile.cpp,sure,5 of 5 uses in 1 function
+0x0026ACD0,0x00312BBC,4,iCurrentChunkID,Tools/ParadoxME/PME_Source/MEFile.cpp,sure,3 of 3 uses in 1 function
+0x0026ACD8,0x00312C28,100,block_granularity,Paradox/Memory_Manager.cpp,likely,2 of 2 uses in 1 function
+0x0026AD24,0x00312C8C,4,gCurrentAllocType,Paradox/Memory_Manager.cpp,sure,48 of 49 uses in 33 functions
+0x0026AD28,0x00312C90,4,gMemoryErrorIgnore_f,Paradox/Memory_Manager.cpp,sure,4 of 4 uses in 2 functions
+0x0026AD30,0x00312C98,4,bPxAssertion,Paradox/Debug/PxDebug.cpp,sure,118 of 118 uses in 59 functions
+0x0026AD34,0x00312C9C,4,G_Message_Level,Paradox/PxErrors.cpp,sure,8 of 8 uses in 7 functions
+0x0026AD40,0x00312CA0,152,g_iVarListStructureSizes,Paradox/VariableLink.cpp,sure,2 of 2 uses in 1 function
+0x0026ADE0,0x00312D40,192,g_pfBeam,PS2/Renderer/Effects/beamdraw.cpp,sure,11 of 11 uses in 2 functions
+0x0026AEA0,0x00312E00,96,g_pfBeamUV,PS2/Renderer/Effects/beamdraw.cpp,sure,4 of 4 uses in 2 functions
+0x0038F430,0x00312E60,96,g_pfBeamWork,PS2/Renderer/Effects/beamdraw.cpp,sure,2 of 2 uses in 2 functions
+0x0026AF00,0x00312EC0,4,pMesh,PS2/Renderer/Effects/meshdraw.cpp,sure,9 of 9 uses in 1 function
+0x003915C0,0x00312EC8,176,g_MeFile,PS2/Renderer/Effects/meshdraw.cpp,sure,12 of 12 uses in 2 functions
+0x0038FDC0,0x00312FD0,1536,g_VertexBuffer,PS2/Renderer/Effects/meshdraw.cpp,sure,3 of 3 uses in 1 function
+0x00390FC0,0x003135D0,1536,g_NormalBuffer,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x003903C0,0x00313BD0,1536,g_ColorBuffer,PS2/Renderer/Effects/meshdraw.cpp,sure,3 of 3 uses in 1 function
+0x003909C0,0x003141D0,1536,g_STBuffer,PS2/Renderer/Effects/meshdraw.cpp,sure,3 of 3 uses in 1 function
+0x0038FD10,0x003147E0,64,MmatLocalWorld,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x0038FD50,0x00314820,64,MmatLocalScreen,PS2/Renderer/Effects/meshdraw.cpp,sure,5 of 5 uses in 1 function
+0x0038FCD0,0x00314860,64,MmatRot,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x0038FD90,0x003148B0,48,warp_info,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002B71B0,0x003148E0,4,g_RAMeshNum,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x0026AF10,0x003148F0,4,g_minx,PS2/Renderer/Effects/particlesystem.cpp,likely,contents and place
+0x0026AF14,0x003148F4,4,g_maxx,PS2/Renderer/Effects/particlesystem.cpp,likely,contents and place
+0x0026AF18,0x003148F8,4,g_miny,PS2/Renderer/Effects/particlesystem.cpp,likely,contents and place
+0x0026AF1C,0x003148FC,4,g_maxy,PS2/Renderer/Effects/particlesystem.cpp,likely,contents and place
+0x0026AF20,0x00314900,4,g_bigminx,PS2/Renderer/Effects/particlesystem.cpp,sure,6 of 6 uses in 6 functions
+0x0026AF24,0x00314904,4,g_bigmaxx,PS2/Renderer/Effects/particlesystem.cpp,sure,6 of 6 uses in 6 functions
+0x0026AF28,0x00314908,4,g_bigminy,PS2/Renderer/Effects/particlesystem.cpp,sure,6 of 6 uses in 6 functions
+0x0026AF2C,0x0031490C,4,g_bigmaxy,PS2/Renderer/Effects/particlesystem.cpp,sure,6 of 6 uses in 6 functions
+0x0026AF30,0x00314910,64,g_pfQuad,PS2/Renderer/Effects/particlesystem.cpp,sure,7 of 7 uses in 3 functions
+0x0026AF70,0x00314950,64,g_pfScratchQuad,PS2/Renderer/Effects/particlesystem.cpp,sure,2 of 2 uses in 1 function
+0x0026AFB0,0x00314990,64,g_pfSpark,PS2/Renderer/Effects/particlesystem.cpp,sure,2 of 2 uses in 2 functions
+0x0026AFF0,0x003149D0,64,g_pfRain,PS2/Renderer/Effects/particlesystem.cpp,sure,"the same contents, between its neighbours"
+0x0026B030,0x00314A10,256,g_pfQuadUV,PS2/Renderer/Effects/particlesystem.cpp,sure,4 of 4 uses in 4 functions
+0x0026B130,0x00314B10,128,g_pfSpriteUV,PS2/Renderer/Effects/particlesystem.cpp,sure,3 of 3 uses in 1 function
+0x0026B1B0,0x00314B90,64,g_pfTempUV,PS2/Renderer/Effects/particlesystem.cpp,sure,10 of 10 uses in 3 functions
+0x0026B1F0,0x00314BD0,16,g_pfGravity,PS2/Renderer/Effects/particlesystem.cpp,sure,3 of 3 uses in 1 function
+0x0026B200,0x00314BE0,16,g_pfWind,PS2/Renderer/Effects/particlesystem.cpp,sure,2 of 2 uses in 1 function
+0x0026B210,0x00314BF0,4,gTest_partciles_on,PS2/Renderer/Effects/particlesystem.cpp,sure,1 of 1 uses in 1 function
+0x003916C0,0x00314C10,1024,g_pfQuadUVRotated,PS2/Renderer/Effects/particlesystem.cpp,sure,2 of 2 uses in 2 functions
+0x00391AC0,0x00315050,44,cycles,PS2/Renderer/Effects/particlesystem.cpp,sure,4 of 4 uses in 1 function
+0x0026B220,0x00315080,4,STATIC_SORT_PANEL,PS2/Renderer/Effects/Sprite.cpp,likely,1 of 1 uses in 1 function
+0x002B71D8,0x00315088,4,spriteFrame,PS2/Renderer/Effects/Sprite.cpp,sure,4 of 4 uses in 3 functions
+0x002B71E8,0x00315090,8,g_pTR_Trail,PS2/Renderer/Effects/trails.cpp,sure,2 of 2 uses in 2 functions
+0x00393490,0x003150B0,6400,g_Trail_VertexBuffer,PS2/Renderer/Effects/trails.cpp,likely,2 of 2 uses in 1 function
+0x00391B90,0x003169B0,6400,g_Trail_ColorBuffer,PS2/Renderer/Effects/trails.cpp,likely,2 of 2 uses in 1 function
+0x00394D90,0x003182B0,6400,g_Trail_STBuffer,PS2/Renderer/Effects/trails.cpp,likely,2 of 2 uses in 1 function
+0x002B71E0,0x00319BB0,8,g_bTrails_Init_f,PS2/Renderer/Effects/trails.cpp,sure,2 of 2 uses in 2 functions
+0x0026B228,0x00319BC0,32,swizzle_lut,PS2/Renderer/Texture/TextureManager.cpp,sure,3 of 3 uses in 3 functions
+0x002B71F0,0x00319BE0,4,g_nTim2SizeHack,PS2/Renderer/Texture/TextureManager.cpp,likely,2 of 2 uses in 1 function
+0x002B71F4,0x00319BE4,4,G_MIP_f,PS2/Renderer/Texture/TextureManager.cpp,sure,4 of 4 uses in 3 functions
+0x003966A0,0x00319BF0,1600,GifBase,PS2/Renderer/Texture/TextureManager.cpp,sure,3 of 3 uses in 2 functions
+0x00396CE0,0x0031A230,32,vif1_pkt,PS2/Renderer/Texture/TextureManager.cpp,sure,5 of 5 uses in 4 functions
+0x0026B24C,0x0031A250,4,gTest_anti_z,PS2/Renderer/Character/framebuf.cpp,sure,12 of 12 uses in 4 functions
+0x0026B250,0x0031A254,4,gTest_anti_x,PS2/Renderer/Character/framebuf.cpp,sure,8 of 8 uses in 3 functions
+0x0026B254,0x0031A258,4,gTest_anti_y,PS2/Renderer/Character/framebuf.cpp,sure,8 of 8 uses in 3 functions
+0x002B7078,0x0031A25C,4,gClearBackgroundEachFrame,PS2/Renderer/Character/framebuf.cpp,sure,4 of 4 uses in 3 functions
+0x002B71FC,0x0031A260,4,gg_off1,PS2/Renderer/Character/framebuf.cpp,sure,3 of 3 uses in 2 functions
+0x002B7200,0x0031A264,4,gg_off2,PS2/Renderer/Character/framebuf.cpp,sure,3 of 3 uses in 2 functions
+0x0026B260,0x0031A270,16,vecOp0,PS2/Renderer/ps2_3dfont.cpp,sure,5 of 5 uses in 2 functions
+0x0026B270,0x0031A280,16,vecOp1,PS2/Renderer/ps2_3dfont.cpp,sure,5 of 5 uses in 2 functions
+0x0026B280,0x0031A290,16,vecResult,PS2/Renderer/ps2_3dfont.cpp,sure,5 of 5 uses in 2 functions
+0x00396D10,0x0031A5A0,14400,g_sFontVertices,PS2/Renderer/ps2_3dfont.cpp,sure,5 of 5 uses in 3 functions
+0x0026B4E0,0x0031DE00,4,gTest_no_half_pixel_dest,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 2 functions
+0x0026B528,0x0031DE0C,4,gScreenCapture_f,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x0026B52C,0x0031DE10,4,gPacketInvalidate,PS2/Renderer/Character/ps2render.cpp,sure,9 of 9 uses in 5 functions
+0x0026B530,0x0031DE14,4,SCREEN_WIDTH,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 2 functions
+0x0026B534,0x0031DE18,4,SCREEN_HEIGHT,PS2/Renderer/Character/ps2render.cpp,sure,4 of 4 uses in 3 functions
+0x0026B538,0x0031DE1C,4,SCREEN_Z,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026B53C,0x0031DE20,4,gBackgroundClear_R,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x0026B540,0x0031DE24,4,gBackgroundClear_G,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x0026B544,0x0031DE28,4,gBackgroundClear_B,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x0026B548,0x0031DE2C,4,gReflection_f,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 3 functions
+0x0026B54C,0x0031DE30,4,frame_cnt,PS2/Renderer/Character/ps2render.cpp,likely,2 of 2 uses in 1 function
+0x0026B550,0x0031DE40,16,zero_vector,PS2/Renderer/Character/ps2render.cpp,likely,3 of 5 uses in 1 function
+0x0039A660,0x0031DE70,16,shadow_delta,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x0026B578,0x0031DE80,4,dmaGIF,PS2/Renderer/Character/ps2render.cpp,sure,2 of 2 uses in 2 functions
+0x0026B57C,0x0031DE84,4,dmaVIF0,PS2/Renderer/Character/ps2render.cpp,sure,4 of 4 uses in 2 functions
+0x0026B580,0x0031DE88,4,dmaVIF1,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x0026B618,0x0031DF20,140,gFog,PS2/Renderer/Character/ps2render.cpp,sure,18 of 18 uses in 1 function
+0x0026B6A8,0x0031DFB0,140,gFog_Danger,PS2/Renderer/Character/ps2render.cpp,sure,"the same contents, between its neighbours"
+0x0026B738,0x0031E040,140,gFog_Savage,PS2/Renderer/Character/ps2render.cpp,sure,"the same contents, between its neighbours"
+0x0026B858,0x0031E160,192,G_Flags,PS2/Renderer/Character/ps2render.cpp,sure,23 of 25 uses in 20 functions
+0x0026B918,0x0031E220,192,G_Flags_Limits,PS2/Renderer/Character/ps2render.cpp,sure,1 of 1 uses in 1 function
+0x0026B9E0,0x0031E2F0,16,unpack_data,PS2/Renderer/Character/ps2render.cpp,sure,1 of 1 uses in 1 function
+0x0026B9F0,0x0031E300,4,oddFrame,PS2/Renderer/Character/ps2render.cpp,sure,29 of 32 uses in 15 functions
+0x0026B9F8,0x0031E308,72,gDebugPartNames,PS2/Renderer/Character/ps2render.cpp,sure,"the same contents, between its neighbours"
+0x0026BA40,0x0031E350,4,gFalloff_start,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026BA44,0x0031E354,4,gFalloff_end,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026BA48,0x0031E358,4,gShadFalloff_start,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026BA4C,0x0031E35C,4,gShadFalloff_end,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026BA50,0x0031E370,4,test_sec_limit,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026BA54,0x0031E374,4,test_block_clip,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026BA58,0x0031E378,4,g_xoff,PS2/Renderer/Character/ps2render.cpp,sure,3 of 4 uses in 1 function
+0x0026BA5C,0x0031E37C,4,g_yoff,PS2/Renderer/Character/ps2render.cpp,sure,3 of 4 uses in 1 function
+0x0026BA60,0x0031E380,4,gTest_hair_on,PS2/Renderer/Character/ps2render.cpp,sure,1 of 1 uses in 1 function
+0x0026BA64,0x0031E384,4,gTest_backlight_z,PS2/Renderer/Character/ps2render.cpp,sure,1 of 1 uses in 1 function
+0x0026BA68,0x0031E388,4,gTest_backlight_blur_dist,PS2/Renderer/Character/ps2render.cpp,sure,6 of 6 uses in 1 function
+0x0026BA6C,0x0031E38C,4,gTest_text_on,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026BA7C,0x0031E390,4,sh_offset,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026BA80,0x0031E394,4,gNearestShadow,PS2/Renderer/Character/ps2render.cpp,likely,contents and place
+0x0026BA90,0x0031E398,4,gsLoadingScreen_p,PS2/Renderer/Character/ps2render.cpp,sure,6 of 7 uses in 3 functions
+0x0026BA94,0x0031E39C,4,red,PS2/Renderer/Character/ps2render.cpp,sure,6 of 6 uses in 1 function
+0x0026BA98,0x0031E3A0,4,green,PS2/Renderer/Character/ps2render.cpp,sure,7 of 7 uses in 1 function
+0x0026BA9C,0x0031E3A4,4,blue,PS2/Renderer/Character/ps2render.cpp,sure,7 of 7 uses in 1 function
+0x0026BAA0,0x0031E3A8,4,vred,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x0026BAA4,0x0031E3AC,4,vgreen,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x0026BAA8,0x0031E3B0,4,vblue,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x0038F4C0,0x0031E3C0,896,gDblBuff,PS2/Renderer/Character/ps2render.cpp,sure,9 of 9 uses in 7 functions
+0x0038CC90,0x0031E740,64,g_matUnit,PS2/Renderer/Character/ps2render.cpp,sure,16 of 16 uses in 14 functions
+0x002B7264,0x0031E780,4,gTest_no_half_pixel_source,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x004C87E8,0x0031E788,40,gTimings,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 2 functions
+0x004C0980,0x0031E7B8,88,RenderObjectTracker,PS2/Renderer/Character/ps2render.cpp,sure,9 of 9 uses in 5 functions
+0x002B71DC,0x0031E810,4,g_pDMAGIF,PS2/Renderer/Character/ps2render.cpp,sure,14 of 14 uses in 10 functions
+0x002B71F8,0x0031E814,4,g_pDMAVIF1,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 3 functions
+0x002B6C60,0x0031E818,4,Visibility_Sub_Number,PS2/Renderer/Character/ps2render.cpp,sure,12 of 12 uses in 11 functions
+0x002B7214,0x0031E81C,4,Update_Position_Count,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 2 functions
+0x002B7210,0x0031E824,4,gPrevious_Shad_Render_flag,PS2/Renderer/Character/ps2render.cpp,likely,2 of 2 uses in 1 function
+0x002B7230,0x0031E828,4,gTestAllTextures,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x002B71CC,0x0031E838,4,g_nTex,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x004C87D0,0x0031E848,20,GS_Time,PS2/Renderer/Character/ps2render.cpp,sure,6 of 6 uses in 1 function
+0x004BF9C0,0x0031E8E0,64,lightcolour_fast_int,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x004BF980,0x0031E920,64,local2light,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x0031E9A0,0x0031E9A0,1116000,hierarchies,PS2/Renderer/Character/ps2render.cpp,likely,3 of 5 uses in 3 functions
+0x005D8FB0,0x0042F100,111600,pmds,PS2/Renderer/Character/ps2render.cpp,sure,3 of 4 uses in 3 functions
+0x005F43A0,0x0044A4F0,175200,ModelTextureInfo,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x0039A6B0,0x00475160,64,shadow_color,PS2/Renderer/Character/ps2render.cpp,sure,2 of 2 uses in 2 functions
+0x002B7234,0x004751A0,4,gShadow_Alpha,PS2/Renderer/Character/ps2render.cpp,likely,2 of 2 uses in 1 function
+0x004C0C80,0x004751B0,64,World2ShadowScreen,PS2/Renderer/Character/ps2render.cpp,sure,3 of 4 uses in 3 functions
+0x004C0C40,0x004751F0,64,World2ShadowWorld,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 2 functions
+0x004C25E0,0x00475230,64,World2ShadowClipCh,PS2/Renderer/Character/ps2render.cpp,likely,2 of 2 uses in 1 function
+0x0039A670,0x004752B0,64,local2clip,PS2/Renderer/Character/ps2render.cpp,sure,2 of 2 uses in 2 functions
+0x0038F860,0x00475370,1008,grCamera,PS2/Renderer/Character/ps2render.cpp,sure,10 of 11 uses in 18 functions
+0x002B71D0,0x00475760,4,pgDblBuff,PS2/Renderer/Character/ps2render.cpp,sure,26 of 29 uses in 10 functions
+0x0039A700,0x00475780,256,copySprite,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x002B7208,0x00475880,4,pCopySprite,PS2/Renderer/Character/ps2render.cpp,sure,20 of 22 uses in 2 functions
+0x0038F840,0x004758C0,32,vif_matrix_pkt,PS2/Renderer/Character/ps2render.cpp,sure,32 of 32 uses in 16 functions
+0x002B6D10,0x00475F20,4,gFog_p,PS2/Renderer/Character/ps2render.cpp,sure,5 of 5 uses in 2 functions
+0x0039AA00,0x00475F40,550000,vifbuf1,PS2/Renderer/Character/ps2render.cpp,sure,4 of 4 uses in 4 functions
+0x0042D1C0,0x004FC3C0,550000,vifbuf2,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 3 functions
+0x00396D00,0x00582900,12,VifPacketStatus,PS2/Renderer/Character/ps2render.cpp,sure,7 of 7 uses in 7 functions
+0x002B720C,0x0058290C,4,gTestMaxCacheUsed,PS2/Renderer/Character/ps2render.cpp,likely,2 of 2 uses in 1 function
+0x004C0AC0,0x00582910,384,gTestRenderedPolyTypes,PS2/Renderer/Character/ps2render.cpp,sure,1 of 1 uses in 2 functions
+0x004BFA00,0x00582C18,120,hier_stack,PS2/Renderer/Character/ps2render.cpp,sure,4 of 4 uses in 2 functions
+0x004C09D8,0x00583410,12,ps2light_priority,PS2/Renderer/Character/ps2render.cpp,likely,2 of 2 uses in 1 function
+0x004C2620,0x00583420,11300,sorted_sections,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x004C5248,0x00586048,11300,trans_sections,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x002B7238,0x00588C6C,4,gTransparent_sections_count,PS2/Renderer/Character/ps2render.cpp,likely,2 of 2 uses in 1 function
+0x002B7218,0x00588C80,4,gTest_Off_Sprite,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x0032A098,0x00588C90,24,gBlurEffect,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x004C0CE0,0x00588CB0,6400,awork,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x004C0CC0,0x0058A5C0,16,packetGS2,PS2/Renderer/Character/ps2render.cpp,likely,1 of 2 uses in 1 function
+0x004C0CD0,0x0058A5D0,16,MainGifTag2,PS2/Renderer/Character/ps2render.cpp,sure,6 of 6 uses in 2 functions
+0x002B726C,0x0058A630,4,LoadingScreenCallbackHID,PS2/Renderer/Character/ps2render.cpp,sure,2 of 2 uses in 2 functions
+0x002B7268,0x0058A634,4,LoadScreenUpdates,PS2/Renderer/Character/ps2render.cpp,likely,2 of 2 uses in 1 function
+0x004C84B0,0x0058A640,800,reg_save,PS2/Renderer/Character/ps2render.cpp,likely,1 of 1 uses in 1 function
+0x002B7270,0x0058A960,8,GS_signal,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x0061F310,0x0058A980,8416,gArena_Light_Defs,PS2/Renderer/Character/ps2Setup.cpp,sure,3 of 3 uses in 2 functions
+0x0038E8F0,0x0058CA60,28,gModelTypeStart,PS2/Renderer/Character/ps2Setup.cpp,sure,2 of 2 uses in 2 functions
+0x00361A38,0x0058CA80,176,dummy,PS2/Renderer/Character/ps2Setup.cpp,sure,52 of 53 uses in 19 functions
+0x0026BAB0,0x0058CB30,4,gHighlights,PS2/Renderer/Character/ps2Setup.cpp,sure,6 of 6 uses in 7 functions
+0x0026BAB4,0x0058CB34,4,gStrip_Display,PS2/Renderer/Character/ps2Setup.cpp,sure,2 of 2 uses in 2 functions
+0x0026BAB8,0x0058CB38,4,gPoly_Display,PS2/Renderer/Character/ps2Setup.cpp,sure,2 of 2 uses in 2 functions
+0x0026BABC,0x0058CB3C,4,gNotPrelit,PS2/Renderer/Character/ps2Setup.cpp,sure,2 of 2 uses in 1 function
+0x0026BAC0,0x0058CB40,4,gCont_Display,PS2/Renderer/Character/ps2Setup.cpp,sure,4 of 4 uses in 2 functions
+0x0026BAC4,0x0058CB44,4,gNumSections,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 1 uses in 1 function
+0x0026BAC8,0x0058CB48,4,gNumHierarchies,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 1 uses in 1 function
+0x0026BACC,0x0058CB4C,4,gNumberStandardModels,PS2/Renderer/Character/ps2Setup.cpp,sure,5 of 5 uses in 4 functions
+0x0026BAD0,0x0058CB50,4,gNumPmds,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 1 uses in 1 function
+0x0026BAD4,0x0058CB54,4,gNumModelTextureInfo,PS2/Renderer/Character/ps2Setup.cpp,sure,4 of 4 uses in 2 functions
+0x0026BAD8,0x0058CB58,4,model_scale,PS2/Renderer/Character/ps2Setup.cpp,sure,1 of 1 uses in 1 function
+0x0026BADC,0x0058CB5C,4,gShowStripcol,PS2/Renderer/Character/ps2Setup.cpp,sure,2 of 2 uses in 1 function
+0x0026BB00,0x0058CB60,1920,model_load_info,PS2/Renderer/Character/ps2Setup.cpp,sure,3 of 3 uses in 2 functions
+0x002B715C,0x0058D2E0,4,No_Names_Flag,PS2/Renderer/Character/ps2Setup.cpp,sure,4 of 4 uses in 4 functions
+0x00621DF0,0x0058D2E8,22608,gBackground_Sections,PS2/Renderer/Character/ps2Setup.cpp,sure,3 of 3 uses in 2 functions
+0x00627640,0x00592B38,16000,gStream,PS2/Renderer/Character/ps2Setup.cpp,sure,7 of 7 uses in 6 functions
+0x0090F8C0,0x005969B8,7300,links_to_from0,PS2/Renderer/Character/ps2Setup.cpp,sure,6 of 6 uses in 3 functions
+0x0038E8F0,0x00598640,256,gModelLoad,PS2/Renderer/Character/ps2Setup.cpp,sure,22 of 24 uses in 18 functions
+0x002B72F8,0x00598740,4,gLoadGroup,PS2/Renderer/Character/ps2Setup.cpp,sure,5 of 6 uses in 6 functions
+0x00911548,0x00598748,3600,gRenderModels,PS2/Renderer/Character/ps2Setup.cpp,sure,2 of 2 uses in 2 functions
+0x0038CCD0,0x00599558,6000,gRenderObjects,PS2/Renderer/Character/ps2Setup.cpp,sure,6 of 6 uses in 6 functions
+0x006C1560,0x0059ACD0,2350400,sections,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 2 uses in 1 function
+0x002B72FC,0x007D8A10,4,gModelDataStart,PS2/Renderer/Character/ps2Setup.cpp,sure,3 of 3 uses in 2 functions
+0x0090A330,0x007D8A30,14600,use_animation_part,PS2/Renderer/Character/ps2Setup.cpp,sure,10 of 10 uses in 4 functions
+0x002B72D4,0x007DC33C,4,gNumberBackgroundTextures,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 1 uses in 1 function
+0x002B72D8,0x007DC340,4,gStartBackgroundTextures,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 1 uses in 1 function
+0x002B72D0,0x007DC344,4,gBackgroundVRAM_start,PS2/Renderer/Character/ps2Setup.cpp,sure,3 of 3 uses in 2 functions
+0x002B72F0,0x007DC348,2,gBackgroundVRAM_max,PS2/Renderer/Character/ps2Setup.cpp,sure,4 of 4 uses in 2 functions
+0x0062B4C0,0x007DC350,614400,gStreamCode,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 3 uses in 1 function
+0x002B72DC,0x00872350,4,gStreamCode_p,PS2/Renderer/Character/ps2Setup.cpp,sure,3 of 3 uses in 3 functions
+0x002B72DC,0x00872354,4,gTest_biggest_stream_code,PS2/Renderer/Character/ps2Setup.cpp,likely,2 of 3 uses in 2 functions
+0x002B72E0,0x00872358,4,gVRAM_memory_fifo_p,PS2/Renderer/Character/ps2Setup.cpp,sure,7 of 7 uses in 3 functions
+0x002B72E4,0x0087235C,4,gTest_Alpha_Textures_size,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 2 uses in 1 function
+0x002B72E8,0x00872360,4,gTest_Alpha_Textures_num,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 1 uses in 1 function
+0x002B72F4,0x00872364,4,gTestMaxTexturesPerObject,PS2/Renderer/Character/ps2Setup.cpp,likely,2 of 2 uses in 1 function
+0x006C14C0,0x00872370,16,conv,PS2/Renderer/Character/ps2Setup.cpp,sure,20 of 20 uses in 9 functions
+0x006C1540,0x00872380,32,vif_pkt,PS2/Renderer/Character/ps2Setup.cpp,sure,22 of 25 uses in 10 functions
+0x006C1510,0x008723A0,16,MainGifTag,PS2/Renderer/Character/ps2Setup.cpp,sure,45 of 45 uses in 10 functions
+0x006C1500,0x008723B0,16,Mip_01,PS2/Renderer/Character/ps2Setup.cpp,sure,3 of 3 uses in 2 functions
+0x006C14E0,0x008723C0,16,Tex_01,PS2/Renderer/Character/ps2Setup.cpp,sure,10 of 10 uses in 9 functions
+0x006C14F0,0x008723D0,16,Tex_02,PS2/Renderer/Character/ps2Setup.cpp,sure,3 of 3 uses in 1 function
+0x006C14D0,0x008723E0,16,TexGifTag,PS2/Renderer/Character/ps2Setup.cpp,sure,12 of 12 uses in 9 functions
+0x002B7300,0x00872414,4,gLoadModelAndTexturesStartHighMemory,PS2/Renderer/Character/ps2Setup.cpp,likely,1 of 1 uses in 1 function
+0x002B7304,0x00872458,4,gNoMip_Count,PS2/Renderer/Character/ps2Setup.cpp,likely,2 of 2 uses in 1 function
+0x0026C328,0x00872480,4,Use_CD_f,PS2/FileIODrv/FileIODrv.cpp,sure,5 of 5 uses in 5 functions
+0x0026C32C,0x00872484,4,Use_HD_f,PS2/FileIODrv/FileIODrv.cpp,sure,5 of 5 uses in 4 functions
+0x0026C330,0x00872488,4,wadding_f,PS2/FileIODrv/FileIODrv.cpp,sure,2 of 2 uses in 2 functions
+0x0026C338,0x00872490,16,cd_load_info,PS2/FileIODrv/FileIODrv.cpp,sure,4 of 4 uses in 4 functions
+0x002B7348,0x008724A0,4,gFileSize,PS2/FileIODrv/FileIODrv.cpp,sure,2 of 2 uses in 2 functions
+0x002B7330,0x008724A4,4,wad_file_ptr,PS2/FileIODrv/FileIODrv.cpp,sure,2 of 2 uses in 2 functions
+0x002B7338,0x008724B0,8,wad_file_info,PS2/FileIODrv/FileIODrv.cpp,likely,1 of 1 uses in 1 function
+0x002B7328,0x008724B8,4,CDmode,PS2/FileIODrv/FileIODrv.cpp,sure,3 of 3 uses in 2 functions
+0x002B7344,0x008724C0,4,HD_file_length,PS2/FileIODrv/FileIODrv.cpp,likely,2 of 2 uses in 1 function
+0x002B734C,0x008724C4,4,gNumFilesAllocated,PS2/FileIODrv/FileIODrv.cpp,sure,4 of 4 uses in 2 functions
+0x00911F50,0x008724C8,160,gFileBases,PS2/FileIODrv/FileIODrv.cpp,sure,2 of 2 uses in 2 functions
+0x0026C360,0x00872590,4,isCountVblank,PS2/mpegmovie/disp.cpp,sure,3 of 3 uses in 3 functions
+0x0026C364,0x00872594,4,vblankCount,PS2/mpegmovie/disp.cpp,sure,3 of 3 uses in 2 functions
+0x0026C368,0x00872598,4,isFrameEnd,PS2/mpegmovie/disp.cpp,sure,3 of 3 uses in 2 functions
+0x0026C36C,0x0087259C,4,oddeven,PS2/mpegmovie/disp.cpp,likely,1 of 1 uses in 1 function
+0x0026C370,0x008725A0,4,handler_error,PS2/mpegmovie/disp.cpp,likely,2 of 2 uses in 1 function
+0x0026C374,0x008725A4,4,DISP_HEIGHT,PS2/mpegmovie/disp.cpp,sure,12 of 12 uses in 5 functions
+0x0026C378,0x008725A8,16,g_LetterBox,PS2/mpegmovie/disp.cpp,sure,"the same contents, between its neighbours"
+0x0026C390,0x008725C0,4,isWithAudio,PS2/mpegmovie/ps2Movie.cpp,sure,5 of 5 uses in 4 functions
+0x0026C398,0x008725C8,4,VERSION,PS2/mpegmovie/ps2Movie.cpp,likely,contents and place
+0x0026C39C,0x008725CC,4,count,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x00912240,0x008725D0,20,voBuf,PS2/mpegmovie/ps2Movie.cpp,sure,9 of 9 uses in 7 functions
+0x002B7350,0x008725E4,4,g_SndVol,PS2/mpegmovie/ps2Movie.cpp,sure,2 of 2 uses in 2 functions
+0x002B7380,0x008725EC,4,voBufTag,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x002B736C,0x008725F0,4,viBufTag,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x002B7364,0x008725F4,4,mpegWork,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x002B7368,0x008725F8,4,viBufData,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x002B7370,0x008725FC,4,timeStamp,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x002B7374,0x00872600,4,audioBuff,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x002B7384,0x00872604,4,defStack,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x002B738C,0x00872608,4,videoDecStack,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x002B735C,0x0087260C,4,readBuf,PS2/mpegmovie/ps2Movie.cpp,sure,5 of 5 uses in 3 functions
+0x002B7360,0x00872610,4,readBufData,PS2/mpegmovie/ps2Movie.cpp,likely,1 of 1 uses in 1 function
+0x002B7390,0x00872614,4,videoDecTh,PS2/mpegmovie/ps2Movie.cpp,sure,4 of 4 uses in 2 functions
+0x002B7388,0x00872618,4,defaultTh,PS2/mpegmovie/ps2Movie.cpp,sure,4 of 4 uses in 2 functions
+0x009123A0,0x00872620,52,infile,PS2/mpegmovie/ps2Movie.cpp,sure,3 of 3 uses in 3 functions
+0x009122E8,0x00872658,184,videoDec,PS2/mpegmovie/ps2Movie.cpp,sure,11 of 11 uses in 15 functions
+0x009123D8,0x00872710,92,audioDec,PS2/mpegmovie/ps2Movie.cpp,sure,7 of 7 uses in 6 functions
+0x002B7354,0x0087276C,4,frd,PS2/mpegmovie/ps2Movie.cpp,sure,4 of 4 uses in 3 functions
+0x002B7358,0x00872770,4,controller_val,PS2/mpegmovie/ps2Movie.cpp,sure,6 of 6 uses in 2 functions
+0x00912010,0x00872780,560,db,PS2/mpegmovie/ps2Movie.cpp,sure,4 of 4 uses in 4 functions
+0x0026C3B0,0x008729B0,16,countryGameNames,PS2/MemoryCard/Memcard.cpp,sure,4 of 4 uses in 3 functions
+0x0026C3C8,0x008729C0,16,countryGamePaths,PS2/MemoryCard/Memcard.cpp,sure,6 of 6 uses in 5 functions
+0x0026C3E0,0x008729D4,4,currCountry,PS2/MemoryCard/Memcard.cpp,sure,10 of 10 uses in 5 functions
+0x0026C3E8,0x008729D8,1864,mcSaveFile,PS2/MemoryCard/Memcard.cpp,sure,4 of 4 uses in 3 functions
+0x0026CB30,0x00873120,1,mcAccessEnabled_f,PS2/MemoryCard/Memcard.cpp,sure,4 of 4 uses in 4 functions
+0x0026CB38,0x00873124,4,process_task,PS2/MemoryCard/Memcard.cpp,sure,12 of 12 uses in 2 functions
+0x0026CB44,0x00873138,1,process_busy_f,PS2/MemoryCard/Memcard.cpp,sure,13 of 13 uses in 2 functions
+0x0026CB4C,0x0087313C,4,delayCount,PS2/MemoryCard/Memcard.cpp,sure,10 of 10 uses in 1 function
+0x0026CB50,0x00873140,4,retryCount,PS2/MemoryCard/Memcard.cpp,sure,8 of 8 uses in 1 function
+0x0026CB54,0x00873144,4,save_check_count,PS2/MemoryCard/Memcard.cpp,sure,11 of 11 uses in 1 function
+0x0026CB5C,0x0087314C,4,bMcAccess,PS2/MemoryCard/Memcard.cpp,sure,3 of 3 uses in 1 function
+0x0026CB60,0x00873150,4,iMcCreateProc,PS2/MemoryCard/Memcard.cpp,sure,11 of 11 uses in 1 function
+0x0026CB64,0x00873154,4,iMcReadStatus,PS2/MemoryCard/Memcard.cpp,sure,8 of 8 uses in 1 function
+0x0026CB68,0x00873158,4,iMcSaveStatus,PS2/MemoryCard/Memcard.cpp,sure,6 of 6 uses in 1 function
+0x0026CB6C,0x0087315C,4,bMcAccess,PS2/MemoryCard/Memcard.cpp,sure,3 of 3 uses in 1 function
+0x0026CB70,0x00873160,4,bMcAccess,PS2/MemoryCard/Memcard.cpp,sure,4 of 4 uses in 1 function
+0x0026CB74,0x00873164,4,bMcAccess,PS2/MemoryCard/Memcard.cpp,sure,4 of 4 uses in 1 function
+0x0026CB80,0x00873170,64,bgcolor,PS2/MemoryCard/Memcard.cpp,likely,1 of 1 uses in 1 function
+0x0026CBC0,0x008731B0,48,lightdir,PS2/MemoryCard/Memcard.cpp,sure,1 of 1 uses in 1 function
+0x0026CBF0,0x008731E0,48,lightcol,PS2/MemoryCard/Memcard.cpp,likely,1 of 1 uses in 1 function
+0x0026CC20,0x00873210,16,ambient,PS2/MemoryCard/Memcard.cpp,sure,1 of 1 uses in 1 function
+0x0026CC30,0x00873220,12,iconName,PS2/MemoryCard/Memcard.cpp,sure,3 of 3 uses in 1 function
+0x0026CC40,0x00873230,12,srcIconName,PS2/MemoryCard/Memcard.cpp,likely,1 of 1 uses in 1 function
+0x0026CC4C,0x0087323C,4,iSaveDefStatus,PS2/MemoryCard/Memcard.cpp,sure,16 of 16 uses in 1 function
+0x0026CC50,0x00873240,12,ascii_table,PS2/MemoryCard/Memcard.cpp,sure,2 of 2 uses in 1 function
+0x0026CC60,0x00873250,66,ascii_k_table,PS2/MemoryCard/Memcard.cpp,sure,2 of 2 uses in 1 function
+0x00912438,0x00873298,28,gMCmsg,PS2/MemoryCard/Memcard.cpp,sure,35 of 35 uses in 44 functions
+0x00912458,0x008732C0,1864,mcLoadFile,PS2/MemoryCard/Memcard.cpp,sure,3 of 3 uses in 2 functions
+0x0026CCB0,0x00873A20,4,g_pCscBuff,PS2/streamTex/StreamTex.cpp,sure,5 of 5 uses in 3 functions
+0x0026CCB4,0x00873A24,4,half,PS2/streamTex/StreamTex.cpp,sure,1 of 1 uses in 1 function
+0x0026CCB8,0x00873A28,4,tw,PS2/streamTex/StreamTex.cpp,sure,3 of 3 uses in 1 function
+0x0026CCBC,0x00873A2C,4,half,PS2/streamTex/StreamTex.cpp,sure,4 of 4 uses in 1 function
+0x0026CCC0,0x00873A30,4,th,PS2/streamTex/StreamTex.cpp,sure,3 of 3 uses in 1 function
+0x00912BB0,0x00873A38,24,g_FileInfo,PS2/streamTex/StreamTex.cpp,likely,2 of 2 uses in 1 function
+0x0026CCC8,0x00873A50,8,actuator_init,PS2/JoypadDrv/JoyPadDrv.cpp,sure,3 of 3 uses in 1 function
+0x0026CCD0,0x00873A58,6,align,PS2/JoypadDrv/JoyPadDrv.cpp,sure,2 of 2 uses in 1 function
+0x002B6EB4,0x00873A60,4,shock_override,PS2/JoypadDrv/JoyPadDrv.cpp,sure,3 of 3 uses in 3 functions
+0x002B6EB0,0x00873A64,4,active_shock,PS2/JoypadDrv/JoyPadDrv.cpp,sure,10 of 10 uses in 6 functions
+0x002B6EAC,0x00873A68,4,shock_pad,PS2/JoypadDrv/JoyPadDrv.cpp,sure,4 of 4 uses in 3 functions
+0x00912BC8,0x00873A70,16,actuator_info,PS2/JoypadDrv/JoyPadDrv.cpp,sure,5 of 5 uses in 4 functions
+0x0026CCD8,0x00873A80,4,g_pTextureManager,PS2/Main/PS2Main.cpp,sure,65 of 67 uses in 30 functions
+0x0026CCDC,0x00873A84,4,g_pSpriteMan,PS2/Main/PS2Main.cpp,sure,9 of 10 uses in 9 functions
+0x0026CCE0,0x00873A88,4,g_pParticleSystem,PS2/Main/PS2Main.cpp,sure,8 of 8 uses in 6 functions
+0x0026CCE4,0x00873A8C,4,g_pMeshManager,PS2/Main/PS2Main.cpp,sure,6 of 6 uses in 6 functions
+0x0026CCE8,0x00873A90,4,g_pBeamDraw,PS2/Main/PS2Main.cpp,sure,4 of 4 uses in 3 functions
+0x0026CCF0,0x00873A98,28,required_iop_list,PS2/Main/PS2Main.cpp,likely,1 of 1 uses in 1 function
+0x002B71AC,0x00873AB4,4,g_pPacketSpace,PS2/Main/PS2Main.cpp,sure,9 of 9 uses in 8 functions
+0x00912C00,0x00873AC0,24,spu_transfer_info,PS2/Sound/PS2Sound.cpp,sure,3 of 3 uses in 2 functions
+0x00912BD8,0x00873AD8,40,IOP_Audio_Handle,PS2/Sound/PS2Sound.cpp,likely,2 of 2 uses in 1 function
+0x00912C20,0x00873B00,1024,DataToIOP,PS2/Sound/PS2Sound.cpp,likely,1 of 1 uses in 1 function
+0x002B73A8,0x00873F00,4,soundList,PS2/Sound/PS2Sound.cpp,sure,3 of 3 uses in 3 functions
+0x00913020,0x00873F10,1024,effects_info_list,PS2/Sound/PS2Sound.cpp,sure,14 of 14 uses in 23 functions
+0x002B73A0,0x00874310,4,iop_buffer,PS2/Sound/PS2Sound.cpp,sure,2 of 2 uses in 2 functions
+0x0026CD10,0x00874320,24,g_iCharacterPartsDustList,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,1 of 1 uses in 1 function
+0x0026CD28,0x00874338,24,g_iCharacterPartsDustDelay,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,1 of 1 uses in 1 function
+0x0026CD40,0x00874350,96,ManhattanParticleInfo,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,3 of 3 uses in 1 function
+0x0026CDA0,0x008743B0,160,SavageParticleInfo,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,2 of 2 uses in 1 function
+0x0026CE40,0x00874450,240,XMansionParticleInfo,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,2 of 2 uses in 1 function
+0x0026CF30,0x00874540,80,DangerParticleInfo,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,2 of 2 uses in 1 function
+0x0026CF80,0x00874590,16,SpaceParticleInfo,XMen3/SOURCE/Gamecode/DustSystem.cpp,likely,2 of 2 uses in 1 function
+0x0026CF90,0x008745A0,240,MorlockParticleInfo,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,2 of 2 uses in 1 function
+0x0026D080,0x00874690,144,CitadelParticleInfo,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,2 of 2 uses in 1 function
+0x0026D110,0x00874720,80,EgyptParticleInfo,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,2 of 2 uses in 1 function
+0x0026D160,0x00874770,16,BarParticleInfo,XMen3/SOURCE/Gamecode/DustSystem.cpp,likely,2 of 2 uses in 1 function
+0x002B713C,0x00874780,4,gpDustSystem,XMen3/SOURCE/Gamecode/DustSystem.cpp,sure,4 of 4 uses in 3 functions
+0x0026D170,0x00874788,4,g_pGenObject,XMen3/SOURCE/Gamecode/menu_particle.cpp,sure,13 of 13 uses in 2 functions
+0x0026D174,0x0087478C,4,g_pEditGen,XMen3/SOURCE/Gamecode/menu_particle.cpp,sure,72 of 72 uses in 1 function
+0x0026D178,0x00874790,1656,g_pParticleFlags,XMen3/SOURCE/Gamecode/menu_particle.cpp,sure,5 of 5 uses in 3 functions
+0x0026D7F0,0x00874E08,1008,g_pEmitterFlags,XMen3/SOURCE/Gamecode/menu_particle.cpp,sure,5 of 5 uses in 3 functions
+0x0026DBE0,0x008751F8,72,g_pCommandOFS,XMen3/SOURCE/Gamecode/menu_particle.cpp,sure,"the same contents, between its neighbours"
+0x0026DC28,0x00875240,4,index,XMen3/SOURCE/Gamecode/menu_particle.cpp,sure,20 of 20 uses in 1 function
+0x002B73B8,0x00875248,4,g_nMaxFlags,XMen3/SOURCE/Gamecode/menu_particle.cpp,sure,2 of 2 uses in 2 functions
+0x002B73BC,0x0087524C,4,g_nMaxGenFlags,XMen3/SOURCE/Gamecode/menu_particle.cpp,sure,2 of 2 uses in 2 functions
+0x0026DC30,0x00875250,140,fx_process_control,XMen3/SOURCE/Gamecode/neweffects.cpp,likely,1 of 1 uses in 1 function
+0x00927420,0x008752E0,40,g_EffectArray,XMen3/SOURCE/Gamecode/neweffects.cpp,sure,5 of 5 uses in 4 functions
+0x002B73C0,0x00875308,4,g_nNumEffects,XMen3/SOURCE/Gamecode/neweffects.cpp,sure,3 of 3 uses in 2 functions
+0x0026DCC0,0x00875310,16,vecPinkFlash,XMen3/SOURCE/Gamecode/newfx_gambit.cpp,sure,"the same contents, between its neighbours"
+0x0026DCE0,0x00875330,4,g_fGamCardVelocityMPS,XMen3/SOURCE/Gamecode/newfx_gambit.cpp,likely,contents and place
+0x0026DCE4,0x00875334,4,g_iGamCardParticleTrailID,XMen3/SOURCE/Gamecode/newfx_gambit.cpp,likely,contents and place
+0x0026DCE8,0x00875338,4,g_iGamCardParticleHitFloorID,XMen3/SOURCE/Gamecode/newfx_gambit.cpp,likely,contents and place
+0x0026DCEC,0x0087533C,4,g_iGamCardParticleHitCharID,XMen3/SOURCE/Gamecode/newfx_gambit.cpp,likely,contents and place
+0x00927448,0x00875360,192,g_Gam_Sup1,XMen3/SOURCE/Gamecode/newfx_gambit.cpp,sure,2 of 2 uses in 2 functions
+0x0026DD00,0x00875420,4,g_KillEffects_f,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,2 of 2 uses in 1 function
+0x0026DD08,0x00875428,24,FX_BASTION_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DD20,0x00875440,12,FX_BEAST_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DD30,0x00875450,12,FX_BISHOP_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DD40,0x00875460,12,FX_BLOB_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DD50,0x00875470,12,FX_BPSYLOC_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DD60,0x00875480,12,FX_CYCLOPS_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DD70,0x00875490,120,FX_DARKPHO_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DDE0,0x00875508,84,FX_FORGE_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DE38,0x00875560,72,FX_GAMBIT_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DE80,0x008755A8,36,FX_HAVOK_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DEA8,0x008755D0,12,FX_JUGGERN_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DEB8,0x008755E0,12,FX_LADYDEA_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DEC8,0x008755F0,72,FX_MAGNETO_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DF10,0x00875638,12,FX_MYSTIQU_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DF20,0x00875648,12,FX_NIGHTCR_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DF30,0x00875658,120,FX_PHOENIX_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DFA0,0x008756D0,12,FX_PSYLOCK_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DFB0,0x008756E0,12,FX_PYRO_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DFC0,0x008756F0,12,FX_ROGUE_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DFD0,0x00875700,12,FX_SABRETO_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DFE0,0x00875710,12,FX_SENTINA_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026DFF0,0x00875720,48,FX_SENTINB_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026E020,0x00875750,36,FX_STORM_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026E048,0x00875778,12,FX_TOAD_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026E058,0x00875788,12,FX_WOLVERI_FileList,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026E064,0x00875794,4,bMessageSent,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026E068,0x00875798,4,bMessageSent,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,1 of 1 uses in 1 function
+0x0026E06C,0x0087579C,4,fAngle,XMen3/SOURCE/Gamecode/newfx_main.cpp,sure,4 of 4 uses in 1 function
+0x00927520,0x008757A0,35648,g_CharacterFX,XMen3/SOURCE/Gamecode/newfx_main.cpp,sure,13 of 16 uses in 7 functions
+0x00931A80,0x0087E2E0,12,g_CharLightFX,XMen3/SOURCE/Gamecode/newfx_main.cpp,sure,5 of 5 uses in 3 functions
+0x00361830,0x0087E2F0,224,g_BeamFX,XMen3/SOURCE/Gamecode/newfx_main.cpp,likely,2 of 2 uses in 1 function
+0x002B73C4,0x0087E3D0,4,g_FXCurrentParticleCount,XMen3/SOURCE/Gamecode/newfx_main.cpp,sure,5 of 5 uses in 3 functions
+0x002B73C8,0x0087E3D4,4,g_FXCurrentObjectCount,XMen3/SOURCE/Gamecode/newfx_main.cpp,sure,6 of 6 uses in 3 functions
+0x0026E070,0x0087E3E0,16,g_VecZero,XMen3/SOURCE/Gamecode/particles.cpp,sure,1 of 1 uses in 1 function
+0x002B6E34,0x0087E3F0,4,load_particle_count,XMen3/SOURCE/Gamecode/particles.cpp,sure,9 of 9 uses in 3 functions
+0x00913420,0x0087E400,81920,g_pGlobalParticleEffects,XMen3/SOURCE/Gamecode/particles.cpp,sure,6 of 6 uses in 3 functions
+0x00931AB0,0x00892400,160,g_ParticleCommand,XMen3/SOURCE/Gamecode/particles.cpp,sure,33 of 33 uses in 5 functions
+0x00391B68,0x008924A0,40,g_ManagedGens,XMen3/SOURCE/Gamecode/particles.cpp,sure,5 of 5 uses in 8 functions
+0x00391B40,0x008924C8,40,m_ManagedParticles,XMen3/SOURCE/Gamecode/particles.cpp,sure,7 of 7 uses in 5 functions
+0x00931A90,0x008924F0,26,g_GlobalParticleVars,XMen3/SOURCE/Gamecode/particles.cpp,sure,4 of 4 uses in 4 functions
+0x002B73D0,0x00892510,8,load_particle_info,XMen3/SOURCE/Gamecode/particles.cpp,sure,2 of 2 uses in 2 functions
+0x0026E080,0x00892520,576,ManhattanParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,likely,1 of 1 uses in 1 function
+0x0026E2C0,0x00892760,504,SavageParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,likely,1 of 1 uses in 1 function
+0x0026E4B8,0x00892958,684,XMansionParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,likely,1 of 1 uses in 1 function
+0x0026E768,0x00892C08,720,DangerParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,likely,1 of 1 uses in 1 function
+0x0026EA38,0x00892ED8,216,SpaceParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,likely,1 of 1 uses in 1 function
+0x0026EB10,0x00892FB0,792,MorlockParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,likely,1 of 1 uses in 1 function
+0x0026EE28,0x008932C8,324,CitadelParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,likely,1 of 1 uses in 1 function
+0x0026EF70,0x00893410,468,EgyptParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,likely,1 of 1 uses in 1 function
+0x0026F148,0x008935E8,36,BarParticleEffectLookup,XMen3/SOURCE/Gamecode/particles_arena.cpp,likely,1 of 1 uses in 1 function
+0x00933450,0x00893610,1296,g_ArenaParticleSounds,XMen3/SOURCE/Gamecode/particles_arena.cpp,sure,3 of 3 uses in 2 functions
+0x00931B50,0x00893B20,6400,g_ArenaParticleGens,XMen3/SOURCE/Gamecode/particles_arena.cpp,sure,3 of 3 uses in 3 functions
+0x0026F340,0x00895420,36,g_nBeamTextures,XMen3/SOURCE/Gamecode/XMenBeamTextures.cpp,sure,4 of 4 uses in 3 functions
+0x0026FB68,0x00895448,8,vol_sprite_id,XMen3/SOURCE/Gamecode/fe_audioUtil.cpp,likely,1 of 1 uses in 1 function
+0x0026FB74,0x00895450,4,gVolMeter,XMen3/SOURCE/Gamecode/fe_audioUtil.cpp,likely,1 of 1 uses in 1 function
+0x0026FB78,0x00895458,4,g_pFeCamFile,XMen3/SOURCE/Gamecode/fe_camera.cpp,sure,4 of 4 uses in 1 function
+0x00933960,0x00895460,180,gFeCamFile,XMen3/SOURCE/Gamecode/fe_camera.cpp,likely,2 of 2 uses in 1 function
+0x0026FB80,0x00895518,64,g_cCameraIdName,XMen3/SOURCE/Gamecode/fe_camera.cpp,sure,"the same contents, between its neighbours"
+0x0026FBC0,0x00895558,4,fCameraZoomOutZ,XMen3/SOURCE/Gamecode/fe_camera.cpp,likely,2 of 2 uses in 1 function
+0x0026FBC4,0x0089555C,4,fCameraZoomInZ,XMen3/SOURCE/Gamecode/fe_camera.cpp,sure,2 of 2 uses in 1 function
+0x0026FBC8,0x00895560,4,fCameraZoomSpeed,XMen3/SOURCE/Gamecode/fe_camera.cpp,likely,contents and place
+0x0026FBD0,0x00895568,8,g_LoadedCharModel,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,sure,4 of 4 uses in 3 functions
+0x0026FBD8,0x00895570,244,g_UnLockDlg,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,likely,4 of 6 uses in 5 functions
+0x0026FF18,0x00895668,600,gsCharInfo,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,sure,2 of 2 uses in 4 functions
+0x00270170,0x008958C0,100,g_bCharLockInfo,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,likely,1 of 1 uses in 1 function
+0x00270438,0x00895940,48,g_sCurrSelCharInfo,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,sure,2 of 2 uses in 3 functions
+0x00270468,0x00895A38,200,versusCharLst,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,sure,3 of 3 uses in 2 functions
+0x002705FC,0x00895C94,4,g_VersusCharCount,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,likely,contents and place
+0x00270610,0x00895C98,1364,fe_text,XMen3/SOURCE/Gamecode/fe_draw.cpp,likely,17 of 29 uses in 14 functions
+0x00270E30,0x008961EC,4,G_err_msg_id,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,9 of 9 uses in 7 functions
+0x00270E34,0x008961F0,4,G_lit_help_info_f,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,13 of 14 uses in 8 functions
+0x00270E38,0x008961F4,4,g_bNormalAnimSprites,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,5 of 5 uses in 2 functions
+0x00270E40,0x008961F8,80,menu_addr,XMen3/SOURCE/Gamecode/fe_draw.cpp,likely,1 of 1 uses in 1 function
+0x00270F20,0x00896300,64,key_def_box,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,"the same contents, between its neighbours"
+0x00270F80,0x00896360,4,flash_counter,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,5 of 5 uses in 2 functions
+0x00270F84,0x00896364,4,count,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,6 of 6 uses in 1 function
+0x00270F88,0x00896368,4,loop,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,7 of 7 uses in 1 function
+0x00270F8C,0x0089636C,4,frame,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,4 of 4 uses in 1 function
+0x00270FA0,0x00896370,16,msg_pos,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,2 of 2 uses in 1 function
+0x00270FB0,0x00896380,12,audio_mode_text_idx,XMen3/SOURCE/Gamecode/fe_draw.cpp,likely,1 of 1 uses in 1 function
+0x00270FC0,0x00896390,12,diff_level,XMen3/SOURCE/Gamecode/fe_draw.cpp,likely,1 of 1 uses in 1 function
+0x002AEFF8,0x008963A0,8,on_off,XMen3/SOURCE/Gamecode/fe_draw.cpp,likely,1 of 1 uses in 1 function
+0x00270FD8,0x008963A8,16,key_name,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,"the same contents, between its neighbours"
+0x00270FE8,0x008963F8,20,cfgset_name,XMen3/SOURCE/Gamecode/fe_draw.cpp,likely,2 of 2 uses in 1 function
+0x002DCC78,0x00896410,36,key_text,XMen3/SOURCE/Gamecode/fe_draw.cpp,likely,1 of 1 uses in 1 function
+0x002DCCA0,0x00896438,36,key_text,XMen3/SOURCE/Gamecode/fe_draw.cpp,likely,1 of 1 uses in 1 function
+0x00271004,0x0089645C,4,flash_count,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,4 of 4 uses in 1 function
+0x00271008,0x00896460,16,name_pos,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,2 of 2 uses in 1 function
+0x00271020,0x0089DE80,4,mc_op_f,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,7 of 7 uses in 3 functions
+0x00271024,0x0089DE84,4,mc_op_count,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,8 of 8 uses in 2 functions
+0x00271028,0x0089DE88,4,G_lit_help_info,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,4 of 4 uses in 2 functions
+0x00271050,0x0089DEA8,208,g_sMcDirSetting,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,"the same contents, between its neighbours"
+0x00271120,0x0089DF78,4,mc_overwrite_f,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,12 of 12 uses in 2 functions
+0x00271124,0x0089DF7C,4,mc_overwrite,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,10 of 10 uses in 3 functions
+0x00271128,0x0089DF80,4,mc_format_f,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,12 of 12 uses in 2 functions
+0x0027112C,0x0089DF84,4,mc_format,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,10 of 10 uses in 3 functions
+0x00271130,0x0089DF88,4,force_format_f,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,11 of 11 uses in 2 functions
+0x00271134,0x0089DF8C,4,confirm,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,8 of 8 uses in 1 function
+0x00271138,0x0089DF90,4,count,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,6 of 6 uses in 1 function
+0x0027113C,0x0089DF94,4,MCbusy,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,3 of 3 uses in 1 function
+0x00271140,0x0089DF98,4,count,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,4 of 4 uses in 1 function
+0x00271144,0x0089DFB0,4,count,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,6 of 6 uses in 1 function
+0x002B73F0,0x0089DFB4,4,G_memcard_found_f,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,3 of 3 uses in 1 function
+0x00933B38,0x0089DFB8,16,g_sMcMsgInfo,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,13 of 13 uses in 25 functions
+0x00271164,0x0089DFCC,4,G_fade_out_f,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 1 uses in 1 function
+0x00271168,0x0089DFD0,8,G_start,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,8 of 9 uses in 7 functions
+0x00271170,0x0089DFD8,8,G_ready,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,4 of 4 uses in 4 functions
+0x00271178,0x0089DFE0,4,g_bSelectOpp,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,3 of 3 uses in 4 functions
+0x002711B0,0x0089DFF0,8,fe_screen,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,13 of 13 uses in 1 function
+0x002711B8,0x0089DFF8,8,screen_backup,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,4 of 4 uses in 1 function
+0x002711C0,0x0089E000,32,g_sGameOption,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,14 of 15 uses in 3 functions
+0x002F6658,0x0089E020,336,vers_option_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 1 uses in 1 function
+0x002713E0,0x0089E180,22,g_eArenaType,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 1 uses in 1 function
+0x002713F8,0x0089E198,88,g_ArenaLockInfo,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 1 uses in 1 function
+0x00271448,0x0089E1F0,88,g_BigArenaTexId,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 1 uses in 1 function
+0x002714A0,0x0089E250,88,g_SubArena,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 2 uses in 1 function
+0x00271540,0x0089E300,44,g_stArenaInfo,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,4 of 4 uses in 5 functions
+0x00271578,0x0089E330,432,g_eSubArenaInfoTbl,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,3 of 3 uses in 4 functions
+0x00271728,0x0089E4E0,80,g_cMenuName,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,"the same contents, between its neighbours"
+0x00271910,0x0089E5F8,200,title_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,3 of 3 uses in 4 functions
+0x002719D8,0x0089E6C0,200,main_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,3 of 3 uses in 2 functions
+0x00271C30,0x0089E918,200,stor_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 1 uses in 1 function
+0x00272018,0x0089ED00,200,vers_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,2 of 2 uses in 2 functions
+0x002720E0,0x0089EDC8,200,arena_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,2 of 2 uses in 2 functions
+0x00272270,0x0089EF58,200,opt_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 2 uses in 1 function
+0x00272338,0x0089F020,200,audio_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 3 uses in 1 function
+0x00272400,0x0089F0E8,200,scr_adj_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,1 of 2 uses in 1 function
+0x002724C8,0x0089F1B0,200,ccfg_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,3 of 4 uses in 3 functions
+0x00272658,0x0089F340,200,key_setting_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,5 of 5 uses in 4 functions
+0x00272720,0x0089F408,200,mc_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,likely,2 of 3 uses in 2 functions
+0x00272A40,0x0089F728,232,action_map,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,15 of 15 uses in 14 functions
+0x00272AE8,0x0089F814,4,quit_menu,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,3 of 3 uses in 1 function
+0x00272AF8,0x0089F81C,4,pad,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,4 of 4 uses in 1 function
+0x00272AFC,0x0089F820,4,enter_mc_process_f,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,5 of 5 uses in 1 function
+0x00272B00,0x0089F824,4,delay_time,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,4 of 4 uses in 1 function
+0x00272B04,0x0089F828,4,fe_adjust_f,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,7 of 7 uses in 1 function
+0x002B73E8,0x0089F838,8,selected,XMen3/SOURCE/Gamecode/fe_menu.cpp,sure,30 of 32 uses in 20 functions
+0x00272B80,0x0089F840,4,g_SelectFrame_x,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,sure,4 of 4 uses in 2 functions
+0x00272B84,0x0089F844,4,g_SelectFrame_y,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,sure,4 of 4 uses in 2 functions
+0x00272B88,0x0089F848,4,g_SelectFrame_dx,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,sure,1 of 1 uses in 1 function
+0x00272B8C,0x0089F84C,4,g_SelectFrame_dy,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,sure,1 of 1 uses in 1 function
+0x00272B90,0x0089F850,4,g_ArenaSelFrame_x,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,sure,2 of 2 uses in 2 functions
+0x00272B94,0x0089F854,4,g_ArenaSelFrame_y,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,sure,2 of 2 uses in 2 functions
+0x00272B98,0x0089F858,4,g_ArenaSelFrame_dx,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,sure,1 of 1 uses in 1 function
+0x00272B9C,0x0089F85C,4,g_ArenaSelFrame_dy,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,sure,1 of 1 uses in 1 function
+0x009359F0,0x0089FB80,3280,char_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,likely,2 of 2 uses in 1 function
+0x00273730,0x008A0850,1920,main_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,likely,1 of 1 uses in 1 function
+0x002B02D0,0x008A0FD0,3680,vers_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,likely,1 of 2 uses in 1 function
+0x00273FA0,0x008A1E30,240,story_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,sure,"the same contents, between its neighbours"
+0x002B0410,0x008A2E70,3280,arena_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,likely,1 of 2 uses in 1 function
+0x00275580,0x008A3B40,1280,mem_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,likely,1 of 1 uses in 1 function
+0x00275AD0,0x008A4040,1680,option_spr_lst,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,likely,1 of 1 uses in 1 function
+0x00276908,0x008AB330,4,g_LastGsObjNum,XMen3/SOURCE/Gamecode/feMeshProc.cpp,likely,2 of 2 uses in 1 function
+0x00276910,0x008AB338,400,g_FeMeshInfo,XMen3/SOURCE/Gamecode/feMeshProc.cpp,sure,17 of 17 uses in 29 functions
+0x00276AA0,0x008AB4C8,720,g_FeMenuMeshes,XMen3/SOURCE/Gamecode/feMeshProc.cpp,sure,5 of 5 uses in 4 functions
+0x00276D94,0x008AB798,4,MAX_FE_MESHS,XMen3/SOURCE/Gamecode/feMeshProc.cpp,sure,10 of 10 uses in 10 functions
+0x00276D98,0x008AB79C,4,MAX_FRAME,XMen3/SOURCE/Gamecode/feMeshProc.cpp,sure,2 of 2 uses in 2 functions
+0x00276DA0,0x008AB7A0,48,gMeshPos,XMen3/SOURCE/Gamecode/feMeshProc.cpp,sure,2 of 2 uses in 1 function
+0x00276DD0,0x008AB7D0,4,g_iTotalTexChannels,XMen3/SOURCE/Gamecode/feStreamTex.cpp,sure,7 of 7 uses in 4 functions
+0x00937840,0x008AB7D8,864,g_MovieInfo,XMen3/SOURCE/Gamecode/feStreamTex.cpp,sure,9 of 9 uses in 10 functions
+0x00276DD8,0x008ABB38,28,PalActivisionStr,XMen3/SOURCE/Gamecode/fmv_play.cpp,sure,"the same contents, between its neighbours"
+0x002779D8,0x008AC638,176,pal_movie_list,XMen3/SOURCE/Gamecode/fmv_play.cpp,sure,1 of 1 uses in 1 function
+0x00277A98,0x008AC6E8,176,movie_list,XMen3/SOURCE/Gamecode/fmv_play.cpp,sure,1 of 1 uses in 1 function
+0x00277B78,0x008AC79C,4,gFrontendState,XMen3/SOURCE/Gamecode/Frontend.cpp,sure,9 of 9 uses in 1 function
+0x00277B80,0x008AC7A4,4,g_MapUnLock_f,XMen3/SOURCE/Gamecode/Frontend.cpp,likely,2 of 2 uses in 1 function
+0x00277B88,0x008AC7A8,4,g_iDelayTime,XMen3/SOURCE/Gamecode/Frontend.cpp,sure,3 of 3 uses in 2 functions
+0x00277B98,0x008AC7B4,4,in_frontend_f,XMen3/SOURCE/Gamecode/Frontend.cpp,sure,13 of 14 uses in 12 functions
+0x00277BA4,0x008AC7B8,4,key_count,XMen3/SOURCE/Gamecode/Frontend.cpp,sure,3 of 3 uses in 1 function
+0x00277BB8,0x008AC7BC,4,bMenuOut,XMen3/SOURCE/Gamecode/Frontend.cpp,likely,2 of 2 uses in 1 function
+0x00277BC0,0x008AC7C0,8,g_DefaultChar,XMen3/SOURCE/Gamecode/Frontend.cpp,sure,1 of 1 uses in 1 function
+0x00277CE8,0x008AC7E0,128,SS_Time,XMen3/SOURCE/Gamecode/story.cpp,sure,10 of 10 uses in 4 functions
+0x00277D70,0x008AC860,272,Story_Continue,XMen3/SOURCE/Gamecode/story.cpp,sure,20 of 23 uses in 13 functions
+0x00277E60,0x008AC970,32,g_aMatch2MapTbl,XMen3/SOURCE/Gamecode/story.cpp,sure,1 of 1 uses in 1 function
+0x00277E80,0x008AC990,210,g_StoryMapInfo,XMen3/SOURCE/Gamecode/story.cpp,sure,6 of 6 uses in 6 functions
+0x00277F58,0x008ACA68,1600,g_StoryMatchInfo,XMen3/SOURCE/Gamecode/story.cpp,sure,7 of 9 uses in 8 functions
+0x00278600,0x008AD0E0,2992,g_Scs,XMen3/SOURCE/Gamecode/story.cpp,sure,4 of 4 uses in 3 functions
+0x002791CC,0x008ADC90,4,iFlag,XMen3/SOURCE/Gamecode/story.cpp,likely,1 of 1 uses in 1 function
+0x002791D0,0x008ADC94,4,siSuper_Time,XMen3/SOURCE/Gamecode/story.cpp,sure,3 of 3 uses in 1 function
+0x00347EF8,0x008ADC98,56,g_StoryProgression,XMen3/SOURCE/Gamecode/story.cpp,sure,13 of 14 uses in 19 functions
+0x00937BD8,0x008ADCD0,44,ST_Rand_Opp,XMen3/SOURCE/Gamecode/story.cpp,sure,8 of 8 uses in 3 functions
+0x002791E0,0x008ADD00,56,g_Bis_Charge,XMen3/SOURCE/Gamecode/anim_bis.cpp,sure,4 of 4 uses in 2 functions
+0x00279218,0x008ADD38,16,pBis_Charge_Lookup,XMen3/SOURCE/Gamecode/anim_bis.cpp,likely,1 of 1 uses in 1 function
+0x00279228,0x008ADD48,4,gTest_face,XMen3/SOURCE/Gamecode/Anim_bps.cpp,likely,contents and place
+0x00279230,0x008ADD58,80,Super_Stance,XMen3/SOURCE/Gamecode/Anim_for.cpp,sure,2 of 2 uses in 1 function
+0x00279310,0x008ADDE0,12,g_Nig4_Anim_Lookup,XMen3/SOURCE/Gamecode/anim_nig.cpp,likely,1 of 1 uses in 1 function
+0x0032A080,0x008ADDF0,24,g_Nig4,XMen3/SOURCE/Gamecode/anim_nig.cpp,sure,4 of 4 uses in 3 functions
+0x002FFDF8,0x008ADE08,24,g_Bamf,XMen3/SOURCE/Gamecode/anim_nig.cpp,sure,4 of 4 uses in 3 functions
+0x00279320,0x008ADE20,128,cloak_subset_phoenix,XMen3/SOURCE/Gamecode/Anim_pho.cpp,sure,"the same contents, between its neighbours"
+0x002793A0,0x008ADEA0,100,Rogue_Steal_List,XMen3/SOURCE/Gamecode/anim_rog.cpp,likely,1 of 1 uses in 1 function
+0x00279408,0x008ADF08,128,cloak_subset_storm,XMen3/SOURCE/Gamecode/Anim_sto.cpp,sure,"the same contents, between its neighbours"
+0x002A2A00,0x008D2578,40,_vt$7VarLink,XMen3/SOURCE/Gamecode/VarLink.cpp,sure,3 of 3 uses in 2 functions
+0x002A3B40,0x008D3520,40,_vt$6MEFile,Tools/ParadoxME/PME_Source/MEFile.cpp,sure,2 of 2 uses in 2 functions
+0x002A4048,0x008D3EA0,40,_vt$12VariableLink,Paradox/VariableLink.cpp,sure,3 of 3 uses in 2 functions
+0x002A46D0,0x008D4300,16,sprite_gif,PS2/Renderer/Effects/particlesystem.cpp,sure,1 of 1 uses in 1 function
+0x002A46E0,0x008D4310,16,strip_gif,PS2/Renderer/Effects/particlesystem.cpp,sure,1 of 1 uses in 1 function
+0x002A57A8,0x008D4B88,20,psmtbl,PS2/Renderer/Texture/tim2.cpp,sure,2 of 2 uses in 1 function
+0x002AB6B0,0x008DBA80,40,_vt$9FeCamFile,XMen3/SOURCE/Gamecode/fe_camera.cpp,sure,2 of 2 uses in 2 functions
+0x002B7198,0x008E5A48,8,__ti6MEFile,Tools/ParadoxME/PME_Source/MEFile.cpp,sure,4 of 4 uses in 2 functions
+0x002B7140,0x008E5A58,8,__ti12VariableLink,Paradox/VariableLink.cpp,sure,4 of 4 uses in 2 functions
+0x002B7480,0x008E5A80,896,players_light,XMen3/SOURCE/Gamecode/Backgrnd.cpp,likely,2 of 2 uses in 1 function
+0x002B7800,0x008E5E00,4,g_pBeamItr,XMen3/SOURCE/Gamecode/beamsystem.cpp,sure,4 of 4 uses in 3 functions
+0x002B7804,0x008E5E04,4,wall_hit_x,XMen3/SOURCE/Gamecode/collide.cpp,likely,1 of 1 uses in 1 function
+0x002B7810,0x008E5E10,1280,load_obj_tex_info,XMen3/SOURCE/Gamecode/Gameload.cpp,sure,2 of 2 uses in 2 functions
+0x002B7D10,0x008E6310,4,g_pGameTaskHeap,XMen3/SOURCE/Gamecode/GameTasks.cpp,sure,3 of 3 uses in 1 function
+0x002B7D14,0x008E6314,4,g_pGameTaskInActive,XMen3/SOURCE/Gamecode/GameTasks.cpp,sure,7 of 7 uses in 3 functions
+0x002B7D18,0x008E6318,4,g_pGameTaskActive,XMen3/SOURCE/Gamecode/GameTasks.cpp,sure,6 of 6 uses in 4 functions
+0x002B7D20,0x008E6320,80,g_ManagedHitFX,XMen3/SOURCE/Gamecode/HitFX.cpp,sure,3 of 3 uses in 3 functions
+0x002B7D7C,0x008E6380,4,player_1_end_frame,XMen3/SOURCE/Gamecode/INTRO.cpp,sure,4 of 4 uses in 1 function
+0x002B7D80,0x008E6384,4,player_2_end_frame,XMen3/SOURCE/Gamecode/INTRO.cpp,sure,4 of 4 uses in 1 function
+0x002B7D88,0x008E6390,4,padd_timeout,XMen3/SOURCE/Gamecode/main_not.cpp,sure,5 of 5 uses in 1 function
+0x002B7D90,0x008E6398,654,pitch,XMen3/SOURCE/Gamecode/Menu.cpp,sure,6 of 6 uses in 1 function
+0x002B804C,0x008E6628,4,odd_even,XMen3/SOURCE/Gamecode/Menu.cpp,sure,3 of 3 uses in 1 function
+0x002B8050,0x008E6638,4,debounce,XMen3/SOURCE/Gamecode/Menu.cpp,sure,5 of 5 uses in 1 function
+0x002B8058,0x008E6640,4,practice_hits,XMen3/SOURCE/Gamecode/Practice.cpp,sure,5 of 5 uses in 2 functions
+0x002B805C,0x008E6644,4,practice_damage,XMen3/SOURCE/Gamecode/Practice.cpp,likely,2 of 2 uses in 1 function
+0x002B8060,0x008E6648,4,practice_total,XMen3/SOURCE/Gamecode/Practice.cpp,sure,4 of 4 uses in 1 function
+0x002B8090,0x008E666C,4,player_1_end_frame,XMen3/SOURCE/Gamecode/rounds.cpp,likely,1 of 1 uses in 1 function
+0x002B8088,0x008E6670,4,player_2_end_frame,XMen3/SOURCE/Gamecode/rounds.cpp,likely,2 of 2 uses in 1 function
+0x002B808C,0x008E6674,4,sequence_end_frame,XMen3/SOURCE/Gamecode/rounds.cpp,likely,1 of 1 uses in 1 function
+0x002B80A0,0x008E6680,3072,tween_to_model,Paradox/Anim/pxAnimate.cpp,likely,2 of 4 uses in 2 functions
+0x002BADB0,0x008E8EA0,4,animation_name_table_p,Paradox/Anim/pxAnimate.cpp,sure,2 of 2 uses in 2 functions
+0x002BADB8,0x008E8EA8,14820,animation_name_table,Paradox/Anim/pxAnimate.cpp,likely,2 of 2 uses in 1 function
+0x002BE7A0,0x008EC890,59280,animation_info,Paradox/Anim/pxAnimate.cpp,sure,10 of 11 uses in 10 functions
+0x002DB6C8,0x008FB020,4,level,Tools/ParadoxME/PME_Source/MEFile.cpp,likely,2 of 2 uses in 1 function
+0x002DB6D0,0x008FB028,1792,alloc_blocks,Paradox/Memory_Manager.cpp,sure,6 of 6 uses in 4 functions
+0x002DBBD0,0x008FB728,32,alloc_block_f,Paradox/Memory_Manager.cpp,likely,2 of 2 uses in 1 function
+0x002DBBF0,0x008FB754,4,lrpx,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBBF4,0x008FB758,4,numverts,PS2/Renderer/Effects/meshdraw.cpp,sure,10 of 10 uses in 1 function
+0x002DBBF8,0x008FB75C,4,numreject,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002DBBFC,0x008FB760,4,oldsize,PS2/Renderer/Effects/meshdraw.cpp,sure,3 of 3 uses in 1 function
+0x002DBC00,0x008FB764,4,endsize,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002DBC04,0x008FB768,4,fQ,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBC08,0x008FB76C,4,fBacklerp,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002DBC0C,0x008FB770,4,pTex,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002DBC10,0x008FB774,4,pTex2,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002DBC18,0x008FB778,8,prim,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBC20,0x008FB780,4,pStrip,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBC24,0x008FB784,4,pVertices,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBC28,0x008FB788,4,pLitVertex,PS2/Renderer/Effects/meshdraw.cpp,sure,8 of 8 uses in 1 function
+0x002DBC2C,0x008FB78C,4,pLitVertexNext,PS2/Renderer/Effects/meshdraw.cpp,sure,4 of 4 uses in 1 function
+0x002DBC30,0x008FB790,16,pfOrigin,PS2/Renderer/Effects/meshdraw.cpp,sure,6 of 6 uses in 1 function
+0x002DBC40,0x008FB7A0,16,pfVertex,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBC50,0x008FB7B0,16,pfST,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBC60,0x008FB7C0,16,vecBacklerp,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBC70,0x008FB7D0,16,vecLerp,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBC80,0x008FB7E0,16,vecAngs,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBC90,0x008FB7F0,16,piVertex,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBCA0,0x008FB800,16,pnColor,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBCB0,0x008FB810,16,fColor,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002DBCC0,0x008FB820,16,fLoc,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002DBCD0,0x008FB830,128,pfBoxs,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBD50,0x008FB8B0,64,matLight,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBD90,0x008FB8F0,64,matLightColor,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBDD0,0x008FB930,64,matScale,PS2/Renderer/Effects/meshdraw.cpp,sure,4 of 4 uses in 1 function
+0x002DBE10,0x008FB970,64,matRotSub,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002DBE50,0x008FB9B0,64,matRotScale,PS2/Renderer/Effects/meshdraw.cpp,likely,1 of 1 uses in 1 function
+0x002DBE90,0x008FB9F0,4,pMatComposed,PS2/Renderer/Effects/meshdraw.cpp,sure,5 of 5 uses in 1 function
+0x002DBE98,0x008FB9F8,8,tex0reg,PS2/Renderer/Effects/meshdraw.cpp,sure,5 of 5 uses in 1 function
+0x002DBEA0,0x008FBA00,4,bMultiTexture,PS2/Renderer/Effects/meshdraw.cpp,sure,4 of 4 uses in 1 function
+0x002DBEA4,0x008FBA04,4,nLastPacket,PS2/Renderer/Effects/meshdraw.cpp,likely,2 of 2 uses in 1 function
+0x002DBEB0,0x008FBA1C,4,LOG_2,PS2/Renderer/Texture/TextureManager.cpp,sure,2 of 2 uses in 2 functions
+0x002DBEC0,0x008FBA30,64,matWork,PS2/Renderer/ps2_3dfont.cpp,likely,1 of 1 uses in 1 function
+0x002DBF00,0x008FBA70,64,matRot,PS2/Renderer/ps2_3dfont.cpp,likely,1 of 1 uses in 1 function
+0x002DBF40,0x008FBAB0,64,matLocalWorld,PS2/Renderer/ps2_3dfont.cpp,likely,1 of 1 uses in 1 function
+0x002DBF80,0x008FBAF0,64,matLocalScreen,PS2/Renderer/ps2_3dfont.cpp,likely,2 of 2 uses in 1 function
+0x002DBFD8,0x008FBBC0,4,old_camera_x,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x002DBFDC,0x008FBBC4,4,old_camera_y,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x002DBFE0,0x008FBBC8,4,old_camera_z,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x002DBFE4,0x008FBBCC,4,old_camera_xr,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x002DBFE8,0x008FBBD0,4,old_camera_yr,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x002DBFEC,0x008FBBD4,4,old_camera_zr,PS2/Renderer/Character/ps2render.cpp,sure,3 of 3 uses in 1 function
+0x002DBFD4,0x008FBBD8,4,gFov,PS2/Renderer/Character/ps2render.cpp,sure,2 of 2 uses in 2 functions
+0x002DC000,0x008FBC00,2048,_0_buf,PS2/mpegmovie/audiodec.cpp,likely,1 of 1 uses in 1 function
+0x002DC800,0x008FC400,4,type,PS2/MemoryCard/Memcard.cpp,sure,3 of 3 uses in 1 function
+0x002DC804,0x008FC404,4,free,PS2/MemoryCard/Memcard.cpp,likely,1 of 1 uses in 1 function
+0x002DC808,0x008FC408,4,format,PS2/MemoryCard/Memcard.cpp,likely,2 of 2 uses in 1 function
+0x002DC80C,0x008FC40C,4,fd,PS2/MemoryCard/Memcard.cpp,likely,2 of 2 uses in 1 function
+0x002DC810,0x008FC410,4,fd,PS2/MemoryCard/Memcard.cpp,sure,3 of 3 uses in 1 function
+0x002DC814,0x008FC414,4,fd,PS2/MemoryCard/Memcard.cpp,sure,3 of 3 uses in 1 function
+0x002DC818,0x008FC418,964,icon,PS2/MemoryCard/Memcard.cpp,sure,6 of 6 uses in 1 function
+0x002DCBDC,0x008FC7DC,4,fd,PS2/MemoryCard/Memcard.cpp,sure,6 of 6 uses in 1 function
+0x002DCBE4,0x008FC7E4,4,count,PS2/MemoryCard/Memcard.cpp,sure,6 of 6 uses in 1 function
+0x002DCBE8,0x008FC7E8,64,fname,PS2/MemoryCard/Memcard.cpp,sure,7 of 7 uses in 1 function
+0x002DCC28,0x008FC828,4,ret,PS2/MemoryCard/Memcard.cpp,sure,21 of 21 uses in 1 function
+0x002DCC2C,0x008FC82C,4,len,PS2/MemoryCard/Memcard.cpp,sure,5 of 5 uses in 1 function
+0x002DCC34,0x008FC834,4,file_buffer,PS2/MemoryCard/Memcard.cpp,sure,3 of 3 uses in 1 function
+0x002DCC38,0x008FC838,4,buff_size,PS2/MemoryCard/Memcard.cpp,sure,3 of 3 uses in 1 function
+0x002DCC48,0x008FC848,4,r,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,10 of 10 uses in 1 function
+0x002DCC4C,0x008FC84C,4,g,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,10 of 10 uses in 1 function
+0x002DCC50,0x008FC850,4,b,XMen3/SOURCE/Gamecode/fe_draw.cpp,sure,10 of 10 uses in 1 function
+0x002DCD00,0x008FC880,60,msg,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,likely,2 of 2 uses in 1 function
+0x002DCD3C,0x008FC8BC,4,MCbusy,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,likely,2 of 2 uses in 1 function
+0x002DCD40,0x008FC8C0,60,msg,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,sure,4 of 4 uses in 1 function
+0x002DCE10,0x008FCE10,65536,wrkmem,Tools/compress/pxcomp.cpp,sure,3 of 3 uses in 1 function
+0x00933A18,0x00915358,12,__ti9FeCamFile,XMen3/SOURCE/Gamecode/fe_camera.cpp,sure,4 of 4 uses in 1 function
+0x00912000,0x00915378,16,_13CStateManager$m_packetGS,PS2/Renderer/StateMngr.cpp,likely,2 of 2 uses in 1 function
+0x00911FF0,0x009153B0,16,_13CStateManager$m_giftag,PS2/Renderer/StateMngr.cpp,sure,3 of 3 uses in 1 function
+0x003626F8,0x009153C0,12,__ti7VarLink,XMen3/SOURCE/Gamecode/VarLink.cpp,sure,3 of 3 uses in 1 function

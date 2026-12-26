@@ -1,0 +1,5 @@
+type,file,evidence
+ModelTexInfo,PS2/Renderer/TextureSort.h,"our name. The asserts of its two functions have their names (GetModelID, GetPacketOffset) and C:/Projects/PS2/Renderer/TEXTURE/../TextureSort.h"
+TextureSortInfo,PS2/Renderer/TextureSort.h,the assert of its constructor has the name; IsTextureUsedThisFrame and IsModelUsedThisFrame have the header's name
+Edge,PS2/Renderer/Character/Edge.h,"the texts of fourteen files have the header's name, Set, m_neighbors and two conditions; the rest is a guess"
+MOVIE_BUFFER,PS2/mpegmovie/ps2Movie.cpp,our name. Alloc_Buf and Free_Buf go through 12 entries of 12 bytes

@@ -1,0 +1,650 @@
+address,file,name,function,evidence
+0x00000008,,vu1_fast_dynamic_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x00000438,,vu1_skin2_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x000008F0,,vu1_skin3_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x00000E80,,vu1_skin4_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x00001358,,vu1_skin1shad_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x00001980,,vu1_skin2shad_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x00001DA0,,vu1_skin3shad_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x00002178,,vu1_skin4shad_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x00002508,,vu1_prelit_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x000027D8,,vu1_prelitclip_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x00002B10,,vu1_prelitfog_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x00002F20,,vu1_prelitclipfog_begin,,an address in the memory of vector unit 1: send_render_code_pkt and SetMatrixVifNonBlock give it as a number
+0x0018CB90,,printf,,"14 functions identical otherwise: CountDcacheMissForOneLq__FPUxN20iPc, GetAvailableObject__Fv, PutCopySprite__FP9sceGifTag, SetFeMenuMeshAnim__Fi"
+0x0020EBC0,,atof,,1 function identical otherwise: ReadPair_Parse_Value_Block__FPciPi
+0x0021CD20,,sceSifInitRpc,,"main and LoadIOPModules, identical otherwise; between sceSifWriteBackDCache and sceSifExitRpc"
+0x00224F20,,vu1_micro,,send_render_code_pkt sends the programs of vector unit 1 from here
+0x002288F0,,vu0_micro,,"the program of vector unit 0, which the program sends as the American one does"
+0x00229020,,Null_Sequence,,"between pcAI_Char_Name and Seq_Crouch, which are as far apart in both programs"
+0x00229120,,Seq_s,,"between Seq_Walk_Right and Seq_spa, which are as far apart in both programs"
+0x00229128,,Seq_a,,"between Seq_Walk_Right and Seq_spa, which are as far apart in both programs"
+0x00229130,,Seq_x,,"between Seq_Walk_Right and Seq_spa, which are as far apart in both programs"
+0x00229138,,Seq_o,,"between Seq_Walk_Right and Seq_spa, which are as far apart in both programs"
+0x00229158,,Seq_f_s,,"between Seq_apx and Seq_bf_s, which are as far apart in both programs"
+0x00229168,,Seq_f_a,,"between Seq_apx and Seq_bf_s, which are as far apart in both programs"
+0x00229178,,Seq_f_x,,"between Seq_apx and Seq_bf_s, which are as far apart in both programs"
+0x00229188,,Seq_f_o,,"between Seq_apx and Seq_bf_s, which are as far apart in both programs"
+0x00229198,,Seq_b_s,,"between Seq_apx and Seq_bf_s, which are as far apart in both programs"
+0x002291A8,,Seq_b_a,,"between Seq_apx and Seq_bf_s, which are as far apart in both programs"
+0x002291B8,,Seq_b_x,,"between Seq_apx and Seq_bf_s, which are as far apart in both programs"
+0x002291C8,,Seq_b_o,,"between Seq_apx and Seq_bf_s, which are as far apart in both programs"
+0x002292F8,,Seq_ff_s,,"between Seq_fb_xpo and Seq_ff_spa, which are as far apart in both programs"
+0x00229318,,Seq_ff_a,,"between Seq_fb_xpo and Seq_ff_spa, which are as far apart in both programs"
+0x00229338,,Seq_ff_x,,"between Seq_fb_xpo and Seq_ff_spa, which are as far apart in both programs"
+0x00229358,,Seq_ff_o,,"between Seq_fb_xpo and Seq_ff_spa, which are as far apart in both programs"
+0x002297B8,,Seq_f_ss,,"between Seq_xxx and Seq_ff_ss, which are as far apart in both programs"
+0x002297D8,,Seq_f_aa,,"between Seq_xxx and Seq_ff_ss, which are as far apart in both programs"
+0x002297F8,,Seq_f_xx,,"between Seq_xxx and Seq_ff_ss, which are as far apart in both programs"
+0x00229818,,Seq_f_oo,,"between Seq_xxx and Seq_ff_ss, which are as far apart in both programs"
+0x002298F8,,g_Single_Seq,,1 function identical otherwise: Load_AI_Data__FiPc
+0x0022A130,,trig_last_frame,,1 function identical otherwise: set_fly_attack__FP15G_OBJECT_STRUCTi
+0x0022A194,XMen3/SOURCE/Gamecode/Animtrig.cpp,iLast_Combo_Trig_Frame,Do_Triggers__Fi,1 function identical otherwise: Do_Triggers__Fi
+0x0022A1A0,XMen3/SOURCE/Gamecode/Animtrig.cpp,fDist,general_triggers__FP15G_OBJECT_STRUCTili,1 function identical otherwise: general_triggers__FP15G_OBJECT_STRUCTili
+0x0022A1B0,,g_Boss_Match,,"2 functions identical otherwise: Set_Arcade_Arena_Order__Fv, Set_Arcade_Opponent_Order__Fv"
+0x0022A2E8,,intro_camera_list,,1 function identical otherwise: LoadArenaCameras__Fv
+0x0022A300,,arena_events_list,,1 function identical otherwise: LoadArenaData__Fv
+0x0022A318,,arena_event_ptr_list,,1 function identical otherwise: LoadArenaData__Fv
+0x0022A330,,arena_sets_list,,1 function identical otherwise: LoadArenaData__Fv
+0x0022A348,,arena_anim_list,,1 function identical otherwise: LoadArenaData__Fv
+0x0022B730,,focusy,,1 function identical otherwise: CalculateTargetPosition__FPfN20
+0x0022B73C,,game_camera_height,,"between campos_init and x_base, which are as far apart in both programs"
+0x0022B748,,world_coords,,1 function identical otherwise: Animate_All__Fv
+0x0022B750,,camera_min_height,,"2 functions identical otherwise: NewSetCameraFrameRelative3D__FiiP16CAMERA_FRAME_DEFffffi, func_00116320__Fv"
+0x0022B938,,Recoil_Hands,,"between Block_Hands and hit_range, which are as far apart in both programs"
+0x0022BB20,,collision_range_toes,,1 function identical otherwise: Uncollide__Fv
+0x0022BBB0,,collision_range_crouch,,1 function identical otherwise: Uncollide__Fv
+0x0022C5C8,,absolute_fx_anim_start,,1 function identical otherwise: inc_animation__Fii
+0x0022CB38,,male_high_hit_sounds,,male_hit_list points at it where the American one points at male_high_hit_sounds
+0x0022CB40,,male_hit_sounds,,male_hit_list points at it where the American one points at male_hit_sounds
+0x0022CBF0,,pain_sound_list,,1 function identical otherwise: DoPainSounds__Fi
+0x0022CDA0,,object_anim_control,,"between vag_sound_list and object_end_anim_control, which are as far apart in both programs"
+0x0022CFD0,,cyclops_move_speeds,,character_speed_list points at it where the American one points at cyclops_move_speeds
+0x0022D020,,wolverine_move_speeds,,character_speed_list points at it where the American one points at wolverine_move_speeds
+0x0022D070,,gambit_move_speeds,,character_speed_list points at it where the American one points at gambit_move_speeds
+0x0022D0C0,,storm_move_speeds,,character_speed_list points at it where the American one points at storm_move_speeds
+0x0022D160,,phoenix_move_speeds,,character_speed_list points at it where the American one points at phoenix_move_speeds
+0x0022D1B0,,toad_move_speeds,,character_speed_list points at it where the American one points at toad_move_speeds
+0x0022D200,,mystique_move_speeds,,character_speed_list points at it where the American one points at mystique_move_speeds
+0x0022D250,,sabretooth_move_speeds,,character_speed_list points at it where the American one points at sabretooth_move_speeds
+0x0022D2A0,,magneto_move_speeds,,character_speed_list points at it where the American one points at magneto_move_speeds
+0x0022D2F0,,nightcrawler_move_speeds,,character_speed_list points at it where the American one points at nightcrawler_move_speeds
+0x0022D340,,rogue_move_speeds,,character_speed_list points at it where the American one points at rogue_move_speeds
+0x0022D390,,forge_move_speeds,,character_speed_list points at it where the American one points at forge_move_speeds
+0x0022D3E0,,juggernaut_move_speeds,,character_speed_list points at it where the American one points at juggernaut_move_speeds
+0x0022D430,,psylocke_move_speeds,,character_speed_list points at it where the American one points at psylocke_move_speeds
+0x0022D480,,havok_move_speeds,,character_speed_list points at it where the American one points at havok_move_speeds
+0x0022D4D0,,lady_deathstrike_move_speeds,,character_speed_list points at it where the American one points at lady_deathstrike_move_speeds
+0x0022D520,,psylocke_b_move_speeds,,character_speed_list points at it where the American one points at psylocke_b_move_speeds
+0x0022D570,,bishop_move_speeds,,character_speed_list points at it where the American one points at bishop_move_speeds
+0x0022D5C0,,dark_phoenix_move_speeds,,character_speed_list points at it where the American one points at dark_phoenix_move_speeds
+0x0022D610,,sentina_move_speeds,,character_speed_list points at it where the American one points at sentina_move_speeds
+0x0022D660,,sentinb_move_speeds,,character_speed_list points at it where the American one points at sentinb_move_speeds
+0x0022D6B0,,bastion_move_speeds,,character_speed_list points at it where the American one points at bastion_move_speeds
+0x0022D700,,blob_move_speeds,,character_speed_list points at it where the American one points at blob_move_speeds
+0x0022D750,,pyro_move_speeds,,character_speed_list points at it where the American one points at pyro_move_speeds
+0x0022D878,,gUnpause_assert,,1 function identical otherwise: assert_m__FPcN20i
+0x0022D8D8,,g_cpApoc_Animation_Order,,g_Extras points at it where the American one points at g_cpApoc_Animation_Order
+0x0022D940,,g_cpRat_Animation_Order,,g_Extras points at it where the American one points at g_cpRat_Animation_Order
+0x0022D958,,g_cpPtera_Animation_Order,,g_Extras points at it where the American one points at g_cpPtera_Animation_Order
+0x0022D9A0,,g_cpSchoolgirlA_Animation_Order,,g_Extras points at it where the American one points at g_cpSchoolgirlA_Animation_Order
+0x0022D9F8,,g_cpSchoolgirlB_Animation_Order,,g_Extras points at it where the American one points at g_cpSchoolgirlB_Animation_Order
+0x0022DA50,,g_cpChariot_Animation_Order,,g_Extras points at it where the American one points at g_cpChariot_Animation_Order
+0x0022DB48,,g_cpMorlock_Animation_Order,,"between g_cpChariot_Animation_Order and g_cpBot1_Animation_Order, which are as far apart in both programs"
+0x0022DB98,,g_cpBot1_Animation_Order,,g_Extras points at it where the American one points at g_cpBot1_Animation_Order
+0x0022DBD0,,g_cpBot2_Animation_Order,,"between g_cpBot1_Animation_Order and g_cpHelicopter_Animation_Order, which are as far apart in both programs"
+0x0022DBE0,,g_cpBot3_Animation_Order,,"between g_cpBot1_Animation_Order and g_cpHelicopter_Animation_Order, which are as far apart in both programs"
+0x00231290,,g_iGameEventCount,,1 function identical otherwise: InitGameEventsSystem__Fv
+0x0023129C,,g_bGameEvent_FullReset,,1 function identical otherwise: GameEvents_Update__FP9_GameTask
+0x002322B0,,Background_Model_Load,,"Load_Data_For_Game, identical otherwise; in its American place, with the same contents"
+0x00232658,,Elements_Left_Hand,,"set_Animation_Info, identical otherwise"
+0x002326B0,,Elements_Right_Hand,,"set_Animation_Info, identical otherwise"
+0x00232708,,Elements_Head,,"set_Animation_Info, identical otherwise"
+0x00233548,,cloth_param_ladydeath,,"func_00131E98, character 16"
+0x00233570,,cloth_param_storm,,"func_00131E98, character 3"
+0x00233750,,in_game_text,,1 function identical otherwise: GameIntroduction__Fv
+0x00233D80,,g_sStoryCharMenu,,p_RootMenuTbl points at it where the American one points at g_sStoryCharMenu
+0x00233E20,,g_sVersCharMenu,,p_InGameMenuTbl points at it where the American one points at g_sVersCharMenu
+0x00234058,,g_ArcadeWinningFMV,,1 function identical otherwise: PlayArcadeWinningSequnece__Fi
+0x00234128,XMen3/SOURCE/Gamecode/InGame_Sprites.cpp,inGameTexInfo,,the only use agrees; it names a P2N file
+0x00234648,,cpPanel_Char_Names,,1 function identical otherwise: Init_Character_Names__Fi
+0x002346C4,,frameNum,,"main_loop and GameMain, identical otherwise. It stands among the variables of INTRO.cpp here, between intro_ending_f and the list of the arena objects"
+0x002346C8,,g_Cam_Ref_Lookup,,1 function identical otherwise: GameIntroduction__Fv
+0x002346F0,,preset_joypads,,SetControllersConfig: control_conf * 16; the 32 bytes of custom_joypads follow 64 bytes later
+0x002347E8,,sfx_test_repeat,,"in its American place in Main.cpp, with the value 48"
+0x002347EC,,sfx_test_snd,,"in its American place in Main.cpp, with the value 2"
+0x002347F8,,arena_music,,"GameMain, identical otherwise"
+0x00234820,,game_paused_f,,1 function identical otherwise: DisplayHitInfo__Fii
+0x002348B8,,reaction_anim_convert,,1 function identical otherwise: get_reaction_required__Fiii
+0x00235158,,defense_modifier,,1 function identical otherwise: update_kill_meter__Fiiiii
+0x00235200,,pBase_End_Reaction,,1 function identical otherwise: Death_Reaction__FiP10_DEATH_RECi
+0x002366E8,,CyclopsMoveLst,,g_sMoveLstInfo points at it where the American one points at CyclopsMoveLst
+0x00236768,,WolverineMoveLst,,g_sMoveLstInfo points at it where the American one points at WolverineMoveLst
+0x002367E8,,GambitMoveLst,,g_sMoveLstInfo points at it where the American one points at GambitMoveLst
+0x00236868,,StormMoveLst,,g_sMoveLstInfo points at it where the American one points at StormMoveLst
+0x002368E8,,BeastMoveLst,,g_sMoveLstInfo points at it where the American one points at BeastMoveLst
+0x00236968,,PhoenixMoveLst,,g_sMoveLstInfo points at it where the American one points at PhoenixMoveLst
+0x002369E8,,ToadMoveLst,,g_sMoveLstInfo points at it where the American one points at ToadMoveLst
+0x00236A68,,MystiquMoveLst,,g_sMoveLstInfo points at it where the American one points at MystiquMoveLst
+0x00236AE8,,SabretoMoveLst,,g_sMoveLstInfo points at it where the American one points at SabretoMoveLst
+0x00236B68,,MagnetoMoveLst,,g_sMoveLstInfo points at it where the American one points at MagnetoMoveLst
+0x00236BE8,,NightcrMoveLst,,g_sMoveLstInfo points at it where the American one points at NightcrMoveLst
+0x00236C68,,RogueMoveLst,,g_sMoveLstInfo points at it where the American one points at RogueMoveLst
+0x00236CE8,,ForgeMoveLst,,g_sMoveLstInfo points at it where the American one points at ForgeMoveLst
+0x00236D68,,JuggernMoveLst,,g_sMoveLstInfo points at it where the American one points at JuggernMoveLst
+0x00236DE8,,PsylockMoveLst,,g_sMoveLstInfo points at it where the American one points at PsylockMoveLst
+0x00236E68,,HavokMoveLst,,g_sMoveLstInfo points at it where the American one points at HavokMoveLst
+0x00236EE8,,LadyDeaMoveLst,,g_sMoveLstInfo points at it where the American one points at LadyDeaMoveLst
+0x00236F68,,BPsylocMoveLst,,g_sMoveLstInfo points at it where the American one points at BPsylocMoveLst
+0x00236FE8,,BishopMoveLst,,g_sMoveLstInfo points at it where the American one points at BishopMoveLst
+0x00237068,,DarkphoMoveLst,,g_sMoveLstInfo points at it where the American one points at DarkphoMoveLst
+0x002370E8,,SentinaMoveLst,,g_sMoveLstInfo points at it where the American one points at SentinaMoveLst
+0x00237168,,SentinbMoveLst,,g_sMoveLstInfo points at it where the American one points at SentinbMoveLst
+0x002371E8,,BastionMoveLst,,g_sMoveLstInfo points at it where the American one points at BastionMoveLst
+0x00237268,,BlobMoveLst,,g_sMoveLstInfo points at it where the American one points at BlobMoveLst
+0x00237AD0,,gTestLineOfSight,,1 function identical otherwise: CheckObjectLineOfSight__Fffffff
+0x00237AD8,,in_game_combo_flag,,1 function identical otherwise: upd_anim2__Fv
+0x002382C8,,g_fCollisionAngleStart,,1 function identical otherwise: BreakingObjectStart__10GamePhysicP11PHYSIC_INFO
+0x002382E0,,g_debugPhysicSubID,,"between g_fCollisionReverseAngleReduction and g_Physics_Menu_Info, which are as far apart in both programs"
+0x0024C814,XMen3/SOURCE/Gamecode/present.cpp,iFrame_f,Update_Continue__Fv,1 function identical otherwise: Update_Continue__Fv
+0x0024C880,,citadel_sound_list,,1 function identical otherwise: GetBackgroundSFXList__Fv
+0x0024CA30,,danger_sound_list,,1 function identical otherwise: GetBackgroundSFXList__Fv
+0x0024CEB0,,egypt_sound_list,,1 function identical otherwise: GetBackgroundSFXList__Fv
+0x0024D840,,manhattan_sound_list,,1 function identical otherwise: GetBackgroundSFXList__Fv
+0x0024D930,,morlock_sound_list,,1 function identical otherwise: GetBackgroundSFXList__Fv
+0x0024DE70,,savage_sound_list,,1 function identical otherwise: GetBackgroundSFXList__Fv
+0x0024E080,,space_sound_list,,1 function identical otherwise: GetBackgroundSFXList__Fv
+0x0024E7D0,,xmansion_sound_list,,1 function identical otherwise: GetBackgroundSFXList__Fv
+0x0024EA90,XMen3/SOURCE/Gamecode/Sound.cpp,sound,Jump_Sound__FP15G_OBJECT_STRUCT,1 function identical otherwise: Jump_Sound__FP15G_OBJECT_STRUCT
+0x0024EAA8,XMen3/SOURCE/Gamecode/Sound.cpp,sound,Fall_Sound__FP15G_OBJECT_STRUCT,1 function identical otherwise: Fall_Sound__FP15G_OBJECT_STRUCT
+0x0024EAE0,XMen3/SOURCE/Gamecode/spritesUtil.cpp,texture_info,,"LoadFrontendTexture reads it as in the American build: name, type and count of 12 bytes each"
+0x0024EBA0,XMen3/SOURCE/Gamecode/spritesUtil.cpp,MAX_TEX_FILES,,LoadFrontendTexture ends its loop with it
+0x0024F0F8,,game_transition_list,,transition_list points at it where the American one points at game_transition_list
+0x0026ABE4,,lift_offset,,1 function identical otherwise: UpdateTransition__Fv
+0x0026ABEC,,lift_control_offset,,1 function identical otherwise: UpdateTransition__Fv
+0x0026ABF0,,orig_sort,,1 function identical otherwise: UpdateTransition__Fv
+0x0026ACB0,,gTest_ang_limit,,1 function identical otherwise: Update_Boned_Hair__FP15tgt_Object_Type
+0x0026ACB8,,array_memory_type,,1 function identical otherwise: Array_Initialise__FPviiiPFPv_v
+0x0026ACC8,Paradox/Async_Manager.cpp,org_size,Async_DataLoad__Fv,1 function identical otherwise: Async_DataLoad__Fv
+0x0026ACD8,,block_granularity,,1 function identical otherwise: Memory_Initialise__FPcT0
+0x0026B220,PS2/Renderer/Effects/Sprite.cpp,STATIC_SORT_PANEL,Make2DPacket__7CSpriteP15tgt_Object_TypeP12spriteinfo_sPv,1 function identical otherwise: Make2DPacket__7CSpriteP15tgt_Object_TypeP12spriteinfo_sPv
+0x0026B224,PS2/Renderer/Effects/Sprite.cpp,STATIC_SORT_FOREGROUND,Make2DPacket__7CSpriteP15tgt_Object_TypeP12spriteinfo_sPv,1 function identical otherwise: Make2DPacket__7CSpriteP15tgt_Object_TypeP12spriteinfo_sPv
+0x0026B290,,font_small,,1 function identical otherwise: TransSmall__FPPUc
+0x0026B3B8,,font_large,,1 function identical otherwise: TransLargeInc__FPPUc
+0x0026B520,,gTest_use_main_model_as_shadow,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026B524,,gTest_Update_Textures,,1 function identical otherwise: tgtStart_Draw__Fv
+0x0026B538,,SCREEN_Z,,"between SCREEN_HEIGHT and gBackgroundClear_R, which are as far apart in both programs"
+0x0026B54C,,frame_cnt,,1 function identical otherwise: tgtStart_Draw__Fv
+0x0026B550,,zero_vector,,"set_local2light_and_lightcolour and shadow_update, identical otherwise"
+0x0026B580,,dmaVIF1,,"2 functions identical otherwise: send_render_code__FPv, tgtInitGraphics__Fv"
+0x0026B584,,dmaFromSPR,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026B588,,gFog_Monk,,nothing reads it: its place in the order of the American file's variables; the numbers are others
+0x0026B7C8,,gFog_Morlock,,1 function identical otherwise: ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii
+0x0026B9D8,,gTest_tex_switch,,1 function identical otherwise: ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii
+0x0026B9DC,,TimerControl,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026BA40,,gFalloff_start,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026BA44,,gFalloff_end,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026BA48,,gShadFalloff_start,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026BA4C,,gShadFalloff_end,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026BA50,,test_sec_limit,,1 function identical otherwise: ps2DrawBasicModel__FP15tgt_Object_TypeP12MODEL_STRUCTT1i
+0x0026BA54,,test_block_clip,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026BA6C,,gTest_text_on,,1 function identical otherwise: frontend__Fv
+0x0026BA7C,,sh_offset,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026BA80,,gNearestShadow,,"nothing reads it: its place in the order of the American file's variables, and its value"
+0x0026BA84,,gTest_no_trans,,1 function identical otherwise: func_001A3850__FP15tgt_Object_TypeP12MODEL_STRUCTiii
+0x0026BAC4,,gNumSections,,1 function identical otherwise: tgtResetLoadingModels__Fv
+0x0026BAC8,,gNumHierarchies,,1 function identical otherwise: tgtResetLoadingModels__Fv
+0x0026BAD0,,gNumPmds,,1 function identical otherwise: tgtResetLoadingModels__Fv
+0x0026BAE0,,gModelTypeStart,,"2 functions identical otherwise: tgtLoadModel__FPv11MASTER_ENUMT0, tgtNew_LoadModel__FPv11MASTER_ENUMi"
+0x0026C350,PS2/Maths/ps2math.cpp,S5432,,1 function identical otherwise: _sceVu0ecossin
+0x0026C36C,,oddeven,,1 function identical otherwise: vblankHandler__Fi
+0x0026C370,,handler_error,,1 function identical otherwise: vblankHandler__Fi
+0x0026C39C,PS2/mpegmovie/ps2Movie.cpp,count,movie__FPc,1 function identical otherwise: movie__FPc
+0x0026CB3C,PS2/MemoryCard/Memcard.cpp,process_command,,1 function identical otherwise: MC_InitFE__Fv
+0x0026CB40,PS2/MemoryCard/Memcard.cpp,process_result,,"5 functions identical otherwise: MC_CardSpaceAvailable__Fv, MC_ProcessTask__Fv, MemCardAccept__Fii, MemCardFormat__Fii"
+0x0026CB80,PS2/MemoryCard/Memcard.cpp,bgcolor,McDefaultEnt__Fv,1 function identical otherwise: McDefaultEnt__Fv
+0x0026CBF0,PS2/MemoryCard/Memcard.cpp,lightcol,McDefaultEnt__Fv,1 function identical otherwise: McDefaultEnt__Fv
+0x0026CC40,PS2/MemoryCard/Memcard.cpp,srcIconName,McDefaultEnt__Fv,1 function identical otherwise: McDefaultEnt__Fv
+0x0026CCF0,,required_iop_list,,"LoadIOPModules, identical otherwise; its seven numbers are the same seven files"
+0x0026CF80,,SpaceParticleInfo,,1 function identical otherwise: TriggerDust__10DustSystemiPfff
+0x0026D160,,BarParticleInfo,,1 function identical otherwise: TriggerDust__10DustSystemiPfff
+0x0026DC30,,fx_process_control,,1 function identical otherwise: EffectSystem_ProcessDefault__FP16GS_OBJECT_STRUCT
+0x0026DCD0,,vecBlackFlash,,sixteen zeros in front of g_fGamCardVelocityMPS
+0x0026DCE0,,g_fGamCardVelocityMPS,,"the file has 13.0f, 9, 4, 10 and 0 here one behind the other, the values of the American variables; nothing uses them"
+0x0026DCE4,,g_iGamCardParticleTrailID,,see g_fGamCardVelocityMPS
+0x0026DCE8,,g_iGamCardParticleHitFloorID,,see g_fGamCardVelocityMPS
+0x0026DCEC,,g_iGamCardParticleHitCharID,,see g_fGamCardVelocityMPS
+0x0026DCF0,,g_pGamCardGenerator,,see g_fGamCardVelocityMPS
+0x0026DD00,,g_KillEffects_f,,"ClearAllFX, identical otherwise: it sets it to 4 and clears it at its end"
+0x0026DD08,,FX_BASTION_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DD20,,FX_BEAST_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DD30,,FX_BISHOP_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DD40,,FX_BLOB_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DD50,,FX_BPSYLOC_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DD60,,FX_CYCLOPS_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DD70,,FX_DARKPHO_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DDE0,,FX_FORGE_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DE38,,FX_GAMBIT_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DE80,,FX_HAVOK_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DEA8,,FX_JUGGERN_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DEB8,,FX_LADYDEA_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DEC8,,FX_MAGNETO_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DF10,,FX_MYSTIQU_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DF20,,FX_NIGHTCR_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DF30,,FX_PHOENIX_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DFA0,,FX_PSYLOCK_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DFB0,,FX_PYRO_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DFC0,,FX_ROGUE_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DFD0,,FX_SABRETO_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DFE0,,FX_SENTINA_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026DFF0,,FX_SENTINB_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026E020,,FX_STORM_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026E048,,FX_TOAD_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026E058,,FX_WOLVERI_FileList,,1 function identical otherwise: FX_LoadCharacterModels__FiiUi
+0x0026E064,XMen3/SOURCE/Gamecode/newfx_main.cpp,bMessageSent,GetCharParticleFXContainer__Fii,1 function identical otherwise: GetCharParticleFXContainer__Fii
+0x0026E068,XMen3/SOURCE/Gamecode/newfx_main.cpp,bMessageSent,GetCharGSObjFXContainer__Fii,1 function identical otherwise: GetCharGSObjFXContainer__Fii
+0x0026E080,,ManhattanParticleEffectLookup,,1 function identical otherwise: ArenaParticles_StartEffect__F22_ARENA_PARTICLE_EFFECTPfT1iPvPFP19_ARENA_PARTICLE_GEN_vT5
+0x0026E2C0,,SavageParticleEffectLookup,,1 function identical otherwise: ArenaParticles_StartEffect__F22_ARENA_PARTICLE_EFFECTPfT1iPvPFP19_ARENA_PARTICLE_GEN_vT5
+0x0026E4B8,,XMansionParticleEffectLookup,,1 function identical otherwise: ArenaParticles_StartEffect__F22_ARENA_PARTICLE_EFFECTPfT1iPvPFP19_ARENA_PARTICLE_GEN_vT5
+0x0026E768,,DangerParticleEffectLookup,,1 function identical otherwise: ArenaParticles_StartEffect__F22_ARENA_PARTICLE_EFFECTPfT1iPvPFP19_ARENA_PARTICLE_GEN_vT5
+0x0026EA38,,SpaceParticleEffectLookup,,1 function identical otherwise: ArenaParticles_StartEffect__F22_ARENA_PARTICLE_EFFECTPfT1iPvPFP19_ARENA_PARTICLE_GEN_vT5
+0x0026EB10,,MorlockParticleEffectLookup,,1 function identical otherwise: ArenaParticles_StartEffect__F22_ARENA_PARTICLE_EFFECTPfT1iPvPFP19_ARENA_PARTICLE_GEN_vT5
+0x0026EE28,,CitadelParticleEffectLookup,,1 function identical otherwise: ArenaParticles_StartEffect__F22_ARENA_PARTICLE_EFFECTPfT1iPvPFP19_ARENA_PARTICLE_GEN_vT5
+0x0026EF70,,EgyptParticleEffectLookup,,1 function identical otherwise: ArenaParticles_StartEffect__F22_ARENA_PARTICLE_EFFECTPfT1iPvPFP19_ARENA_PARTICLE_GEN_vT5
+0x0026F148,,BarParticleEffectLookup,,1 function identical otherwise: ArenaParticles_StartEffect__F22_ARENA_PARTICLE_EFFECTPfT1iPvPFP19_ARENA_PARTICLE_GEN_vT5
+0x0026FB68,,vol_sprite_id,,1 function identical otherwise: UpdateVolMeter__FP6T_Menuii
+0x0026FB74,,gVolMeter,,1 function identical otherwise: UpdateVolSprite__FP16GS_OBJECT_STRUCTi
+0x0026FBC0,XMen3/SOURCE/Gamecode/fe_camera.cpp,fCameraZoomOutZ,,1 function identical otherwise: GetFeCamZoomOutZ__Fv
+0x0026FBC8,XMen3/SOURCE/Gamecode/fe_camera.cpp,fCameraZoomSpeed,,"between fCameraZoomInZ and g_LoadedCharModel, which are as far apart in both programs"
+0x0026FBD8,,g_UnLockDlg,,"5 functions identical otherwise: InitUnLockDlg__Fv, UnLockAll__Fv, check_unlock_character__Fv, check_unlockmap__Fv"
+0x00270170,,g_bCharLockInfo,,"3 functions identical otherwise: check_unlock_character__Fv, feIsCharLocked__Fi, func_001D11D8__Fv"
+0x00270368,,g_bSkinLockInfo,,"3 functions identical otherwise: IsSkinUnlocked__Fi, check_unlockskin__Fv, func_001D1420__Fv"
+0x00270430,,charOutfit,,1 function identical otherwise: InitCharInfo__FP6T_Menu
+0x00270610,XMen3/SOURCE/Gamecode/fe_draw.cpp,fe_text,,"17 of 29 uses in 14 functions, and the table begins with the same texts as the American one: main, story, arcade, versus, survival, tournament"
+0x00270E40,,menu_addr,,"a table of 17 pointers to menus, 5 of them known, in the American order"
+0x00270E98,,option_menu_pos,,1 function identical otherwise: draw_option_menu__FP6T_Menuii
+0x00270ED8,,opt_disp_name,,1 function identical otherwise: draw_option_menu__FP6T_Menuii
+0x00270FB0,XMen3/SOURCE/Gamecode/fe_draw.cpp,audio_mode_text_idx,draw_audio_menu__FP6T_Menu,1 function identical otherwise: draw_audio_menu__FP6T_Menu
+0x00270FC0,XMen3/SOURCE/Gamecode/fe_draw.cpp,diff_level,draw_game_option_menu__FP6T_Menu,1 function identical otherwise: draw_game_option_menu__FP6T_Menu
+0x00270FE8,XMen3/SOURCE/Gamecode/fe_draw.cpp,cfgset_name,draw_ccfg_menu__FP6T_Menu,1 function identical otherwise: draw_ccfg_menu__FP6T_Menu
+0x00271164,,G_fade_out_f,,1 function identical otherwise: menu_func__FP6T_Menu
+0x002711E0,,vers_option_menu,,"3 functions identical otherwise: func_001E25F8__FP6T_Menui, func_001E26A8__FP6T_Menui, setGameCharParam__FP6T_Menui"
+0x002713C0,,g_sVersOptionInfo,,"10 functions identical otherwise: SelectOpp__FP6T_Menu, acad_func__FP6T_Menu, arcade_func__FP6T_Menu, func_001E2418__FP6T_Menui"
+0x002713D4,,old_menu,,"4 functions identical otherwise: Draw_Front__FP6T_Menu, SetFrontendRunState__Fv, frontend__Fv, func_001D28E0__FP6T_Menu"
+0x002713D8,,curr_menu,,1 function identical otherwise: sub_menu_func__FP6T_Menu
+0x002713E0,,g_eArenaType,,1 function identical otherwise: setGameArena__FP6T_Menui
+0x002713F8,,g_ArenaLockInfo,,"2 functions identical otherwise: IsArenaLocked__Fi, check_unlockmap__Fv"
+0x00271448,,g_BigArenaTexId,,"2 functions identical otherwise: check_unlockmap__Fv, setBigArenaTex__FP6T_Menu"
+0x002714A0,,g_SubArena,,1 function identical otherwise: setGameArena__FP6T_Menui
+0x002714F0,,g_SubArenaName,,1 function identical otherwise: draw_arena_menu__FP6T_Menu
+0x00271780,XMen3/SOURCE/Gamecode/fe_menu.cpp,loading_menu,,"equal to the American one but for the numbers of texts: loading_spr_lst, draw_title_menu, title_func; it is the first menu of the file"
+0x00271AA0,,acad_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00271B68,,acad_mode_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00271C30,,stor_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00271CF8,,arcade_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00271DC0,XMen3/SOURCE/Gamecode/fe_menu.cpp,arcade_option_menu,,"its pFunc is arcade_option_func; it stands between arcade_menu and surv_menu, as in the American build"
+0x00271E88,,surv_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00271F50,,surv_result_menu,,"menu_addr points at it, at the place where the American table has it"
+0x002721A8,XMen3/SOURCE/Gamecode/fe_menu.cpp,sub_arena_menu,,"its pFunc is SubArenaFunc; it stands between arena_menu and opt_menu, as in the American build"
+0x00272270,,opt_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00272338,,audio_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00272400,,scr_adj_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00272590,,game_option_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00272720,,mc_menu,,"menu_addr points at it, at the place where the American table has it"
+0x002728B0,,records_menu,,"menu_addr points at it, at the place where the American table has it"
+0x00272978,XMen3/SOURCE/Gamecode/fe_menu.cpp,Fmv_test_menu,,"its pFunc is records_func; it stands behind records_menu, as in the American build"
+0x00272BA0,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,loading_spr_lst,,"loading_menu points at it, as in the American build; 5 entries"
+0x00272D30,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,pal_loading_spr_lst,,"what func_001EB0A8 gives loading_menu with G_Pal_Flag in place of loading_spr_lst; it follows it, as in the American build"
+0x00273730,,main_spr_lst,,main_menu points at it where the American one points at main_spr_lst
+0x00274090,,ccfg_spr_lst,,ccfg_menu points at it where the American one points at ccfg_spr_lst
+0x00274630,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,acad_spr_lst,,"one entry, the end, between ccfg_spr_lst and audio_spr_lst, as in the American build"
+0x00274680,,audio_spr_lst,,audio_menu points at it where the American one points at audio_spr_lst
+0x00275120,,scr_adj_lst,,scr_adj_menu points at it where the American one points at scr_adj_lst
+0x00275580,,mem_spr_lst,,mc_menu points at it where the American one points at mem_spr_lst
+0x00275AD0,,option_spr_lst,,opt_menu points at it where the American one points at option_spr_lst
+0x00276520,,bg_spr_lst,,title_menu points at it where the American one points at bg_spr_lst
+0x002766B0,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,pal_bg_spr_lst,,"what menu_init takes with G_Pal_Flag in place of bg_spr_lst; it follows it, as in the American build"
+0x00276908,,g_LastGsObjNum,,1 function identical otherwise: feInitLoadMesh__Fv
+0x00276DF8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalActivisionStr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ACTIVISN_STR
+0x00276E18,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalParadoxStr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_PXLOGO_STR
+0x00276E38,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalIntroStr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_INTRO_STR
+0x00276E58,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalCreditsStr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_CREDITS_STR
+0x00276E98,XMen3/SOURCE/Gamecode/fmv_play.cpp,ActivisionStr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ACTIVISN_STR
+0x00276EB8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ParadoxStr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_PXLOGO_STR
+0x00276ED8,XMen3/SOURCE/Gamecode/fmv_play.cpp,IntroStr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_INTRO_STR
+0x00276EF8,XMen3/SOURCE/Gamecode/fmv_play.cpp,CreditsStr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_CREDITS_STR
+0x00276F18,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv01,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY01_STR
+0x00276F38,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv02,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY02_STR
+0x00276F58,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv03,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY03_STR
+0x00276F78,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv04,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY04_STR
+0x00276F98,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv05,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY05_STR
+0x00276FB8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv06,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY06_STR
+0x00276FD8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv07,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY07_STR
+0x00276FF8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv08,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY08_STR
+0x00277018,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv09,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY09_STR
+0x00277038,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv10,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY10_STR
+0x00277098,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv12,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY12_STR
+0x002770B8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv13,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY13_STR
+0x002770D8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv14,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY14_STR
+0x00277118,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalStoryFmv15,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY15_STR
+0x00277158,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeCyc,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_CYC_STR
+0x00277178,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeWol,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_WOL_STR
+0x00277198,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeGam,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_GAM_STR
+0x002771B8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeSto,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_STO_STR
+0x002771D8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeBea,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_BEA_STR
+0x002771F8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadePho,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_PHO_STR
+0x00277218,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeToa,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_TOA_STR
+0x00277238,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeMys,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_MYS_STR
+0x00277258,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeSab,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_SAB_STR
+0x00277278,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeMag,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_MAG_STR
+0x00277298,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeNig,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_NIG_STR
+0x002772B8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeRog,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_ROG_STR
+0x002772D8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeFor,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE00_ARC_FOR_STR
+0x002772F8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeJug,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_JUG_STR
+0x00277318,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadePsy,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_PSY_STR
+0x00277338,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeHav,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_HAV_STR
+0x00277358,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeLad,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_LAD_STR
+0x00277378,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeBps,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_BET_STR
+0x00277398,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeBis,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_BIS_STR
+0x002773B8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeDar,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_DAR_STR
+0x002773D8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeSna,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_SNA_STR
+0x002773F8,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeSnb,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_SNB_STR
+0x00277418,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeBas,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_BAS_STR
+0x00277438,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadeBlo,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_BLO_STR
+0x00277458,XMen3/SOURCE/Gamecode/fmv_play.cpp,PalArcadePyr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_ARCADE01_ARC_PYR_STR
+0x00277478,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv01,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY01_STR
+0x00277498,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv02,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY02_STR
+0x002774B8,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv03,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY03_STR
+0x002774D8,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv04,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY04_STR
+0x002774F8,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv05,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY05_STR
+0x00277518,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv06,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY06_STR
+0x00277538,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv07,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY07_STR
+0x00277558,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv08,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY08_STR
+0x00277578,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv09,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY09_STR
+0x00277598,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv10,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY10_STR
+0x002775F8,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv12,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY12_STR
+0x00277618,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv13,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY13_STR
+0x00277638,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv14,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY14_STR
+0x00277678,XMen3/SOURCE/Gamecode/fmv_play.cpp,StoryFmv15,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY15_STR
+0x002776B8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeCyc,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_CYC_STR
+0x002776D8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeWol,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_WOL_STR
+0x002776F8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeGam,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_GAM_STR
+0x00277718,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeSto,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_STO_STR
+0x00277738,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeBea,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_BEA_STR
+0x00277758,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadePho,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_PHO_STR
+0x00277778,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeToa,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_TOA_STR
+0x00277798,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeMys,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_MYS_STR
+0x002777B8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeSab,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_SAB_STR
+0x002777D8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeMag,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_MAG_STR
+0x002777F8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeNig,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_NIG_STR
+0x00277818,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeRog,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_ROG_STR
+0x00277838,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeFor,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE00_ARC_FOR_STR
+0x00277858,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeJug,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_JUG_STR
+0x00277878,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadePsy,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_PSY_STR
+0x00277898,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeHav,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_HAV_STR
+0x002778B8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeLad,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_LAD_STR
+0x002778D8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeBps,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_BET_STR
+0x002778F8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeBis,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_BIS_STR
+0x00277918,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeDar,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_DAR_STR
+0x00277938,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeSna,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_SNA_STR
+0x00277958,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeSnb,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_SNB_STR
+0x00277978,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeBas,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_BAS_STR
+0x00277998,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadeBlo,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_BLO_STR
+0x002779B8,XMen3/SOURCE/Gamecode/fmv_play.cpp,ArcadePyr,,the film with this name: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_ARCADE01_ARC_PYR_STR
+0x00277B74,,gSecretTime,,1 function identical otherwise: frontend__Fv
+0x00277B76,,gSecretCurrButton,,"3 functions identical otherwise: frontend__Fv, func_001EAD60__Fi, func_001EAE18__Fv"
+0x00277B7C,,g_ShowDlgTime,,1 function identical otherwise: UnLockAll__Fv
+0x00277B80,,g_MapUnLock_f,,1 function identical otherwise: check_unlockmap__Fv
+0x00277B94,,G_str_play_f,,"3 functions identical otherwise: func_001DE498__FP6T_Menu, menu_func__FP6T_Menu, menu_init__FP6T_Menu"
+0x00277BB8,XMen3/SOURCE/Gamecode/Frontend.cpp,bMenuOut,frontend__Fv,1 function identical otherwise: frontend__Fv
+0x00278598,,g_StoryFMVInfo,,1 function identical otherwise: StoryOutroMoviePlay__Fi
+0x002791CC,XMen3/SOURCE/Gamecode/story.cpp,iFlag,IGM_Do_Practice_Options__Fii,1 function identical otherwise: IGM_Do_Practice_Options__Fii
+0x00279218,,pBis_Charge_Lookup,,1 function identical otherwise: Swap_Bishop_Charge_Attack__FP15G_OBJECT_STRUCTi
+0x002792C0,,cloak_subset_magneto,,"func_00131E98, character 9"
+0x00279310,,g_Nig4_Anim_Lookup,,1 function identical otherwise: Update_Nightcrawler_Level_4_Super__Fiiii
+0x002793A0,,Rogue_Steal_List,,1 function identical otherwise: Check_Rogue_Steal__FP15G_OBJECT_STRUCTi
+0x002B57B8,,_ctype_,,1 function identical otherwise: strFileOpen__FP7StrFilePc
+0x002B6C40,,get_up_count,,1 function identical otherwise: upd_anim2__Fv
+0x002B6C48,,show_anim_once_f,,"move_xz, identical otherwise"
+0x002B6C58,,gNoShadows,,"main_loop, identical otherwise"
+0x002B6C84,,loading_file,,1 function identical otherwise: SetKeepData__Fi
+0x002B6CB0,,camera_effect_adjust_y,,1 function identical otherwise: CalculateTargetPosition__FPfN20
+0x002B6CC4,,target_yrot,,1 function identical otherwise: CalculateCameraPosition__Fv
+0x002B6CDC,,cam,,1 function identical otherwise: CannedCameraControl__Fv
+0x002B6CEC,,G_Canned_Camera_Animation,,1 function identical otherwise: CannedCameraControl__Fv
+0x002B6CF0,,dir_base,,1 function identical otherwise: CannedCameraControl__Fv
+0x002B6CF4,,target_ypos,,1 function identical otherwise: Position_Camera__Fv
+0x002B6D20,,hit_power,,"5 functions identical otherwise: DisplayHitInfo__Fii, LoadPracticeData__Fv, check_throw__Fv, update_kill_meter__Fiiiii"
+0x002B6D34,,g_Last_Collision_Offset,,1 function identical otherwise: Uncollide__Fv
+0x002B6D40,,wall_collision_angle,,"it fits into the gap of 8 bytes behind g_Merged_Collision_Offset, as in the American build; nothing uses it"
+0x002B6D48,,Victim_f,,1 function identical otherwise: Uncollide__Fv
+0x002B6D4C,,g_Do_Ceiling_Collision,,"main_loop, identical otherwise"
+0x002B6D64,,G_Dont_Face,,1 function identical otherwise: Turn_To2__FfP15G_OBJECT_STRUCTi
+0x002B6D68,,bad_button_count,,1 function identical otherwise: do_combo__FiP15G_OBJECT_STRUCTi
+0x002B6D6C,,bad_button,,1 function identical otherwise: do_combo__FiP15G_OBJECT_STRUCTi
+0x002B6D70,,killer_pause_count,,1 function identical otherwise: Control__Fv
+0x002B6D78,,victims_pause_count,,1 function identical otherwise: Control__Fv
+0x002B6D7C,,G_ai_hold_f,,1 function identical otherwise: Control__Fv
+0x002B6D94,,nosky_f,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6D98,,milestone_f,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6D9C,,high_res,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6DA0,,milestone_kill_f,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6DA8,,fast_to_kills_f,,1 function identical otherwise: Local_Set_Flags__Fv
+0x002B6DAC,,test_attack_delay_f,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6DB4,,iInfinite_Counters_f,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6DC0,,show_padd_f,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6DC4,,gShowSuperNumbers_f,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6DD4,,start_ai_on_f,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6DD8,,dta_header_mismatch_f,,"Set_Flags, identical otherwise: it stores in the American order, and the variables in between are known"
+0x002B6DEC,,__sngLargeFont,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B6DF0,,__sngSmallFont,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B6DF4,,G_Text_Sort_Adjust,,1 function identical otherwise: UpdatePanel__Fv
+0x002B6E00,,__sng_ClassChunkContainer,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B6E04,,__sng_ClassVarLink,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B6E08,,__sng_ClassGamePhysic,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B6E0C,,__sng_ClassDustSystem,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B6E20,,load_camera_info,,1 function identical otherwise: LoadArenaCameras__Fv
+0x002B6E48,,node_array_p,,1 function identical otherwise: unload_nodes__Fv
+0x002B6E74,,door_open_effect_channel_1,,1 function identical otherwise: StartCourtDoorsOpeningSound__Fv
+0x002B6E78,,door_open_effect_channel_2,,1 function identical otherwise: StartCourtDoorsOpeningSound__Fv
+0x002B6E7C,,door_slide_effect_channel_1,,1 function identical otherwise: StartCourtDoorsSlidingSound__Fv
+0x002B6E80,,door_slide_effect_channel_2,,1 function identical otherwise: StartCourtDoorsSlidingSound__Fv
+0x002B6EA8,,BORDER_HEIGHT,,"2 functions identical otherwise: SlideWideScreenOn__Fv, UpdateWideScreenObjects__FP16GS_OBJECT_STRUCT"
+0x002B6EC4,,G_Skip_Frame,,"main_loop, identical otherwise"
+0x002B6EC8,,font_loaded_f,,"GameMain, identical otherwise"
+0x002B6ED8,,gWins,,"GameMain, identical otherwise"
+0x002B6F24,,super_combo_f,,"2 functions identical otherwise: start_anim3__FP15G_OBJECT_STRUCTi, when_hit__Fiiii"
+0x002B7014,,bootstrap_demo_f,,1 function identical otherwise: check_bootstrap_timeout__Fv
+0x002B7018,,bootstrap_mode,,1 function identical otherwise: check_bootstrap_timeout__Fv
+0x002B7024,,pad_record_f,,1 function identical otherwise: update_kill_meter__Fiiiii
+0x002B7028,,pad_playback_f,,1 function identical otherwise: update_kill_meter__Fiiiii
+0x002B7080,,practice_opponent,,"GameMain, identical otherwise"
+0x002B709C,,gTest_cloth_type,,1 function identical otherwise: Cloth_Hair_Menu__Fv
+0x002B70A0,,gTest_cloth_char,,1 function identical otherwise: Cloth_Hair_Menu__Fv
+0x002B70C8,,g_Sprite_Flash_Loop,,1 function identical otherwise: Start_Sprite_Flash__FP16GS_OBJECT_STRUCT12enFLASH_TYPE
+0x002B70D0,,load_panel_texture_info,,1 function identical otherwise: LoadPanelTextures__Fi
+0x002B7110,,gTest_spline_avoid_corners,,1 function identical otherwise: Spline_TimeTranslateGS__FiiP18_GAME_CHUNK_SPLINEP16GS_OBJECT_STRUCTiG24_PMEVar_EventSplineFlags
+0x002B7118,,g_Last_Frames_Camera_f,,1 function identical otherwise: TR_Kill_Trail__FP9_TR_Traili
+0x002B712C,,g_last_transition_time,,1 function identical otherwise: CheckForTransition__FP15G_OBJECT_STRUCTT0
+0x002B7148,,WallIntersectionZ,,1 function identical otherwise: Intersect_Lines__FPfN30
+0x002B7160,,gNum_collision_checks,,"3 functions identical otherwise: Get_Bones_Pos_For_Deflection__FiiP15tgt_Object_Type, Update_Boned_Hair__FP15tgt_Object_Type, Update_Cloak__FP15tgt_Object_Type"
+0x002B7164,,gCloth_rand_wind,,"2 functions identical otherwise: Update_Boned_Hair__FP15tgt_Object_Type, Update_Cloak__FP15tgt_Object_Type"
+0x002B71B0,,g_RAMeshNum,,1 function identical otherwise: RenderAllMeshes__12CMeshManagerP20STRUCT_RENDER_OBJECTii
+0x002B71B4,,__sng_MeFile,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B71CC,,g_nTex,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002B71F0,,g_nTim2SizeHack,,1 function identical otherwise: ReadTIM2File__15CTextureManagerPcP18texturecontainer_s
+0x002B720C,,gTestMaxCacheUsed,,1 function identical otherwise: SetMatrixVifEnd__Fv
+0x002B7210,,gPrevious_Shad_Render_flag,,"2 functions identical otherwise: SetShadowVIFPkt__FP20MODEL_SECTION_STRUCTP12MODEL_STRUCTPUii, ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii"
+0x002B7218,,gTest_Off_Sprite,,1 function identical otherwise: tgtDraw_Object__FP15tgt_Object_Type
+0x002B721C,,gTestRenderedPolyTotal,,1 function identical otherwise: ps2CreateModelPackets__Fv
+0x002B7220,,gTestRenderedVertexTotal,,1 function identical otherwise: ps2CreateModelPackets__Fv
+0x002B7224,,cur_alias,,1 function identical otherwise: func_001A10A8__Fv
+0x002B7228,,gTest_backlight,,1 function identical otherwise: anti_alias_or_blur__Fv
+0x002B722C,,gTestUpTextures,,"2 functions identical otherwise: ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii, tgtStart_Draw__Fv"
+0x002B7230,,gTestAllTextures,,"2 functions identical otherwise: ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii, tgtStart_Draw__Fv"
+0x002B7234,,gShadow_Alpha,,1 function identical otherwise: shadow_update__Fixf
+0x002B7238,,gTransparent_sections_count,,"2 functions identical otherwise: ClipFindBoundsMaybeFindTransparency__FP12MODEL_STRUCTiPP20MODEL_SECTION_STRUCTiPii, func_001A3850__FP15tgt_Object_TypeP12MODEL_STRUCTiii"
+0x002B723C,,n_blocking_sections,,1 function identical otherwise: func_001A3850__FP15tgt_Object_TypeP12MODEL_STRUCTiii
+0x002B7240,,gTestActive,,1 function identical otherwise: func_001A3850__FP15tgt_Object_TypeP12MODEL_STRUCTiii
+0x002B7244,,gTestInActive,,1 function identical otherwise: func_001A3850__FP15tgt_Object_TypeP12MODEL_STRUCTiii
+0x002B7248,,gTestFull,,1 function identical otherwise: func_001A3850__FP15tgt_Object_TypeP12MODEL_STRUCTiii
+0x002B7250,,gPrevious_Render_flag,,1 function identical otherwise: ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii
+0x002B7254,,gSubAlpha,,1 function identical otherwise: ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii
+0x002B7258,,gTest_Hide_Alpha_Objects,,1 function identical otherwise: ps2DrawBasicModel__FP15tgt_Object_TypeP12MODEL_STRUCTT1i
+0x002B725C,,ASPECT_RATIO_X,,1 function identical otherwise: ps2Init_View__Fv
+0x002B7260,,ASPECT_RATIO_Y,,1 function identical otherwise: ps2Init_View__Fv
+0x002B7264,,gTest_no_half_pixel_source,,1 function identical otherwise: ps2Init_View__Fv
+0x002B7268,,LoadScreenUpdates,,1 function identical otherwise: LoadingScreenUpdateCallback__Fi
+0x002B72D4,,gNumberBackgroundTextures,,1 function identical otherwise: new_load_texture_sections__FiPcii
+0x002B72D8,,gStartBackgroundTextures,,1 function identical otherwise: new_load_texture_sections__FiPcii
+0x002B72E4,,gTest_Alpha_Textures_size,,1 function identical otherwise: calc_texture_upload__FP20MODEL_SECTION_STRUCTPcii
+0x002B72E8,,gTest_Alpha_Textures_num,,1 function identical otherwise: calc_texture_upload__FP20MODEL_SECTION_STRUCTPcii
+0x002B72EC,,gTest_biggest_stream_code,,1 function identical otherwise: tgtResetLoadingModels__Fv
+0x002B72F4,,gTestMaxTexturesPerObject,,1 function identical otherwise: find_textures_used_vert_alpha_set__FP20MODEL_SECTION_STRUCTP19_MEChunkTriMeshData
+0x002B7300,,gLoadModelAndTexturesStartHighMemory,,1 function identical otherwise: tgtDeAllocateLoadedData__Fv
+0x002B7304,,gNoMip_Count,,1 function identical otherwise: SetupBackgroundSectionTexture__FiP16_VarList_Texturei
+0x002B7308,,__sngArena_Light_Defs,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B730C,,__sndummy,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B732C,,wad_hdr_ptr,,1 function identical otherwise: Init_WAD_Table__Fv
+0x002B7338,,wad_file_info,,1 function identical otherwise: GetCDFileSize__Fi
+0x002B7340,,HD_file_id,,"2 functions identical otherwise: GetHDFileSize__Fi, StartAsyncHDLoad__FPc"
+0x002B7344,,HD_file_length,,"2 functions identical otherwise: GetHDFileSize__Fi, StartAsyncHDLoad__FPc"
+0x002B7360,,readBufData,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B7364,,mpegWork,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B7368,,viBufData,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B736C,,viBufTag,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B7370,,timeStamp,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B7374,,audioBuff,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B7378,,voBufData,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B7380,,voBufTag,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B7384,,defStack,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B738C,,videoDecStack,,"2 functions identical otherwise: __static_initialization_and_destruction_0, initAll__FPc"
+0x002B7394,,__snmovie_buffers,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B73D8,,__sngFeCamFile,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B73FC,,__snvers_spr_lst,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B7400,,__snpal_vers_spr_lst,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B7404,,__snarena_spr_lst,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B7408,,__snpal_arena_spr_lst,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x002B7480,XMen3/SOURCE/Gamecode/Backgrnd.cpp,players_light,,1 function identical otherwise: Initialise_Background__Fv
+0x002B7804,XMen3/SOURCE/Gamecode/collide.cpp,wall_hit_x,,1 function identical otherwise: DoWallShock__FP15G_OBJECT_STRUCT
+0x002B7808,XMen3/SOURCE/Gamecode/collide.cpp,wall_hit_z,,1 function identical otherwise: DoWallShock__FP15G_OBJECT_STRUCT
+0x002B7D70,XMen3/SOURCE/Gamecode/INTRO.cpp,start_intro_end_frame,GameIntroductionMini__Fv,1 function identical otherwise: GameIntroductionMini__Fv
+0x002B7D74,XMen3/SOURCE/Gamecode/INTRO.cpp,cam_seq,GameIntroductionMini__Fv,1 function identical otherwise: GameIntroductionMini__Fv
+0x002B7D78,XMen3/SOURCE/Gamecode/INTRO.cpp,start_intro_end_frame,GameIntroduction__Fv,1 function identical otherwise: GameIntroduction__Fv
+0x002B7D84,XMen3/SOURCE/Gamecode/INTRO.cpp,cam_seq,GameIntroduction__Fv,1 function identical otherwise: GameIntroduction__Fv
+0x002B805C,XMen3/SOURCE/Gamecode/Practice.cpp,practice_damage,,"2 functions identical otherwise: DisplayHitInfo__Fii, LoadPracticeData__Fv"
+0x002B8064,XMen3/SOURCE/Gamecode/rounds.cpp,player_1_end_frame,RoundEndNormalSequence__Fv,1 function identical otherwise: RoundEndNormalSequence__Fv
+0x002B8068,XMen3/SOURCE/Gamecode/rounds.cpp,player_2_end_frame,RoundEndNormalSequence__Fv,1 function identical otherwise: RoundEndNormalSequence__Fv
+0x002B806C,XMen3/SOURCE/Gamecode/rounds.cpp,sequence_end_frame,RoundEndNormalSequence__Fv,1 function identical otherwise: RoundEndNormalSequence__Fv
+0x002B8070,XMen3/SOURCE/Gamecode/rounds.cpp,cam_seq,RoundEndNormalSequence__Fv,1 function identical otherwise: RoundEndNormalSequence__Fv
+0x002B8074,XMen3/SOURCE/Gamecode/rounds.cpp,player_1_end_frame,RoundEndTimerSequence__Fv,1 function identical otherwise: RoundEndTimerSequence__Fv
+0x002B8078,XMen3/SOURCE/Gamecode/rounds.cpp,player_2_end_frame,RoundEndTimerSequence__Fv,1 function identical otherwise: RoundEndTimerSequence__Fv
+0x002B807C,XMen3/SOURCE/Gamecode/rounds.cpp,sequence_end_frame,RoundEndTimerSequence__Fv,1 function identical otherwise: RoundEndTimerSequence__Fv
+0x002B8080,XMen3/SOURCE/Gamecode/rounds.cpp,cam_seq,RoundEndTimerSequence__Fv,1 function identical otherwise: RoundEndTimerSequence__Fv
+0x002B8084,XMen3/SOURCE/Gamecode/rounds.cpp,player_1_end_frame,RoundDrawTimerSequence__Fv,1 function identical otherwise: RoundDrawTimerSequence__Fv
+0x002B8088,XMen3/SOURCE/Gamecode/rounds.cpp,player_2_end_frame,RoundDrawTimerSequence__Fv,1 function identical otherwise: RoundDrawTimerSequence__Fv
+0x002B808C,XMen3/SOURCE/Gamecode/rounds.cpp,sequence_end_frame,RoundDrawTimerSequence__Fv,1 function identical otherwise: RoundDrawTimerSequence__Fv
+0x002B8090,XMen3/SOURCE/Gamecode/rounds.cpp,cam_seq,RoundDrawTimerSequence__Fv,1 function identical otherwise: RoundDrawTimerSequence__Fv
+0x002B80A0,Paradox/Anim/pxAnimate.cpp,tween_to_model,,1 function identical otherwise: tgtGet_Frame_Offsets__FP15tgt_Object_TypeiiPiN23
+0x002B9190,Paradox/Anim/pxAnimate.cpp,tween_to_pmds,,1 function identical otherwise: tgtGet_Frame_Offsets__FP15tgt_Object_TypeiiPiN23
+0x002BADB8,Paradox/Anim/pxAnimate.cpp,animation_name_table,,1 function identical otherwise: Use_Animations__FPcPPc
+0x002BEBF0,,_gp,,1 function identical otherwise: initAll__FPc
+0x002DB6C8,Tools/ParadoxME/PME_Source/MEFile.cpp,level,InitialiseChunk__6MEFileP16MEChunkDummyData,1 function identical otherwise: InitialiseChunk__6MEFileP16MEChunkDummyData
+0x002DBBD0,Paradox/Memory_Manager.cpp,alloc_block_f,,1 function identical otherwise: Memory_Initialise__FPcT0
+0x002DBBF0,PS2/Renderer/Effects/meshdraw.cpp,lrpx,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBBF8,PS2/Renderer/Effects/meshdraw.cpp,numreject,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC00,PS2/Renderer/Effects/meshdraw.cpp,endsize,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC04,PS2/Renderer/Effects/meshdraw.cpp,fQ,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC08,PS2/Renderer/Effects/meshdraw.cpp,fBacklerp,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC0C,PS2/Renderer/Effects/meshdraw.cpp,pTex,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC10,PS2/Renderer/Effects/meshdraw.cpp,pTex2,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC18,PS2/Renderer/Effects/meshdraw.cpp,prim,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC20,PS2/Renderer/Effects/meshdraw.cpp,pStrip,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC24,PS2/Renderer/Effects/meshdraw.cpp,pVertices,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC40,PS2/Renderer/Effects/meshdraw.cpp,pfVertex,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC50,PS2/Renderer/Effects/meshdraw.cpp,pfST,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC60,PS2/Renderer/Effects/meshdraw.cpp,vecBacklerp,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC70,PS2/Renderer/Effects/meshdraw.cpp,vecLerp,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC80,PS2/Renderer/Effects/meshdraw.cpp,vecAngs,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBC90,PS2/Renderer/Effects/meshdraw.cpp,piVertex,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBCA0,PS2/Renderer/Effects/meshdraw.cpp,pnColor,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBCB0,PS2/Renderer/Effects/meshdraw.cpp,fColor,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBCC0,PS2/Renderer/Effects/meshdraw.cpp,fLoc,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBCD0,PS2/Renderer/Effects/meshdraw.cpp,pfBoxs,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBD50,PS2/Renderer/Effects/meshdraw.cpp,matLight,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBD90,PS2/Renderer/Effects/meshdraw.cpp,matLightColor,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBE10,PS2/Renderer/Effects/meshdraw.cpp,matRotSub,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBE50,PS2/Renderer/Effects/meshdraw.cpp,matRotScale,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBEA4,PS2/Renderer/Effects/meshdraw.cpp,nLastPacket,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x002DBEC0,PS2/Renderer/ps2_3dfont.cpp,matWork,Render3DFont__7C3DFontP8STR_INFO,1 function identical otherwise: Render3DFont__7C3DFontP8STR_INFO
+0x002DBF00,PS2/Renderer/ps2_3dfont.cpp,matRot,Render3DFont__7C3DFontP8STR_INFO,1 function identical otherwise: Render3DFont__7C3DFontP8STR_INFO
+0x002DBF40,PS2/Renderer/ps2_3dfont.cpp,matLocalWorld,Render3DFont__7C3DFontP8STR_INFO,1 function identical otherwise: Render3DFont__7C3DFontP8STR_INFO
+0x002DBF80,PS2/Renderer/ps2_3dfont.cpp,matLocalScreen,Render3DFont__7C3DFontP8STR_INFO,1 function identical otherwise: Render3DFont__7C3DFontP8STR_INFO
+0x002DC000,PS2/mpegmovie/audiodec.cpp,_0_buf,,1 function identical otherwise: audioDecCreate__FP8AudioDecPUcii
+0x002DC804,PS2/MemoryCard/Memcard.cpp,free,MemCardAccept__Fii,1 function identical otherwise: MemCardAccept__Fii
+0x002DC808,PS2/MemoryCard/Memcard.cpp,format,MemCardAccept__Fii,1 function identical otherwise: MemCardAccept__Fii
+0x002DC80C,PS2/MemoryCard/Memcard.cpp,fd,MemCardCreateGame__Fii,1 function identical otherwise: MemCardCreateGame__Fii
+0x002DCC78,XMen3/SOURCE/Gamecode/fe_draw.cpp,key_text,draw_key_setting_menu__FP6T_Menuii,1 function identical otherwise: draw_key_setting_menu__FP6T_Menuii
+0x002DCCA0,XMen3/SOURCE/Gamecode/fe_draw.cpp,key_text,draw_key_preset_menu__FP6T_Menuii,1 function identical otherwise: draw_key_preset_menu__FP6T_Menuii
+0x002E9518,,g_Diff_Global,,1 function identical otherwise: Menu_New_AI__Fv
+0x002E9578,,g_Diff_Stage,,1 function identical otherwise: Menu_New_AI__Fv
+0x0032A098,,gBlurEffect,,1 function identical otherwise: init_frontend__Fv
+0x0032C8C8,,camera_target,,1 function identical otherwise: CalculateCameraPosition__Fv
+0x0032D130,,character_adjust,,1 function identical otherwise: Initialise_Per_Limb__FP15G_OBJECT_STRUCT
+0x00330068,,tfoot,,1 function identical otherwise: tween_lock__Fv
+0x00331A00,,gSmallFont,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x00341000,,load_font_info,,1 function identical otherwise: LoadGameFont__Fiiii
+0x00341010,,g_TestGEGC,,1 function identical otherwise: GameEventsSetup_SystemGroup__FP19_VarList_EventGroupi
+0x00346C60,,g_ClassChunkContainer,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x00346C70,,g_ClassVarLink,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x00346D60,,g_ClassDustSystem,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x00346DB8,,load_obj_model_info,,1 function identical otherwise: LoadObjectModel__Fi11MASTER_ENUMiiUii
+0x003472B8,,load_obj_effects_info,,1 function identical otherwise: LoadObjectEffect__Fii11MASTER_ENUMi
+0x00347E78,,g_EffectArrays,,"Load_Data_For_Game and LoadNewCharacterData, identical otherwise"
+0x00347EE0,,g_iaPracInfoMaxOptions,,1 function identical otherwise: Practice2_InGame_Func__FP13T_InGame_Menu
+0x00347F88,,GS_Objects,,1 function identical otherwise: InitialiseGameArrays__Fv
+0x0035F6B0,,survival_info,,"GameMain, identical otherwise: 40 bytes are cleared"
+0x00361830,,g_BeamFX,,"2 functions identical otherwise: FX_InitCharacters__Fv, FX_KillCharacterEffects__FP15G_OBJECT_STRUCT"
+0x0038EA40,,cloak_bones,,"3 functions identical otherwise: Get_Bones_Pos_For_Deflection__FiiP15tgt_Object_Type, Update_Boned_Hair__FP15tgt_Object_Type, Update_Cloak__FP15tgt_Object_Type"
+0x0038EC20,,hair_pos,,1 function identical otherwise: Update_Boned_Hair__FP15tgt_Object_Type
+0x0038EDE0,,hair_vel,,1 function identical otherwise: Update_Boned_Hair__FP15tgt_Object_Type
+0x0038FCD0,,MmatRot,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x0038FD10,,MmatLocalWorld,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x0038FD90,,warp_info,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x00390FC0,,g_NormalBuffer,,1 function identical otherwise: RenderMesh__12CMeshManagerP15tgt_Object_TypeP11mesheader_sP14meshinstance_s
+0x00391B90,,g_Trail_ColorBuffer,,1 function identical otherwise: TR_Make_Packet__FP9_TR_TrailP8QWdata_t
+0x00393490,,g_Trail_VertexBuffer,,1 function identical otherwise: TR_Make_Packet__FP9_TR_TrailP8QWdata_t
+0x00394D90,,g_Trail_STBuffer,,1 function identical otherwise: TR_Make_Packet__FP9_TR_TrailP8QWdata_t
+0x0039A660,,shadow_delta,,"2 functions identical otherwise: func_0019D278__FP14dispDoubleBuffP15tgt_Object_TypeP12MODEL_STRUCT, shadow_update__Fixf"
+0x0039A700,,copySprite,,1 function identical otherwise: tgtInitGraphics__Fv
+0x0039A940,,ambient,,"2 functions identical otherwise: set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction, tgtInitGraphics__Fv"
+0x0039A950,,ambient2,,1 function identical otherwise: tgtInitGraphics__Fv
+0x0039A960,,colour_to_fast_int,,"3 functions identical otherwise: set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction, set_nearest_lights__FiP22MODEL_HIERARCHY_STRUCT, tgtInitGraphics__Fv"
+0x004BF980,,local2light,,"3 functions identical otherwise: SetShadowVIFPkt__FP20MODEL_SECTION_STRUCTP12MODEL_STRUCTPUii, ps2DrawBasicModel__FP15tgt_Object_TypeP12MODEL_STRUCTT1i, ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii"
+0x004BF9C0,,lightcolour_fast_int,,"4 functions identical otherwise: SetShadowVIFPkt__FP20MODEL_SECTION_STRUCTP12MODEL_STRUCTPUii, ps2DrawBasicModel__FP15tgt_Object_TypeP12MODEL_STRUCTT1i, ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii, set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction"
+0x004BFA80,,ps2light_pos,,"4 functions identical otherwise: set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction, set_nearest_lights__FiP22MODEL_HIERARCHY_STRUCT, shadow_update__Fixf, tgtOverride_Character_Lighting__FiiPffffff"
+0x004C0080,,ps2light_rgb,,"3 functions identical otherwise: set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction, set_nearest_lights__FiP22MODEL_HIERARCHY_STRUCT, tgtOverride_Character_Lighting__FiiPffffff"
+0x004C0680,,ps2light_falloff_start,,"3 functions identical otherwise: set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction, set_nearest_lights__FiP22MODEL_HIERARCHY_STRUCT, tgtOverride_Character_Lighting__FiiPffffff"
+0x004C0800,,ps2light_falloff_end,,"3 functions identical otherwise: set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction, set_nearest_lights__FiP22MODEL_HIERARCHY_STRUCT, tgtOverride_Character_Lighting__FiiPffffff"
+0x004C09D8,,ps2light_priority,,1 function identical otherwise: tgtEnd_Draw__Fv
+0x004C09F0,,normal_light_vecs,,1 function identical otherwise: set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction
+0x004C0A30,,ambient_fast_int,,"2 functions identical otherwise: ps2DrawBasicModel__FP15tgt_Object_TypeP12MODEL_STRUCTT1i, set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction"
+0x004C0A40,,normal_light_mtx,,"2 functions identical otherwise: ps2DrawBasicModel__FP15tgt_Object_TypeP12MODEL_STRUCTT1i, set_local2light_and_lightcolour__FiP22MODEL_HIERARCHY_STRUCTi16SetLightFunction"
+0x004C0CC0,,packetGS2,,"2 functions identical otherwise: Draw2DLinesRGBA__FPfPii, Draw_2D_Bar_RGBA__Fiiiiiiii"
+0x004C0CE0,,awork,,"2 functions identical otherwise: Draw2DLinesRGBA__FPfPii, Draw_2D_Bar_RGBA__Fiiiiiiii"
+0x004C25E0,,World2ShadowClipCh,,1 function identical otherwise: ps2DrawCharacterShadowReflections__FP15tgt_Object_TypeP12MODEL_STRUCT
+0x004C2620,,sorted_sections,,"3 functions identical otherwise: ClipFindBoundsMaybeFindTransparency__FP12MODEL_STRUCTiPP20MODEL_SECTION_STRUCTiPii, func_001A3850__FP15tgt_Object_TypeP12MODEL_STRUCTiii, ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii"
+0x004C5248,,trans_sections,,"2 functions identical otherwise: ClipFindBoundsMaybeFindTransparency__FP12MODEL_STRUCTiPP20MODEL_SECTION_STRUCTiPii, func_001A3850__FP15tgt_Object_TypeP12MODEL_STRUCTiii"
+0x004C7E70,,gLast_Uploaded_Textures,,"2 functions identical otherwise: ps2DrawBasicModel__FP15tgt_Object_TypeP12MODEL_STRUCTT1i, ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii"
+0x004C84B0,,reg_save,,1 function identical otherwise: LoadingScreenUpdateCallback__Fi
+0x004C8850,,hierarchies,,1 function identical otherwise: tgtResetLoadingModels__Fv
+0x005F43A0,,ModelTextureInfo,,1 function identical otherwise: tgtResetLoadingModels__Fv
+0x0062B4C0,,gStreamCode,,1 function identical otherwise: tgtResetLoadingModels__Fv
+0x006C1560,,sections,,1 function identical otherwise: tgtResetLoadingModels__Fv
+0x00912000,,_13CStateManager$m_packetGS,,1 function identical otherwise: SetState__13CStateManagerUiUl
+0x00912BB0,,g_FileInfo,,1 function identical otherwise: ProcessLoadedIPU__FP18ASYNC_FILE_DEF_tag
+0x00912BD8,,IOP_Audio_Handle,,"2 functions identical otherwise: PS2SoundSystemInitialise__Fii, Send_To_IOP_Audio__FPviiii"
+0x00912C20,,DataToIOP,,1 function identical otherwise: PS2SoundSystemInitialise__Fii
+0x00933960,,gFeCamFile,,1 function identical otherwise: __static_initialization_and_destruction_0
+0x009359F0,,vers_spr_lst,,vers_menu points at it where the American one points at vers_spr_lst
+0x00936C10,,arena_spr_lst,,arena_menu points at it where the American one points at arena_spr_lst

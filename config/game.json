@@ -1,0 +1,22 @@
+{
+  "name": "X-Men: Next Dimension (Europe)",
+  "exe": "SLES_508.98",
+  "sha1": "3e402eee19d77eee75ae1ddf57ad4c202bcd1de5",
+  "first": "0x00100100",
+  "last": "0x001F2970",
+  "sister": "xmen-decomp",
+  "sister_exe": "SLUS_000.00",
+  "about unoptimised data": "Files without functions that weren't optimised. movelst.cpp has the 60 of include/sixty.h behind its texts (0x29CF58): the compiler writes a constant that nothing uses only when it doesn't optimise",
+  "about files without functions": "Where they stand in the program: {file: the one in front of it}. Their variables and constants stand between those of their neighbours. newfx_shared.cpp has only the texts of PxDebug.h",
+  "files without functions": {
+    "XMen3/SOURCE/Gamecode/Filename.cpp": "XMen3/SOURCE/Gamecode/Fade.cpp",
+    "XMen3/SOURCE/Gamecode/Gametext.cpp": "XMen3/SOURCE/Gamecode/GameTasks.cpp",
+    "XMen3/SOURCE/Gamecode/ingame_text.cpp": "XMen3/SOURCE/Gamecode/InGame_Sprites.cpp",
+    "XMen3/SOURCE/Gamecode/movelst.cpp": "XMen3/SOURCE/Gamecode/meshanimate.cpp",
+    "XMen3/SOURCE/Gamecode/sharedGlobal.cpp": "XMen3/SOURCE/Gamecode/SFX_Cntl.cpp",
+    "Paradox/PxErrors.cpp": "Paradox/Debug/PxDebug.cpp",
+    "XMen3/SOURCE/Gamecode/newfx_shared.cpp": "XMen3/SOURCE/Gamecode/newfx_sentinel_b.cpp",
+    "XMen3/SOURCE/Gamecode/XMenBeamTextures.cpp": "XMen3/SOURCE/Gamecode/particles_arena.cpp"
+  },
+  "unoptimised data": ["XMen3/SOURCE/Gamecode/movelst.cpp"]
+}

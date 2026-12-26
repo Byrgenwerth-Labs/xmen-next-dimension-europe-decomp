@@ -1,0 +1,10 @@
+{
+  "about -fconserve-space": "It puts a variable without a value into .bss instead of .data: 157 of 157 checked variables stand there. And it changes code: a file that constructs objects gets the guard `if (++__snNAME == 1)` around them. The initialisers of drawtext.cpp, GameInit.cpp, meshdraw.cpp, ps2Setup.cpp and fe_camera.cpp are identical with it and differ without it; the one of fe_spr_lst.cpp has the same guards",
+  "about -mvu0-use-vf0-vf31": "cc1plus then counts the registers of VU0 among the free ones, and the loop pass moves more constants and addresses out of a loop. check_throw (0x0012B390) is identical with it, and without it 191 of its 858 instructions differ; SetControllersConfig (0x00130730) is, too, and without it 8 of 81 differ. The last number isn't proven: 28 to 31 give the same code, 26 and less don't. Unoptimised files are the same with and without it",
+  "compilers": "~/ps2-compilers",
+  "cc": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/cc1plus.exe",
+  "as": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/ps2eeas.exe",
+  "cpp": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/cpp.exe",
+  "cflags": "-O2 -g -G0 -fno-exceptions -fconserve-space -mvu0-use-vf0-vf31",
+  "asflags": "-g -G0"
+}

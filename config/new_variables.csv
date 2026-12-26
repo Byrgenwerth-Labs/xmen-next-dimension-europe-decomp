@@ -1,0 +1,221 @@
+address,size,file,scope,name,declaration,function,evidence
+0x00228A80,1196,XMen3/SOURCE/Gamecode/AI.cpp,,g_AI_Diff,AI_DIFF g_AI_Diff[13],,Load_AI_Data copies it over my_AI_Container.Diff
+0x00229048,8,XMen3/SOURCE/Gamecode/AI.cpp,,Seq_Counter_Front,int Seq_Counter_Front[2],,entry 5 of g_Single_Seq points at it
+0x00229050,8,XMen3/SOURCE/Gamecode/AI.cpp,,Seq_Counter_Back,int Seq_Counter_Back[2],,entry 6 of g_Single_Seq points at it
+0x00229058,8,XMen3/SOURCE/Gamecode/AI.cpp,,Seq_Counter_Down,int Seq_Counter_Down[2],,entry 7 of g_Single_Seq points at it
+0x0022A0FC,4,XMen3/SOURCE/Gamecode/AI.cpp,,g_iSeperation,int g_iSeperation,,Find_Active_Events; the name after a local of the American one
+0x0022A100,4,XMen3/SOURCE/Gamecode/AI.cpp,,g_iAI_Attack_Max,int g_iAI_Attack_Max,,AI_Learn
+0x0022A104,4,XMen3/SOURCE/Gamecode/AI.cpp,,g_iAI_Test_Diff,int g_iAI_Test_Diff,,Init_AI_Character
+0x0022A108,4,XMen3/SOURCE/Gamecode/AI.cpp,,g_iAI_Test_Level,int g_iAI_Test_Level,,Init_AI_Character
+0x0022A10C,4,XMen3/SOURCE/Gamecode/AI.cpp,,g_iAI_Counter_Rate,int g_iAI_Counter_Rate,,func_00106E98
+0x0022A110,4,XMen3/SOURCE/Gamecode/AI.cpp,,unknown_0022A110,int unknown_0022A110,,nothing reads it; it stands between two others
+0x0022A114,4,XMen3/SOURCE/Gamecode/AI.cpp,,g_iAI_Block_Max,int g_iAI_Block_Max,,func_00106E98
+0x0022A118,4,XMen3/SOURCE/Gamecode/AI.cpp,,g_iAI_Throw_Rate,int g_iAI_Throw_Rate,,func_00106E98
+0x0022A128,8,XMen3/SOURCE/Gamecode/Animtrig.cpp,,trig_last_anim,int trig_last_anim[2],,"-1, -1: Do_Triggers compares current_animation with it, beside trig_last_frame"
+0x0022A3F8,4,XMen3/SOURCE/Gamecode/unnamed_00113C30.cpp,,last_demo,int last_demo,,which film was shown last while nobody played
+0x0022A400,4,XMen3/SOURCE/Gamecode/unnamed_00113C30.cpp,,idle_start_time,unsigned int idle_start_time,,since when nobody plays
+0x0022A404,4,XMen3/SOURCE/Gamecode/unnamed_00113C30.cpp,,idle_limit,unsigned int idle_limit,,how long nobody may play before a film begins
+0x0022A408,4,XMen3/SOURCE/Gamecode/unnamed_00113C30.cpp,,idle_timer_f,int idle_timer_f,,whether that time runs
+0x0022B598,232,XMen3/SOURCE/Gamecode/Backgrnd.cpp,,turning_subs,TURNING_SUB turning_subs[58],,58 elements: UpdateXMansionArena turns these parts
+0x0022B680,4,XMen3/SOURCE/Gamecode/Backgrnd.cpp,,turning_subs_set_f,int turning_subs_set_f,,UpdateXMansionArena looks for the parts once
+0x0022B74C,4,XMen3/SOURCE/Gamecode/camera.cpp,,camera_max_height,float camera_max_height,,"func_00116320 sets it back, SetCharacterPositions sets it for three arenas; it stands among the variables of camera.cpp"
+0x0022B750,4,XMen3/SOURCE/Gamecode/camera.cpp,,camera_min_height,float camera_min_height,,"func_00116320, general_triggers (CANNED_CAMERA_MAX_OFFSET_TRIGGER, 0x00111BB0) and NewSetCameraFrameRelative3D: how low the camera may stand"
+0x0022B758,4,XMen3/SOURCE/Gamecode/camera.cpp,,switch_sides_delay,int switch_sides_delay,,10: Position_Camera stores it in switch_sides_timer of both fighters when they change places on the screen
+0x0022D848,4,XMen3/SOURCE/Gamecode/control.cpp,,iFoot_Lock_Range,int iFoot_Lock_Range,,300: set_foot_lock (0x001220A8)
+0x0022D84C,4,XMen3/SOURCE/Gamecode/control.cpp,,iBack_Dash_Frames,int iBack_Dash_Frames,,20: Control (0x00129908); the American file has 25 written out
+0x0022D858,8,XMen3/SOURCE/Gamecode/control.cpp,function,iStick_Repeat,int iStick_Repeat[2],func_0012AB40__Fv,func_0012AB40 counts it down for each pad
+0x002312A0,4,XMen3/SOURCE/Gamecode/GameEvents.cpp,,g_bGameEvent_Test,bool g_bGameEvent_Test,,"nothing reads it, as in the American build: the word between g_bGameEvent_FullReset and Character_Model_Load (0x002312A8)"
+0x00233008,492,XMen3/SOURCE/Gamecode/Gameload.cpp,,magneto_animation_order_detailed,char *magneto_animation_order_detailed[123],,"set_Animation_Info gives it with 123 for character 9, where nightcrawler_animation_order_detailed is given for 10; its last names are ""stair_1"" to ""stair_4"""
+0x00233598,36,XMen3/SOURCE/Gamecode/Gameload.cpp,,cloth_param_nightcrawler,CLOTH_HAIR cloth_param_nightcrawler,,func_00131E98 gives it for character 10
+0x002335E8,36,XMen3/SOURCE/Gamecode/Gameload.cpp,,cloth_param_bpsyloc,CLOTH_HAIR cloth_param_bpsyloc,,func_00131E98 gives it for character 17
+0x00233638,36,XMen3/SOURCE/Gamecode/Gameload.cpp,,cloth_param_gambit,CLOTH_HAIR cloth_param_gambit,,func_00131E98 gives it for character 2
+0x00233FF0,100,XMen3/SOURCE/Gamecode/ingame_menu.cpp,,char_list_place,int char_list_place[25],,isCharEnable takes from it where a character stands in g_bCharLockInfo
+0x002340C0,96,XMen3/SOURCE/Gamecode/ingame_menu.cpp,,arcade_ending_asset,int arcade_ending_asset[24],,"PlayArcadeWinningSequnece gives it to func_001CFE60, beside g_ArcadeWinningFMV"
+0x002346B8,4,XMen3/SOURCE/Gamecode/INTRO.cpp,,begin_time,int begin_time,,"nothing refers to it: the first of three zeros in front of frameNum, in the American order"
+0x002346BC,4,XMen3/SOURCE/Gamecode/INTRO.cpp,,ready_flag,int ready_flag,,nothing refers to it: see begin_time
+0x002346C0,4,XMen3/SOURCE/Gamecode/INTRO.cpp,,character_id_flag,int character_id_flag,,nothing refers to it: see begin_time
+0x002346C4,4,XMen3/SOURCE/Gamecode/INTRO.cpp,,frameNum,int frameNum,,"main_loop and GameMain, identical otherwise. In the American build it belongs to Main.cpp; here it stands between character_id_flag and g_Cam_Ref_Lookup of INTRO.cpp"
+0x002346E8,4,XMen3/SOURCE/Gamecode/INTRO.cpp,function,iPal_Offset,int iPal_Offset,GameIntroduction__Fv,32: loaded by its own address (0x00137020); how much lower the arena's name stands in PAL mode
+0x002347D4,4,XMen3/SOURCE/Gamecode/joypadShared.cpp,function,stick_delay,int stick_delay,ProcessJoypad__Fv,"our name. Only ProcessJoypad reads and writes it; it stands behind gPadInputDialog, where a static of a function stands"
+0x00234808,4,XMen3/SOURCE/Gamecode/Main.cpp,,iDelayed_Controller_Check,int iDelayed_Controller_Check,,"a static of main_loop in the American build; GameMain and IGM_Set_No_Controller write it here, so it belongs to the file"
+0x00234810,12,XMen3/SOURCE/Gamecode/Main.cpp,,arcade_finished_f,int arcade_finished_f[3],,GameMain sets the entry of the difficulty after the tenth fight; nothing reads it. It stands behind iDelayed_Controller_Check
+0x002351F0,16,XMen3/SOURCE/Gamecode/main_not.cpp,,multi_hit_scaling,float multi_hit_scaling[4],,update_kill_meter multiplies the damage with an entry
+0x00235210,4,XMen3/SOURCE/Gamecode/main_not.cpp,,unknown_00235210,float unknown_00235210,,"200.0: when_hit (0x001427E8, lwc1), for character 20"
+0x00237AE0,16,XMen3/SOURCE/Gamecode/Panel.cpp,,callout_green,int callout_green[4],,"check_throw gives it to func_00164A98 with ""throw break"": 0, 128, 0, 0"
+0x00237AF0,16,XMen3/SOURCE/Gamecode/Panel.cpp,,callout_white,int callout_white[4],,"check_throw gives it to func_00164A98 with ""unthrowable"": 255, 255, 255, 0"
+0x00237B00,16,XMen3/SOURCE/Gamecode/Panel.cpp,,callout_blue,int callout_blue[4],,"when_hit gives it to func_00164A98: 51, 51, 204, 0"
+0x00237B10,16,XMen3/SOURCE/Gamecode/Panel.cpp,,callout_pink,int callout_pink[4],,"when_hit and func_001F0630 give it to func_00164A98: 255, 51, 255, 0"
+0x00237B20,256,XMen3/SOURCE/Gamecode/Panel.cpp,,callouts,CALLOUT callouts[2],,see CALLOUT
+0x0023806C,4,XMen3/SOURCE/Gamecode/Panel.cpp,function,fName_Scale,float fName_Scale,Update_Character_Names__Fi,"the width of the names of lady deathstrike and nightcrawler, 0.7"
+0x00238070,4,XMen3/SOURCE/Gamecode/Panel.cpp,function,iOffset_Ladydeath,int iOffset_Ladydeath,Update_Character_Names__Fi,81: how far her name stands further to the right on the second side
+0x00238074,4,XMen3/SOURCE/Gamecode/Panel.cpp,function,iOffset_Nightcrawler,int iOffset_Nightcrawler,Update_Character_Names__Fi,"63, the same for nightcrawler"
+0x00238078,4,XMen3/SOURCE/Gamecode/Panel.cpp,function,iOffset,int iOffset,Do_Consecutive_Wins__Fv,"0 for the first player, else 0x0023807C"
+0x0023807C,4,XMen3/SOURCE/Gamecode/Panel.cpp,function,iOffset_Player2,int iOffset_Player2,Do_Consecutive_Wins__Fv,132
+0x00238080,16,XMen3/SOURCE/Gamecode/Panel.cpp,,super_full_pitch,int super_full_pitch[4],,"75, 70, 65, 60: second argument of PlayStandardSound in Update_Super_Numbers. Global: as static locals the two change places in s6 and s7"
+0x00238090,16,XMen3/SOURCE/Gamecode/Panel.cpp,,super_full_volume,int super_full_volume[4],,"30, 40, 50, 60: third argument, like 0x00238080"
+0x0024C820,4,XMen3/SOURCE/Gamecode/present.cpp,function,fScale_x,float fScale_x,func_001733B0__Fi,2.5
+0x0024C824,4,XMen3/SOURCE/Gamecode/present.cpp,function,fScale_y,float fScale_y,func_001733B0__Fi,0.7
+0x0024C828,4,XMen3/SOURCE/Gamecode/present.cpp,function,iOffset_x,int iOffset_x,func_001733B0__Fi,3
+0x0024C82C,4,XMen3/SOURCE/Gamecode/present.cpp,function,iOffset_y1,int iOffset_y1,func_001733B0__Fi,51
+0x0024C830,4,XMen3/SOURCE/Gamecode/present.cpp,function,iOffset_y2,int iOffset_y2,func_001733B0__Fi,177
+0x0024C85C,4,XMen3/SOURCE/Gamecode/rounds.cpp,,story_lost_f,int story_lost_f,,"RoundEndNormalSequence sets it when fight 23 of the story is lost. guess: rounds.cpp, right behind gRoundEnd, perhaps its member"
+0x0024C860,25,XMen3/SOURCE/Gamecode/rounds.cpp,,own_defeat_anims_f,char own_defeat_anims_f[25],,"lb, index character_type, in the three sequences that end a round"
+0x0024E890,192,XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,,bar_sound_list,SFX_CNTL_DEF bar_sound_list[4],,"the sounds of the bar, 4 elements; UpdateArenaSFX takes it for that arena"
+0x0024EBA8,648,XMen3/SOURCE/Gamecode/spritesUtil.cpp,,loading_texture_info,FE_TEXTURE_INFO loading_texture_info[54],,54 rows of 12 bytes; func_001EB0A8 and func_001EB2C0 give the place
+0x0024EE30,288,XMen3/SOURCE/Gamecode/spritesUtil.cpp,,ending_texture_info,FE_TEXTURE_INFO ending_texture_info[24],,24 rows of 12 bytes; LoadLoadingTexture takes one
+0x0024EFD8,8,XMen3/SOURCE/Gamecode/spritesUtil.cpp,,g_eaLoadingSprites,int g_eaLoadingSprites[2],,"MENU_SPRITE and -1, the end: func_00177F90 and func_00178040 go through it"
+0x0024EFE0,16,XMen3/SOURCE/Gamecode/spritesUtil.cpp,function,iaPictures,int iaPictures[4],func_00178640__Fiii,"func_00178640 puts the picture and both fighters into the first three; the fourth is 28, ""VS"": places in loading_texture_info"
+0x0024F0E0,8,XMen3/SOURCE/Gamecode/survival.cpp,function,Enable_Arena,unsigned char Enable_Arena[8],Init_Survival_Progression__Fv,"loaded with lbu, index & 7: 4 to 11 (int [4] in the American build)"
+0x0026AC98,4,XMen3/SOURCE/Gamecode/wall.cpp,,gNoWalls_f,int gNoWalls_f,,nothing sets it: while it is set no wall is tested
+0x0026ACA4,4,XMen3/SOURCE/Gamecode/wall.cpp,,g_door_wall_f,int g_door_wall_f,,read and written in wall.cpp only
+0x0026ACAC,4,Paradox/Anim/pxAnimate.cpp,file,skip_unmoved_parts_f,int skip_unmoved_parts_f,,"func_00181CE0 sets it around its loop, and RotOnly_MatrixTgt leaves a part alone whose three angles are 0 then"
+0x0026AD38,4,Paradox/unnamed_0018CC58.cpp,function,index1,int index1,rand_pete__Fv,as in the American build; rand_pete stands in this file here
+0x0026AD3C,4,Paradox/unnamed_0018CC58.cpp,function,index2,int index2,rand_pete__Fv,as in the American build; rand_pete stands in this file here
+0x0026B248,4,PS2/Renderer/Texture/TextureSort.cpp,,_15TextureSortInfo$m_Singleton,TextureSortInfo *TextureSortInfo::m_Singleton,,the text of an assert in the constructor has the name
+0x0026B258,4,PS2/Renderer/Character/framebuf.cpp,,gTest_anti_date,int gTest_anti_date,,the five functions that copy the picture put it into the register TEST as the number for the alpha of the frame buffer
+0x0026B310,128,PS2/Renderer/ps2_3dfont.cpp,,font_small_accents,unsigned char font_small_accents[128],,"the letters with accents of the small font, from code 128 on"
+0x0026B390,40,PS2/Renderer/ps2_3dfont.cpp,,font_small_signs,unsigned char font_small_signs[40],,the signs of the small font
+0x0026B438,40,PS2/Renderer/ps2_3dfont.cpp,,font_large_signs,unsigned char font_large_signs[40],,the signs of the large font
+0x0026B460,128,PS2/Renderer/ps2_3dfont.cpp,,font_large_accents,unsigned char font_large_accents[128],,the letters with accents of the large font
+0x0026B4E4,60,PS2/Renderer/Character/ps2render.cpp,,unknown_0026B4E4,int unknown_0026B4E4[5][3],,nothing reads it; 15 numbers in front of gTest_use_main_model_as_shadow
+0x0026B560,16,PS2/Renderer/Character/ps2render.cpp,,zero_light,pxVec4f zero_light,,"sixteen zeros behind zero_vector (0x0026B550), which ps2Init_Shadow and ps2DrawBasicModel take"
+0x0026B570,4,PS2/Renderer/Character/ps2render.cpp,,shadow_scale_1,float shadow_scale_1,,nothing sets it
+0x0026B574,4,PS2/Renderer/Character/ps2render.cpp,,gShadow_Sort_Scale,float gShadow_Sort_Scale,,nothing sets it
+0x0026BA70,4,PS2/Renderer/Character/ps2render.cpp,,unknown_0026BA70,int unknown_0026BA70,,nothing reads it
+0x0026BA74,4,PS2/Renderer/Character/ps2render.cpp,,unknown_0026BA74,int unknown_0026BA74,,nothing reads it
+0x0026BA78,4,PS2/Renderer/Character/ps2render.cpp,,unknown_0026BA78,int unknown_0026BA78,,nothing reads it
+0x0026BA88,4,PS2/Renderer/Character/ps2render.cpp,,gTest_first_section,int gTest_first_section,,behind gTest_no_trans
+0x0026BA8C,4,PS2/Renderer/Character/ps2render.cpp,,even_odd_buffer,int even_odd_buffer,,the American build has it as a static of a function. ps2DrawSortedAndClippedModel hands its address to dma_to_spr
+0x0026C320,4,PS2/Renderer/Texture/TextureManager.cpp,,last_slot,int last_slot,,"our name. FindFreeSlot reads it, tgtNew_LoadTextureRange sets it"
+0x0026C324,4,PS2/Renderer/Texture/TextureManager.cpp,,slots_in_a_row,int slots_in_a_row,,"our name. FindFreeSlot reads it, tgtNew_LoadTextureRange sets it"
+0x0026C388,4,PS2/mpegmovie/ps2Movie.cpp,,movie_width,int movie_width,,our name. func_001B7270 stores its third parameter there; the size of the buffers for the pictures comes from it
+0x0026C38C,4,PS2/mpegmovie/ps2Movie.cpp,,movie_height,int movie_height,,our name. func_001B7270 stores its fourth parameter there
+0x0026C3A0,4,PS2/mpegmovie/ps2Movie.cpp,,movie_callback,int (*movie_callback)(int),,our name. func_001B7270 stores its fifth parameter there; readMpeg calls it
+0x0026C3DC,4,PS2/MemoryCard/Memcard.cpp,,unknown_0026C3DC,int unknown_0026C3DC,,nothing reads it; it stands between countryGamePaths and currCountry with the value 1
+0x0026CB34,4,PS2/MemoryCard/Memcard.cpp,,reqSpace,int reqSpace,,"a local of MC_Control with the value 300 in the American build; here MC_Control (0x001BABDC, 0x001BAD34) and mc_read (0x001D8928) load it, and it is 140"
+0x0026CB48,4,PS2/MemoryCard/Memcard.cpp,file,first_result,int first_result,,"our name. func_001BB058 keeps the first result of the card there, func_001BB0C8 reads it"
+0x0026CCC4,4,,,stopwatch_runs_f,int stopwatch_runs_f,,"our name. func_0018D318 tests it, tgtInitTimer sets it. It stands in .data between a variable of StreamTex.cpp and one of JoyPadDrv.cpp: ps2Timer.cpp isn't between them, so its file is unknown"
+0x0026F368,512,XMen3/SOURCE/Gamecode/fe_Assets.cpp,,g_AssetName,int g_AssetName[128],,our name. fe_text numbers of 128 films and pictures; read by func_001D5F10
+0x0026F568,512,XMen3/SOURCE/Gamecode/fe_Assets.cpp,,g_AssetHint,int g_AssetHint[128],,our name. fe_text numbers: how each is won; the same function
+0x0026F768,1024,XMen3/SOURCE/Gamecode/fe_Assets.cpp,,g_Assets,S_Asset g_Assets[128],,"our name. {bLocked, type}, 8 bytes each (sll 3); func_001CFE08, func_001DDFD0"
+0x002701D8,100,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_InitCharLock,int g_InitCharLock[25],,our name. func_001D11D8 copies it into g_bCharLockInfo
+0x0027023C,4,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_bSecondSkinLock,int g_bSecondSkinLock,,"our name. func_001D15C0 returns it, check_unlockskin clears it"
+0x00270240,100,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_bThirdSkinLock,int g_bThirdSkinLock[25],,our name. func_001D15F8 returns an element
+0x002702A8,96,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_SecondSkinAsset,int g_SecondSkinAsset[24],,our name. rows of g_Assets that check_unlockskin unlocks with the second costumes
+0x00270308,96,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_ThirdSkinAsset,int g_ThirdSkinAsset[24],,our name. the same for the third
+0x002703D0,96,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_SkinAsset,int g_SkinAsset[24],,our name. the same for the fourth
+0x00270530,100,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_CharListIds,int g_CharListIds[25],,our name. the number of the fighter at each place of versusCharLst; func_001D15F8 and IsSkinUnlocked go through it
+0x00270598,100,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_CharLockAgain,int g_CharLockAgain[25],,our name. what check_unlock_character sets a fighter back to that is not won
+0x00270600,8,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_SelectFrameTex,int g_SelectFrameTex[2],,our name. the textures of the two frames in MoveCharSelectFrame
+0x00270608,8,XMen3/SOURCE/Gamecode/fe_charinfo.cpp,,g_RandomFrameTex,int g_RandomFrameTex[2],,our name. the same for the random choice (char_sel 24)
+0x00270F90,16,XMen3/SOURCE/Gamecode/fe_draw.cpp,function,start_pos,int start_pos[4],draw_stor_menu__FP6T_Menu,"60, 170, 400, 170: two places on the screen, x and y"
+0x00270FFC,4,XMen3/SOURCE/Gamecode/fe_draw.cpp,function,_$tmp_0,int _$tmp_0,draw_key_setting_menu__FP6T_Menuii,the compiler's mark that key_text of draw_key_setting_menu has been filled
+0x00271000,4,XMen3/SOURCE/Gamecode/fe_draw.cpp,function,_$tmp_1,int _$tmp_1,draw_key_preset_menu__FP6T_Menuii,the compiler's mark that key_text of draw_key_preset_menu has been filled
+0x00271018,4,XMen3/SOURCE/Gamecode/fe_draw.cpp,function,iFlash,int iFlash,func_001D7A28__Fiii,func_001D7A28 counts it up for its flashing answer
+0x00271030,4,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,,g_bNoUnlockDlg,int g_bNoUnlockDlg,,"our name. mc_func sets it for a load (0x1DEE58), frontend then closes g_UnLockDlg instead of showing it (0x1E9B98)"
+0x00271148,4,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,function,iFlash,unsigned int iFlash,PrntWarningMsg__Fii,PrntWarningMsg counts it up for its flashing text
+0x00271154,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,,g_bDimMenu,int g_bDimMenu,,"our name. func_001E44C8 sets it while its message stands, frontend while g_UnLockDlg does; 19 functions of fe_draw.cpp read it (PrintMenuTitle, 0x1D2D34, then prints with 48 in place of 128)"
+0x00271158,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,,g_bNoPadMsgBack,int g_bNoPadMsgBack,,"our name. func_001E44C8 sets it for the triangle button, vers_func reads it (0x1DCCA0)"
+0x0027115C,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,,g_bAssetMsg,int g_bAssetMsg,,"our name. func_001DDFD0 sets and clears it, func_001D5F10 draws the message"
+0x00271160,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,,g_bStartStory,int g_bStartStory,,our name. menu_func sets it for stor_menu; frontend plays film 5 and starts the story
+0x0027117C,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,,g_bPracticeArena,int g_bPracticeArena,,"our name. SelectOpp sets it, arena_func goes back to acad_menu with it"
+0x00271188,8,XMen3/SOURCE/Gamecode/fe_menu.cpp,,g_bOutfitChosen,int g_bOutfitChosen[2],,"our name. func_001E26A8 and func_001E2B48 set it, arcade_func and the others end with it"
+0x00271190,32,XMen3/SOURCE/Gamecode/fe_menu.cpp,,g_OtherOutfit,int g_OtherOutfit[8],,our name. vers_func and SelectOpp: the other costume when both players have the same
+0x00271368,88,XMen3/SOURCE/Gamecode/fe_menu.cpp,,g_sOutfitMenu,S_OutfitMenu g_sOutfitMenu[2],,our name. 44 bytes for a pad (func_001E2418)
+0x002713D0,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,,prev_menu,S_Menu *prev_menu,,our name. frontend and SetFrontendRunState store old_menu there; nothing reads it
+0x00271848,200,XMen3/SOURCE/Gamecode/fe_menu.cpp,,show_asset_menu,S_Menu show_asset_menu,,"a menu that the American build does not have: assets_menu leads to it, and menu_init copies the chosen line of assets_menu"
+0x002727E8,200,XMen3/SOURCE/Gamecode/fe_menu.cpp,,assets_menu,S_Menu assets_menu,,"a menu that the American build does not have: its title is ""assets"", and action 14 of action_map opens it"
+0x00272AF0,8,XMen3/SOURCE/Gamecode/fe_menu.cpp,function,demo_delay,long demo_delay,menu_func__FP6T_Menu,"our name. a static of menu_func (ld, 0x1DAED4), 30"
+0x00272B08,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,function,Min_y,int Min_y,screen_func__FP6T_Menu,"our name. a static of screen_func, -16"
+0x00272B0C,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,function,Max_y,int Max_y,screen_func__FP6T_Menu,"our name. a static of screen_func, 16"
+0x00272B18,8,XMen3/SOURCE/Gamecode/fe_menu.cpp,function,last_sel,int last_sel[2],navi_character_list__FP6T_Menui,"our name. a static of navi_character_list: written with each move, never read"
+0x00272B20,36,XMen3/SOURCE/Gamecode/fe_menu.cpp,,g_FirstArena,int g_FirstArena[9],,our name. Do_Practice_Toggle_Arena and IGM_Update_Menu_Controls read it. 9 elements: the next static stands at 0x272B44
+0x00272B44,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,function,check_state,int check_state,MemCardCheck__FP6T_Menu,"our name. a static of MemCardCheck, the number of its switch"
+0x00272B48,4,XMen3/SOURCE/Gamecode/fe_menu.cpp,function,start_f,int start_f,MemCardCheck__FP6T_Menu,our name. a static of MemCardCheck
+0x00272B50,8,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,paused_text,int paused_text[2],,our name. fe_text numbers of the lines of func_001E44C8
+0x00272B58,8,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,no_pads_text,int no_pads_text[2],,our name. the same
+0x00272B60,8,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,no_pad1_text,int no_pad1_text[2],,our name. the same
+0x00272B68,8,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,no_pad2_text,int no_pad2_text[2],,our name. the same
+0x00272B70,8,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,old_char_sel,int old_char_sel[2],,our name. func_001E4D58: the choice of the frame before
+0x00272B78,8,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,old_arena_sel,int old_arena_sel[2],,our name. func_001E4E58: the same for the arena
+0x00272EC0,160,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,,title_spr_lst,SPRITE_INFO title_spr_lst[2],,"title_menu points at it, and menu_init takes it without G_Pal_Flag"
+0x00272F60,160,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,,pal_title_spr_lst,SPRITE_INFO pal_title_spr_lst[2],,what menu_init gives title_menu with G_Pal_Flag
+0x00273000,1840,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,,pal_main_spr_lst,SPRITE_INFO pal_main_spr_lst[23],,what menu_init gives main_menu with G_Pal_Flag
+0x00273E60,160,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,,stor_spr_lst,SPRITE_INFO stor_spr_lst[2],,"stor_menu points at it, and menu_init takes it without G_Pal_Flag"
+0x00273F00,160,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,,pal_stor_spr_lst,SPRITE_INFO pal_stor_spr_lst[2],,what menu_init gives stor_menu with G_Pal_Flag
+0x00274CC0,1120,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,,game_option_spr_lst,SPRITE_INFO game_option_spr_lst[14],,game_option_menu points at it
+0x00276070,1200,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,,assets_spr_lst,SPRITE_INFO assets_spr_lst[15],,assets_menu points at it
+0x00276840,100,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,file,head_textures,int head_textures[25],,"func_001E5520 takes the picture of a character from it; 25 entries, then 4 bytes to the next multiple of 8"
+0x002768A8,96,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,file,locked_head_textures,int locked_head_textures[24],,func_001E53B0 takes the picture of a character from it; 24 entries up to the variables of feMeshProc.cpp
+0x00276DD8,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,PalMarvelStr,StrInfo PalMarvelStr,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_MARVEL_STR
+0x00276E78,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,MarvelStr,StrInfo MarvelStr,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_MARVEL_STR
+0x00277058,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,PalStoryFmv11a,StrInfo PalStoryFmv11a,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY11A_STR
+0x00277078,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,PalStoryFmv11b,StrInfo PalStoryFmv11b,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY11B_STR
+0x002770F8,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,PalStoryFmv14b,StrInfo PalStoryFmv14b,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY14B_STR
+0x00277138,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,PalStoryFmv16,StrInfo PalStoryFmv16,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_PAL_STORY_STORY16_STR
+0x002775B8,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,StoryFmv11a,StrInfo StoryFmv11a,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY11A_STR
+0x002775D8,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,StoryFmv11b,StrInfo StoryFmv11b,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY11B_STR
+0x00277658,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,StoryFmv14b,StrInfo StoryFmv14b,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY14B_STR
+0x00277698,28,XMen3/SOURCE/Gamecode/fmv_play.cpp,file,StoryFmv16,StrInfo StoryFmv16,,a film that the American build does not have: it begins with the number of CDFILE_PSXDATA_MOVIES_NTSC_STORY_STORY16_STR
+0x00277B58,28,XMen3/SOURCE/Gamecode/Frontend.cpp,,gSecretSequence,int gSecretSequence[7],,"func_001EAEA0 compares gSecretButtons with it: seven buttons, pressed while L1 is held"
+0x00277B90,4,XMen3/SOURCE/Gamecode/Frontend.cpp,,g_bNoSoftReset,int g_bNoSoftReset,,"our name. SoftReset does nothing while it is set (0x1EACDC); mc_func sets it, mc_process and save_confirm clear it"
+0x00277BA0,4,XMen3/SOURCE/Gamecode/Frontend.cpp,,g_bPlayCredits,int g_bPlayCredits,,frontend shows the credits when it is set; nothing sets it
+0x00277BA8,4,XMen3/SOURCE/Gamecode/Frontend.cpp,function,iOutDelay,int iOutDelay,frontend__Fv,30 in frontend when no mesh of the old menu goes out; it counts down before the next one opens
+0x00277BAC,4,XMen3/SOURCE/Gamecode/Frontend.cpp,function,iInDelay,int iInDelay,frontend__Fv,30 in frontend when no mesh of the new menu comes in; it counts down before the menu stands
+0x00277BBC,4,XMen3/SOURCE/Gamecode/Frontend.cpp,function,bInvalidated,bool bInvalidated,frontend__Fv,frontend sets gPacketInvalidate at the first change of menus only
+0x00277BC8,4,XMen3/SOURCE/Gamecode/Frontend.cpp,function,bSoundPlayed,bool bSoundPlayed,func_001EAF68__Fv,func_001EAF68 plays its sound once
+0x00277BD0,36,XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,function,iaArenaParts,int iaArenaParts[9],func_001EB0A8__Fi,"3, 4, 5, 3, 3, 3, 2, 3, 3: how many parts each arena has; func_001EB0A8 finds the picture of the current one with it"
+0x00277BF8,36,XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,function,iaArenaParts,int iaArenaParts[9],func_001EB2C0__Fi,"as in func_001EB0A8, which has its own"
+0x00277C20,200,XMen3/SOURCE/Gamecode/story.cpp,,story_level,STORY_LEVEL story_level[25],,GetStoryDifficulty and GetStoryStage
+0x002791B0,4,XMen3/SOURCE/Gamecode/story.cpp,function,iBright,int iBright,Update_Story_Char_Select_Text__Fv,"255, 0, 5: the pulsing brightness of the help"
+0x002791B4,4,XMen3/SOURCE/Gamecode/story.cpp,function,iDir,int iDir,Update_Story_Char_Select_Text__Fv,see iBright
+0x002791B8,4,XMen3/SOURCE/Gamecode/story.cpp,function,iStep,int iStep,Update_Story_Char_Select_Text__Fv,see iBright
+0x002791BC,4,XMen3/SOURCE/Gamecode/story.cpp,function,iPal_Offset,int iPal_Offset,IGM_Do_Menu_Text__Fv,"0, -15 in PAL mode; added to the height of the title"
+0x002791C0,4,XMen3/SOURCE/Gamecode/story.cpp,function,iBright,int iBright,IGM_Do_New_Menu_Directions__Fi,"255, 0, 5: the pulsing brightness of the help"
+0x002791C4,4,XMen3/SOURCE/Gamecode/story.cpp,function,iDir,int iDir,IGM_Do_New_Menu_Directions__Fi,see iBright
+0x002791C8,4,XMen3/SOURCE/Gamecode/story.cpp,function,iStep,int iStep,IGM_Do_New_Menu_Directions__Fi,see iBright
+0x002791D4,4,XMen3/SOURCE/Gamecode/story.cpp,function,iCount,int iCount,func_001F0528__Fv,counts down to the next loss of energy
+0x002791D8,4,XMen3/SOURCE/Gamecode/story.cpp,function,iAmount,int iAmount,func_001F0528__Fv,"25, taken from both meters"
+0x002791DC,4,XMen3/SOURCE/Gamecode/story.cpp,function,iDelay,int iDelay,func_001F0528__Fv,"5, the start of iCount"
+0x00279228,4,XMen3/SOURCE/Gamecode/Anim_bps.cpp,,gTest_face,int gTest_face,,"as in the American build: 1, the word between the neighbours of the American file; nothing reads it here"
+0x00279280,64,XMen3/SOURCE/Gamecode/Anim_gam.cpp,,cloak_subset_gambit,_deflector cloak_subset_gambit[8],,"func_00131E98 gives it for character 2; up to its last entry, -1. It stands among the constants of the files Anim_*.cpp in front of cloak_subset_magneto"
+0x002B6E38,8,XMen3/SOURCE/Gamecode/newfx_toad.cpp,,gpLenseCrackObject,GS_Object_Type *gpLenseCrackObject[2],,FX_TOAD_Lense_Crack_Start keeps its sprite for each player there; Load_Data_For_Game and LoadNewCharacterData free it. guess: that newfx_toad.cpp defines it
+0x002B6E84,4,XMen3/SOURCE/Gamecode/INTRO.cpp,,end_intro_end_frame,int end_intro_end_frame,,"static in GameIntroduction and in GameIntroductionMini in the American build; one variable here: both write it (0x00136840: start + 2 * 60) and compare frameNum with it, and IGM_Do_Menu_Exit sets frameNum to one less"
+0x002B7084,4,XMen3/SOURCE/Gamecode/main_not.cpp,,unknown_002B7084,int unknown_002B7084,,when_hit stores 0 to 11 on its way; nothing reads it
+0x002B70C4,4,XMen3/SOURCE/Gamecode/Panel.cpp,,panel_base_y,int panel_base_y,,"InitPanel sets it (67, or 43 in PAL mode), UpdatePanel puts it into g_Panel_Pos.pBase[1], Panel_Intro_Slide slides down to it"
+0x002B7158,4,Paradox/Anim/pxAnimate.cpp,,__snmodel_info,int __snmodel_info,,the guard of the constructors of model_info (0x001883D0)
+0x002B7168,4,Paradox/ClothHair/BonedAnim.cpp,,gCloth_time,float gCloth_time,,"stored at the end of Update_Boned_Hair and Update_Cloak, from the counter of the processor"
+0x002B71A4,4,Paradox/unnamed_0018D268.cpp,,stopwatch_lines,float stopwatch_lines,,our name. func_0018D318 adds the lines that the timer has counted
+0x002B71A8,4,Paradox/unnamed_0018D268.cpp,,stopwatch_last_count,float stopwatch_last_count,,our name. func_0018D318 keeps the count of the timer in it
+0x002B7204,4,PS2/Renderer/Character/ps2render.cpp,,pCopyQuad,gsDrawDecalQuad *pCopyQuad,,anti_alias_or_blur gives it to func_0019B0F0
+0x002B724C,4,PS2/Renderer/Character/ps2render.cpp,,trans_section_start,int trans_section_start,,the first element of trans_sections that belongs to a model
+0x002B72CC,4,PS2/Renderer/Character/ps2Setup.cpp,,num_moving_sections,int num_moving_sections,,counts moving_sections
+0x002B73A4,4,PS2/Sound/PS2Sound.cpp,,max_player_sounds,int max_player_sounds,,the text of an assert in PS2SoundBackupPlayerSounds has the name
+0x002B73B0,8,PS2/Sound/PS2Sound.cpp,,player_sounds,SOUND_INFO *player_sounds[2],,"our name. PS2SoundBackupPlayerSounds writes both, PS2SoundRestorePlayerSounds reads them"
+0x002B73F4,4,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,__sng_RandomChar,int __sng_RandomChar,,the guard of the constructors of g_RandomChar (0x1E4F74)
+0x002B73F8,4,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,__sng_RandomArena,int __sng_RandomArena,,the guard of g_RandomArena
+0x002B740C,4,XMen3/SOURCE/Gamecode/Frontend.cpp,,g_iMenuState,int g_iMenuState,,"frontend sets it to 1, 2 and 3: the menu stands, the old one goes out, the new one comes in"
+0x002CCF30,12,Paradox/ClothHair/BonedAnim.cpp,function,num_animated_frames,int num_animated_frames[3],Update_Boned_Hair__FP15tgt_Object_Type,Update_Boned_Hair counts the frames in which the animation has moved the tail
+0x002DBFCC,4,PS2/Renderer/Character/ps2render.cpp,function,missed_vsync_f,int missed_vsync_f,tgtStart_Draw__Fv,only tgtStart_Draw reads and writes it
+0x002DBFD0,4,PS2/Renderer/Character/ps2render.cpp,file,gFovWidth,float gFovWidth,,behind missed_vsync_f in .sbss
+0x002DCD00,60,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,function,msg,char msg[60],save_confirm__FP6T_Menui,as in the American build; mc_process has one of the same name behind it (0x002DCD40)
+0x002DCD3C,4,XMen3/SOURCE/Gamecode/fe_mcutil.cpp,function,MCbusy,int MCbusy,mc_read__FiPc,as in the American build; mc_process has one of the same name (0x0027113C)
+0x003213E0,36000,XMen3/SOURCE/Gamecode/trails_game.cpp,,g_Sub_Char_Trail_RGBS,short g_Sub_Char_Trail_RGBS[25][10][12][2][3],,"four asserts of Do_Triggers have the name and the indices, with TR_OUTER and TR_INNER (0x0027F448, 0x0027F580, 0x0027F5E8); 36,000 bytes up to the next variable make 25 characters. guess: that trails_game.cpp defines it"
+0x003617C8,100,,,survival_wins_now,int survival_wins_now[25],,GameMain counts it up for each survival fight that is won and compares it with params2.survival_wins; init_params and InitCharInfo clear it. Its file is unknown: it stands in front of g_BeamFX
+0x00361988,48,XMen3/SOURCE/Gamecode/Obj_Proc.cpp,,ceiling_splines,pxVec4f *ceiling_splines[6][2],,"CeilingSplineSetup keeps both ends of six splines here, func_0015CF58 reads them"
+0x003619B8,36,XMen3/SOURCE/Gamecode/Obj_Proc.cpp,,area_part_count,int area_part_count[9],,how many parts each area has
+0x003619E0,36,XMen3/SOURCE/Gamecode/Obj_Proc.cpp,,area_parts,OBJPROCINFO **area_parts[9],,the parts of each area
+0x00361F40,76,XMen3/SOURCE/Gamecode/spritesUtil.cpp,,loadingSpriteInfo,spriteinfo_t loadingSpriteInfo,,"the sprite of the loading screen, 76 bytes"
+0x00362388,16,XMen3/SOURCE/Gamecode/spritesUtil.cpp,,loadingTextureNum,int loadingTextureNum[4],,"four numbers of textures: 0 the arena or the title, 1 and 2 the fighters, 3 ""VS"""
+0x0038F030,1024,Paradox/unnamed_0018CC58.cpp,,rtable,int rtable[256],,as in the American build; rand_pete and init_rand stand in this file here
+0x0039A800,320,PS2/Renderer/Character/ps2render.cpp,,copyQuad,gsDrawDecalQuad copyQuad,,0x140 bytes; tgtInitGraphics sets pCopyQuad to it (0x0019DA30)
+0x0039A970,96,PS2/Renderer/Character/ps2render.cpp,,camera_planes,VU_VECTOR camera_planes[6],,func_0019DBD0 makes the planes that bound the picture
+0x0039A9D0,16,PS2/Renderer/Character/ps2render.cpp,,camera_plane,pxVec4f camera_plane,,func_0019DBD0 works in it
+0x004C0A80,64,PS2/Renderer/Character/ps2render.cpp,,packet_marks,u_int *packet_marks[16],,where the parts of a packet begin; 16 addresses
+0x006217B0,1600,PS2/Renderer/Character/ps2Setup.cpp,,moving_sections,MODEL_SECTION_TYPE *moving_sections[400],,the sections of the arena whose textures move or change
+0x00912258,144,PS2/mpegmovie/ps2Movie.cpp,,movie_buffers,MOVIE_BUFFER movie_buffers[12],,our name. Alloc_Buf and Free_Buf go through its 12 entries of 12 bytes
+0x00933B48,56,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,g_RandomChar,RandomSelect g_RandomChar[2],,"our name. .bss, constructed by __static_initialization_and_destruction_0, 28 bytes each"
+0x00933B80,28,XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,,g_RandomArena,RandomSelect g_RandomArena,,"our name. .bss, the same"
+0x00933BA0,4640,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,,pal_vers_spr_lst,SPRITE_INFO pal_vers_spr_lst[58],,what menu_init gives the menus with fighters with G_Pal_Flag in place of vers_spr_lst
+0x00934DC0,3120,XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,,pal_arena_spr_lst,SPRITE_INFO pal_arena_spr_lst[39],,what menu_init gives arena_menu with G_Pal_Flag in place of arena_spr_lst
+0x00937BB8,28,XMen3/SOURCE/Gamecode/Frontend.cpp,,gSecretButtons,int gSecretButtons[7],,"func_001EAD60 keeps the last seven buttons here, func_001EAE18 clears them"

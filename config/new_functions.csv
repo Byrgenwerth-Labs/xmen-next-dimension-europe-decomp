@@ -1,0 +1,266 @@
+address,kind,name,prototype,evidence
+0x00106E98,function,func_00106E98__Fii,"int func_00106E98(int iPlayer, int kind)","Get_AI, do_mblock (which uses the result as buttons) and when_hit give it a player and a kind"
+0x00107928,function,func_00107928__Fiii,"void func_00107928(int player, int event, int kind)","AI_Learn gives it an event and 0, when_hit an event and 0 or 1, check_throw the kinds 2 and 3; it reads a0, a1 and a2"
+0x00111C40,function,Swap_Character_Animation__FiPi,"int Swap_Character_Animation(int iPlayer, int *pAnim)",start_animation (0x001458E8) and start_animation_at_frame give it the address of their parameter; it reads (a1) in a loop and writes the new number back (0x00111CB4). The American one takes the number
+0x00113C30,function,func_00113C30__Fv,int func_00113C30(),returns what IsNoControllers gives; func_00113D28 tests it
+0x00113C88,function,func_00113C88__Fv,int func_00113C88(),returns func_00138EA0(-1); func_00113D88 tests it and its bit 0x800
+0x00113CF0,function,func_00113CF0__Fv,int func_00113CF0(),no argument register is read; returns 0. No call
+0x00113D28,function,func_00113D28__Fi,int func_00113D28(int frame),"a0 goes to the stack, nothing reads it; the form of func_00113D88. No call"
+0x00113D88,function,func_00113D88__Fi,int func_00113D88(int frame),"ProcessPlayback gives it to func_0018CBE0 as int (*)(int) (0x001E97E4)"
+0x00113E08,function,func_00113E08__FiUiPFi_i,"int func_00113E08(int movie, unsigned int volume, int (*callback)(int))","func_00114230 hands over 3, 100 and func_00113D88; the volume is divided with divu (0x00113EDC)"
+0x00113F58,function,func_00113F58__Fv,void func_00113F58(),"no argument register is read, nothing is returned"
+0x001141E0,function,func_001141E0__Fv,int func_001141E0(),no argument register is read; main_loop tests what it returns
+0x00114230,function,func_00114230__Fi,void func_00114230(int what),func_00114380 hands on its own a0
+0x001142E8,function,func_001142E8__Fv,int func_001142E8(),returns 0 or 1; func_00114380 tests it
+0x00114380,function,func_00114380__Fi,int func_00114380(int what),func_001145C0 hands on its a0 and returns the result
+0x001144D8,function,func_001144D8__Fv,void func_001144D8(),no argument register is read; unnamed_00113C30.cpp
+0x00114528,function,func_00114528__Fv,void func_00114528(),no argument register is read; menu_init (0x1DA978): the time without a button begins anew
+0x00114560,function,func_00114560__Fl,void func_00114560(long seconds),sd a0 (0x00114570); func_001145C0 gives it its long
+0x001145C0,function,func_001145C0__Fil,"int func_001145C0(int what, long seconds)","title_func gives 2 and 75, menu_func 3 and a long of 30 (ld a1, 0x1DAED4); its value is tested (0x1DAEE8)"
+0x00114638,function,func_00114638__FUi,inline unsigned int func_00114638(unsigned int seconds),"inline, and at the top of its file: at -O0 only an inline function keeps its parameter in s0 (0x0011464C) and comes out behind all others although func_00114560 uses it; the four jumps of its end (0x001146AC to 0x001146C0) are those of a function that is compiled first. So it isn't in functions.h"
+0x001146E0,function,func_001146E0__Ff,void func_001146E0(float sort_adjust),stores f12 in G_Flags.sort_adjust; six callers in Backgrnd.cpp
+0x00115548,function,func_00115548__Fv,void func_00115548(),empty; no call and no pointer in the program
+0x00115798,function,func_00115798__Fv,void func_00115798(),"Backgrnd.cpp: Draw_All calls it first, without an argument"
+0x00116108,function,func_00116108__Fv,void func_00116108(),no argument register is read; ClearAllFX calls it without one
+0x00116320,function,func_00116320__Fv,void func_00116320(),no argument register is read; SetCharacterPositions calls it without one
+0x0011E610,function,func_0011E610__FP15G_OBJECT_STRUCT,void func_0011E610(G_Object_Type *object_p),check_throw gives it a character; it reads a0 only
+0x0012AB40,function,func_0012AB40__Fv,void func_0012AB40(),no argument register is read; IGM_Update_Menu_Controls and Check_Story_Char_Select call it behind ProcessJoypad. It puts the stick's directions into the pads' buttons (Update_Analogue_Navigation)
+0x0012ADC8,function,Super_Meter_Transfer__FP15G_OBJECT_STRUCTi,"void Super_Meter_Transfer(G_Object_Type *pObject, int iPad)","a second parameter: its bits 2, 4, 5 and 7 are tested in place of the local iFlag. Control (0x0012764C) gives it padd, and it tests SCE_PADL1, SCE_PADRleft, SCE_PADRup and SCE_PADRright in it"
+0x0012DA08,function,func_0012DA08__Fff,"int func_0012DA08(float x, float z)","Extras.cpp: f12 and f13 are read, and its caller tests what it returns"
+0x0012E838,function,func_0012E838__Fv,void func_0012E838(),Fade.cpp: no argument register is read
+0x00130E70,function,LoadObjectDamageTexture__Fii11MASTER_ENUMiUi11ASYNC_FLAGS,"void LoadObjectDamageTexture(int file, int model, MASTER_ENUM model_type, int mem, unsigned int vram, ASYNC_FLAGS flags)",its assert has the name; the parameters go where those of LoadObjectTextureWad go
+0x001316A8,function,ProcessLoadedLoadingScreenTexture__FP18ASYNC_FILE_DEF_tag,int ProcessLoadedLoadingScreenTexture(ASYNC_FILE_DEF *file_info_p),its assert has the name; LoadLoadingScreenTexture gives it to the loader as ProcessLoadedFrontSpriteTexture is given
+0x001319D0,function,LoadLoadingScreenTexture__FiiPiiUi,"void LoadLoadingScreenTexture(int file, int type, int *texnum, int mem, unsigned int vram)",its assert has the name; the parameters go where those of LoadFrontSpriteTexture go
+0x00131E98,function,func_00131E98__Fi,void func_00131E98(int player),Load_Data_For_Game and LoadNewCharacterData give it 0 or 1; it reads G_Objects[player + 1]
+0x001360C8,function,func_001360C8__Fi,void func_001360C8(int iEnding),ingame_menu.cpp: PlayArcadeWinningSequnece gives it a number
+0x001376D8,function,ConfigureJoystick__FUcUsUs,"void ConfigureJoystick(unsigned char joy_id, ushort old_key, ushort new_key)","nothing puts a value into v0 in front of its end, and with an unsigned int the test of SetControllersConfig's loop takes v1 instead of v0 (0x0013083C)"
+0x001382E8,function,func_001382E8__Fi,int func_001382E8(int padnum),"like IsButtonLeftPressed, with 0xF000: any of the four directions"
+0x00138798,function,func_00138798__Fi,int func_00138798(int padnum),"like IsButtonCrossPressed, bit for bit, but a function of its own: 13 functions call it"
+0x001387E8,function,func_001387E8__Fi,int func_001387E8(int padnum),"like IsButtonTrianglePressed, bit for bit, but a function of its own: 28 functions call it"
+0x00138EA0,function,func_00138EA0__Fi,int func_00138EA0(int padnum),"returns debounced of one pad, or of both ORed for -1; func_00113C88 and frontend call it"
+0x00138F70,function,func_00138F70__Fi,int func_00138F70(int padnum),"returns raw of one pad, or of both ORed for -1; func_00114380 and frontend call it"
+0x00139040,function,func_00139040__Fii,"int func_00139040(int padnum, int buttons)",IsButtonLeftPressed and its three neighbours give it the pad and the bit of the button
+0x001390F8,function,func_001390F8__Fii,"int func_001390F8(int padnum, int buttons)",IsButtonCrossPressed and the functions of the other buttons give it the pad and the bit of the button
+0x001391B8,function,func_001391B8__Fiii,"int func_001391B8(int padnum, int held_button, int button)","reads a0, a1 and a2: the pad, a button that is held (raw) and one that was just pressed (debounced). The three IsButtonComboR1... give it R1 and the other button"
+0x00139878,function,func_00139878__Fv,void func_00139878(),no argument register is read; main_loop calls it without one
+0x0013ACA8,function,func_0013ACA8__Fv,void func_0013ACA8(),no argument register is read; GameMain calls it without one
+0x0013D1A8,function,func_0013D1A8__Fi,void func_0013D1A8(int player),Do_Triggers (0x0010DC54) and update_kill_meter give it a player
+0x0013D280,function,func_0013D280__FP15G_OBJECT_STRUCTi,"void func_0013D280(G_Object_Type *object_p, int damage)",update_kill_meter gives it the fighter and the damage
+0x0013D338,function,update_kill_meter__Fiiiii,"void update_kill_meter(int attacker, int amount, int victim, int guard_flag, int multi_hit_f)","a fifth parameter, tested first: its seven callers give it the member pad of the animation of the attacker"
+0x00144120,function,func_00144120__Fiii,"void func_00144120(int attacker, int opp, int part)",Do_Hits (0x00144A70) gives it both players and a part
+0x0015CD60,function,CeilingSplineSetup__FP16_VarList_Visiblei,"void CeilingSplineSetup(VarList_Visible *pVisibleVarList, int iElements)","VarLink::DistributeVarLists (0x0017FA4C) gives it m_pVarLists[PMEVAR_VISIBLE] and its count, as to WallCollisionSetup in front of it; the function walks elements of 12 bytes and tests the flags at 8"
+0x0015CF58,function,func_0015CF58__FPfT0,"int func_0015CF58(float *pPoint, float *pHeight)",gives 1 and the height of the ceiling over a point; called by Do_Ceiling_Collision (0x00121810)
+0x0015DD50,function,func_0015DD50__FP12_OBJPROCINFO,void func_0015DD50(OBJPROCINFO *proc_ptr),"as UpdateVisibiltyGroup, hides all parts of a group. No call"
+0x0015EC50,function,func_0015EC50__FP12_OBJPROCINFOx,"void func_0015EC50(OBJPROCINFO *proc_ptr, VU_VECTOR vecPoint)",a1 goes into a register of the vector unit with all its 128 bits. No call
+0x00163898,function,func_00163898__Fv,void func_00163898(),no argument register is read; GameMain calls it without one
+0x00163B38,function,func_00163B38__FP16GS_OBJECT_STRUCT,void func_00163B38(GS_Object_Type *sobject_p),Set_Sprite_RGB_Object gives it its sprite
+0x00164A98,function,func_00164A98__FPcPii,"void func_00164A98(char *text, int *colour, int player)","check_throw gives it ""throw break"" or ""unthrowable"", four ints at 0x00237AE0 or 0x00237AF0 and a player"
+0x00164B68,function,func_00164B68__Fv,void func_00164B68(),no argument register is read; GameIntroduction calls it
+0x00164BA0,function,func_00164BA0__Fv,void func_00164BA0(),no argument register is read; main_loop calls it without one
+0x00164EF8,function,func_00164EF8__Fi,void func_00164EF8(int unlock_f),"stands between UnLockMap and UnLockSkin, keeps one argument on the stack and does nothing; nothing calls it"
+0x00164F20,function,func_00164F20__Fi,void func_00164F20(int unlock_f),"like UnLockMap, for the member at 0x98; GameMain and func_001EAF68 give it a mask"
+0x00164F60,function,func_00164F60__Fi,void func_00164F60(int unlock_f),"like UnLockMap, for the member at 0x9C; GameMain and func_001EAF68 give it a mask"
+0x0016FAD0,function,func_0016FAD0__Fi,void func_0016FAD0(int player),"GameMain gives it a player, 0 or 1; it reads a0 only"
+0x001733B0,function,func_001733B0__Fi,void func_001733B0(int iPage),IGM_Do_Menu_Directions gives it 0 or 1
+0x00175F58,function,PlayFrontEndSound__Fiis,"int PlayFrontEndSound(int theSoundNum, int thePitch, short iVolType)",the second parameter is an int: bgez a1 at 0x00175F88 without a mask in front. With u_short 18 of 31 instructions differ
+0x00176B78,function,func_00176B78__Fv,void func_00176B78(),no argument register is read; main_loop calls it without one
+0x00176BF0,function,func_00176BF0__FP15G_OBJECT_STRUCT,void func_00176BF0(G_Object_Type *object_p),check_throw gives it a character; it reads a0 only
+0x00176C48,function,func_00176C48__Fv,void func_00176C48(),no argument register is read; StopGameSounds calls it without one
+0x00177F90,function,func_00177F90__Fv,void func_00177F90(),no argument register is read
+0x00178040,function,func_00178040__Fv,void func_00178040(),no argument register is read
+0x001783D8,function,func_001783D8__Fiii,"void func_001783D8(int iPicture, int iChar1, int iChar2)",func_001EB0A8 gives the picture and both character_type (0x001EB184); it stores all three and uses the first
+0x001784D0,function,LoadLoadingTexture__Fi,void LoadLoadingTexture(int iPicture),the index into ending_texture_info
+0x001785C0,function,func_001785C0__Fv,void func_001785C0(),no argument register is read
+0x00178640,function,func_00178640__Fiii,"void func_00178640(int iPicture, int iChar1, int iChar2)","func_001EB2C0, like func_001783D8"
+0x00178798,function,func_00178798__Fv,void func_00178798(),no argument register is read; GameMain calls it without one
+0x00178818,function,func_00178818__FP11SPRITE_INFO,void func_00178818(SPRITE_INFO *pSpriteInfo),func_001EB0A8 gives it curr_menu->pMenuSprLst
+0x0017C8C0,function,func_0017C8C0__Fv,void func_0017C8C0(),no argument register is read; DeInitGeneralGameData and ClearAllFX call it without one
+0x0017CAA0,function,func_0017CAA0__Fi,void func_0017CAA0(int player),find_distancing gives it a player; it reads a0 only
+0x0017E058,function,func_0017E058__Fv,void func_0017E058(),"Transition.cpp, the last one; no argument register is read"
+0x00181368,function,func_00181368__FPfT0,"float func_00181368(float *vec1, float *vec2)",pxMath_DotProductVector with the fourth component as well. No call
+0x001816F0,function,func_001816F0__FPfT0,"void func_001816F0(float *v0, float *v1)",copies four numbers from a1 to a0; tgtSideOfLine2D calls it
+0x00181718,function,func_00181718__FPf,void func_00181718(float *v0),stores 1.0f at 12(a0); tgtPoint2LineSquared and tgtPoint2LineLimitedSquared call it
+0x00181728,function,func_00181728__FPA3_fT0Pf,"void func_00181728(float (*m0)[4], float (*m1)[4], float *rot)","a1 goes on to pxMath_RotMatrixZ(m0, m1, rot[2]) untouched, a2 are the angles. No call"
+0x00181780,function,func_00181780__FPfN20,"float func_00181780(float *point, float *line_start, float *line_end)",tgtPoint2LineSquared without the intersection. No call
+0x00181968,function,func_00181968__Fiii,"long func_00181968(int x, int y, int z)","func_00187ED8 gives it x, y and 0 twice and stores the 64 bits that it returns"
+0x00181CE0,function,func_00181CE0__FP15tgt_Object_Typeii,"void func_00181CE0(tgt_Object_Type *object_p, int anim, int frame)",func_00186168 hands on its three arguments
+0x00186168,function,func_00186168__FP15tgt_Object_Typeii,"void func_00186168(tgt_Object_Type *object_p, int anim, int frame)","Do_Triggers calls it for HAND_TRIGGER (0x0010CED0, 0x0010CF0C); it hands the three on to func_00181CE0, which calls SetAnimationMatrix(frame, abs_to_rel_anim[anim], model)"
+0x00187DB0,function,func_00187DB0__Fi,void func_00187DB0(int anim),func_0013ACA8 gives it the number of an animation; it reads a0 only
+0x00187ED8,function,func_00187ED8__FiPii,"void func_00187ED8(int animation, int *z_p, int maxf)","func_001882E8 hands over the number of the animation, its own a1 and a2"
+0x001882E8,function,func_001882E8__FiPiii,"void func_001882E8(int anim, int *z_p, int maxf, int ch)",a0 to a3 are used; a3 is an index of model_info. No call
+0x001883D0,made by the compiler,__static_initialization_and_destruction_0,"void __static_initialization_and_destruction_0(int __initialize_p, int __priority)",made by the compiler: counts the guard __snmodel_info up and goes over the 40 elements of model_info without doing anything (0x00188400 to 0x00188420)
+0x00188430,made by the compiler,_GLOBAL_$I$model_info,void _GLOBAL_$I$model_info(),"made by the compiler: calls __static_initialization_and_destruction_0. The name follows from the first variable of the file that is seen from outside, model_info"
+0x0018B9E8,method,GetVertex__6MEFilePvPbb,"void *MEFile::GetVertex(void *pvChunk, bool *pbStripStart, bool bIgnoreStrips)",a3 is tested: then the number of the vertex isn't looked up in the list of strips
+0x0018BB78,method,GetVertex__6MEFilePbb,"void *MEFile::GetVertex(bool *pbStripStart, bool bIgnoreStrips)",a2 is tested (0x0018BC54): then the number of the vertex isn't looked up in the list of strips
+0x0018C840,function,func_0018C840__FiPi,"char *func_0018C840(int type, int *length)",returns the start of a block of memory and writes its length through a1
+0x0018CB90,C,printf,"int printf(const char *format, ...)","14 functions that match otherwise call it as printf, and the library's own printf isn't in this program: the game has one that prints nothing"
+0x0018CBE0,function,func_0018CBE0__FPcUiiiPFi_i,"int func_0018CBE0(char *name, unsigned int volume, int width, int height, int (*callback)(int))",hands its five parameters on to func_001B7270 and returns the result; ProcessPlayback (0x001E97EC) and func_00113E08 (0x00113F18) call it
+0x0018CD38,function,func_0018CD38__Fv,int func_0018CD38(),calls rand_pete and does nothing else; nothing calls it. guess: that it returns the number
+0x0018CD58,function,func_0018CD58__Fv,void func_0018CD58(),calls init_rand and does nothing else; nothing calls it
+0x0018CD78,function,pxSoundInitialise__Fii,"void pxSoundInitialise(int sample_count, int player_sample_count)","a second parameter: its only caller, InitPermanentGameData, sets one, and PS2SoundSystemInitialise, to which it hands both on without an instruction, reads it"
+0x0018D100,function,pxSoundPauseStream__Fi,void pxSoundPauseStream(int volume),"one parameter, which it hands on"
+0x0018D130,function,pxSoundUnPauseStream__Fi,void pxSoundUnPauseStream(int volume),"one parameter, which it hands on"
+0x0018D180,function,func_0018D180__Fv,int func_0018D180(),"no argument register is read, and it returns a number"
+0x0018D228,function,func_0018D228__Fiii,"void func_0018D228(int player, int first_sample, int count)","UploadSoundData gives it 0 or 1 (1 for SPU3_MEM), and start and count of a row of vag_sound_list; it hands them on to PS2SoundBackupPlayerSounds, which reads a0, a1 and a2"
+0x0018D248,function,func_0018D248__Fiii,"void func_0018D248(int player, int first_sample, int count)","like func_0018D228, back; LoadNewCharacterData gives it the other player and a row of vag_sound_list"
+0x0018D268,function,func_0018D268__Fv,unsigned int func_0018D268(),no argument register is read; it returns the milliseconds of the stopwatch
+0x0018D2A0,function,func_0018D2A0__FUi,unsigned int func_0018D2A0(unsigned int start_time),returns the milliseconds since the time in a0
+0x0018D318,function,func_0018D318__Fv,void func_0018D318(),"adds the lines that the timer has counted; an inline function of a header, src/PS2/Renderer/stopwatch.h, so there is a second copy at 0x001B3EB8"
+0x00195248,method,AddUploadCodePalette__15CTextureManagerii,"void CTextureManager::AddUploadCodePalette(int nSlot, int skip)",skip is tested in a2 and leaves out AddUploadAreaCode when it isn't 0; both callers in ps2Setup.cpp give 0
+0x001952B8,method,AddUploadCodeMainTexture__15CTextureManageriii,"void CTextureManager::AddUploadCodeMainTexture(int nSlot, int skip, int unknown)","skip is tested in a2 and leaves out AddUploadAreaCode when it isn't 0; both callers in ps2Setup.cpp give 0, and a second 0 in a3 (0x001A9320, 0x001A96E0), which isn't read"
+0x00195370,method,AddUploadCodeMipMapTexture__15CTextureManagerii,"void CTextureManager::AddUploadCodeMipMapTexture(int nSlot, int skip)",skip is tested in a2 and leaves out AddUploadAreaCode when it isn't 0; both callers in ps2Setup.cpp give 0
+0x001973E8,method,CreateTexturePacket__15CTextureManagerP18texturecontainer_sUsUsi,"void CTextureManager::CreateTexturePacket(texturecontainer_t *pContainer, unsigned short tex_buff, unsigned short clut_buff, int nContext)",a3 goes into CBP (andi at 0x001973F4) and is nClutLocation in the calls; a4 is the context
+0x00197910,method,func_00197910__15CTextureManageri,unsigned long CTextureManager::func_00197910(int nSlot),"tex0 for a texture that lies in VRAM6_MEM, in its first half; nothing calls it"
+0x00197988,method,func_00197988__15CTextureManageri,unsigned long CTextureManager::func_00197988(int nSlot),"tex0 for a texture that lies in VRAM6_MEM, in its second half; nothing calls it"
+0x00198190,method,func_00198190__15CTextureManageri,void CTextureManager::func_00198190(int nType),frees all textures of a memory type that aren't locked; func_001A8EC0 and func_001A8EE8 give it the type
+0x00198230,method,func_00198230__15CTextureManageri,void CTextureManager::func_00198230(int nIndex),frees one texture; tgtRemove_Sprite gives it the number
+0x001986D8,method,__15TextureSortInfo,TextureSortInfo::TextureSortInfo(),its assert has __FUNCTION__ = TextureSortInfo and m_Singleton == NULL: the constructor
+0x001987A8,method,ReferenceModelTexturePair__15TextureSortInfoUi,void TextureSortInfo::ReferenceModelTexturePair(unsigned int TextureID),its assert has the name
+0x00198878,method,AddModelTexturePair__15TextureSortInfoUiUi,"void TextureSortInfo::AddModelTexturePair(unsigned int ModelID, unsigned int TextureID)",its assert has the name
+0x00198AB0,method,func_00198AB0__15TextureSortInfo,void TextureSortInfo::func_00198AB0(),"works on the members of TextureSortInfo, between its named functions"
+0x00198C88,method,func_00198C88__15TextureSortInfo,void TextureSortInfo::func_00198C88(),"works on the members of TextureSortInfo, between its named functions"
+0x00198E80,method,func_00198E80__15TextureSortInfo,void TextureSortInfo::func_00198E80(),"works on the members of TextureSortInfo, between its named functions"
+0x00198EF0,method,AddModelToFrame__15TextureSortInfoUi,void TextureSortInfo::AddModelToFrame(unsigned int ModelIndex),its assert has the name
+0x0019ADD8,function,func_0019ADD8__FP14dispDoubleBuffis,"void func_0019ADD8(dispDoubleBuff *buff, int oddFrame, short enlarge)",as SetCopySameFrameSpriteUseAlpha; func_001A10A8 calls it with a0 to a2
+0x0019B0F0,function,func_0019B0F0__FP14dispDoubleBuffP15gsDrawDecalQuadisf,"void func_0019B0F0(dispDoubleBuff *buff, gsDrawDecalQuad *spriteStruct, int oddFrame, short enlarge, float angle)","as SetCopySameFrameSprite, with an angle in f12 and four corners; anti_alias_or_blur calls it"
+0x0019B9C0,function,func_0019B9C0__FP14dispDoubleBuffiii,"void func_0019B9C0(dispDoubleBuff *buff, int oddFrame, int xoff, int yoff)",func_001A10A8 gives it the buffer and three numbers
+0x0019D0A0,function,TransSmall__FPPUc,int TransSmall(unsigned char **p),"reads through a0 twice and moves the pointer on (0x0019D0B0, 0x0019D124), like TransLargeInc behind it; GetPixelLength and BuildFontPrim give it the address of their text pointer."
+0x0019D258,function,tgtSet_Mip_Values__Fiiii,"void tgtSet_Mip_Values(int mip_k, int download_main_below_z, int download_mip_above_z, int mip_l)","a fourth parameter, which goes to G_Flags.mip_l"
+0x0019D278,function,func_0019D278__FP14dispDoubleBuffP15tgt_Object_TypeP12MODEL_STRUCT,"void func_0019D278(dispDoubleBuff *buff, tgt_Object_Type *object_p, MODEL_STRUCT *model_p)",ps2CreateModelPackets hands the three over
+0x0019D5D0,function,func_0019D5D0__FP14dispDoubleBuff,void func_0019D5D0(dispDoubleBuff *buff),ps2CreateModelPackets gives it the buffer
+0x0019D678,function,func_0019D678__FP14dispDoubleBuff,void func_0019D678(dispDoubleBuff *buff),ps2CreateModelPackets gives it the buffer
+0x0019DBD0,function,func_0019DBD0__Fv,void func_0019DBD0(),"the last call of ps2Init_Camera, without arguments"
+0x0019DDF8,function,func_0019DDF8__Fxf,"int func_0019DDF8(VU_VECTOR center, float radius)","a vector of 128 bits in a0 (`lq a0,80(a1)` at 0x001A39B4), the radius in f12, a result"
+0x0019ED48,function,func_0019ED48__Fii,"void func_0019ED48(int alpha, int mode)","as SetAmountAlpha, for the packet of the frame"
+0x0019F270,function,camera_vector__Fx,void camera_vector(VU_VECTOR vec),the vector comes by value: 128 bits in a0
+0x001A0830,function,func_001A0830__Fv,void func_001A0830(),"as AddGS_Signal in front of it, with FINISH. No call"
+0x001A0D80,function,func_001A0D80__Fv,void func_001A0D80(),no argument register is read
+0x001A10A8,function,func_001A10A8__Fv,void func_001A10A8(),no argument register is read
+0x001A1ED0,function,shadow_update__Fixf,"void shadow_update(int ch, VU_VECTOR obj_translation, float floor_height)",the second argument is a vector of 128 bits: `lq` into the argument register
+0x001A26C0,function,DrawStencilBox__Fxxf,"void DrawStencilBox(VU_VECTOR point1, VU_VECTOR point2, float offset)",both points are vectors of 128 bits: `lq` into the argument registers
+0x001A3840,function,func_001A3840__Fi,void func_001A3840(int reflection_f),stores a0 in gReflection_f; both calls are in func_00115798. ps2render.cpp
+0x001A3850,function,func_001A3850__FP15tgt_Object_TypeP12MODEL_STRUCTiii,"int func_001A3850(tgt_Object_Type *object_p, MODEL_STRUCT *model_p, int background_object_f, int area_visible_bit, int pass)",the first half of the American ps2DrawBasicModel: ps2DrawBasicModel hands the five over
+0x001A3C98,function,ps2DrawSortedAndClippedModel__FP12MODEL_STRUCTiii,"void ps2DrawSortedAndClippedModel(MODEL_STRUCT *model_p, int background_object_f, int pass, int n_sec)",the second half of the American ps2DrawBasicModel; the name stands in an assert (0x002A5FF0)
+0x001A5BA0,function,func_001A5BA0__Fv,float func_001A5BA0(),the result in f0
+0x001A5BC0,function,func_001A5BC0__Fv,void func_001A5BC0(),no argument register is read
+0x001A7498,function,DropShadowMatrix__FPA3_fxfffi,"void DropShadowMatrix(float (*m)[4], VU_VECTOR lp, float a, float b, float c, int mode)",the third argument is a vector of 128 bits: `lq` into the argument register
+0x001A7630,function,func_001A7630__FP15tgt_Object_TypeiPPUcT2,"int func_001A7630(tgt_Object_Type *object_p, int sub_num, unsigned char **verts_pp, unsigned char **cols_pp)","a1 times 0x350, addresses are stored through a2 and a3. No call"
+0x001A8830,function,func_001A8830__Fxxx,"void func_001A8830(VU_VECTOR vec, VU_VECTOR v1, VU_VECTOR v2)","vf2 and vf3 come from a1 and a2 with all their 128 bits; the result goes into the first argument, which nobody sees"
+0x001A8AC8,function,func_001A8AC8__Fv,void func_001A8AC8(),no argument register is read
+0x001A8EC0,function,func_001A8EC0__Fi,void func_001A8EC0(int vram),"LoadNewCharacterData gives it VRAM2_MEM or VRAM3_MEM, a block of graphics memory"
+0x001A8EE8,function,func_001A8EE8__Fi,void func_001A8EE8(int nTex),"hands a0 on to CTextureManager::func_00198230(int)"
+0x001ABFE8,function,Make1BoneFromMany_short__FP16_MEChunkSkinDataP13BOUNDS_STRUCTiP22MODEL_HIERARCHY_STRUCTii,"void Make1BoneFromMany_short(MEChunkSkinData *skin_data_p, BOUNDS_TYPE *bounds_p, int stripped_f, MODEL_HIERARCHY_TYPE *hier_p, int from_bone, int second_bone)",one parameter more than in the American build: the second bone
+0x001AE308,function,func_001AE308__Fiiii,"void func_001AE308(int x, int z, int corner, int no_triangle_f)","func_001AE3E8 calls it four times for each square, with x, z, the number of the corner and 0 or 1"
+0x001AE3E8,function,func_001AE3E8__FPc,int func_001AE3E8(char *output_p),Process_Character_Data gives it the place for the packet and adds what it returns
+0x001AF760,function,Freeze_Parts_To_Single_Parts__FPcP12MODEL_STRUCTPiiiii,"char *Freeze_Parts_To_Single_Parts(char *output_p, MODEL_TYPE *model_p, int *replace_parts_p, int num_replaced_parts, int relative_to_bone_in, int jointo_section, int version)",one parameter more than in the American build: the bit of versions that the parts get
+0x001B1670,function,func_001B1670__F11MASTER_ENUM,void func_001B1670(MASTER_ENUM eModel),"stores a0 and takes it for an index of models; func_0016FAD0, FreeFeMeshGsObj and FX_DeInitCharacter give a model"
+0x001B1E88,function,func_001B1E88__FP15tgt_Object_TypeP12MODEL_STRUCT11MASTER_ENUMT1,"MODEL_STRUCT *func_001B1E88(tgt_Object_Type *object_p, MODEL_STRUCT *model_p, MASTER_ENUM menum, MODEL_STRUCT *model2_p)",tgtReAssociate hands four arguments over and uses the result
+0x001B1FA0,function,tgtReAssociate__FP15tgt_Object_Typei11MASTER_ENUM,"void tgtReAssociate(tgt_Object_Type *object_p, int object_number, MASTER_ENUM modelenum)",new here; its asserts have its name. a0 to a2 are used. No call
+0x001B3E68,function,func_001B3E68__Fv,int func_001B3E68(),reads the counter of timer 1 (0x001B3E70)
+0x001B3E80,function,func_001B3E80__Fv,float func_001B3E80(),the result in f0. No call
+0x001B3EB8,function,func_0018D318__Fv,void func_0018D318(),"the second copy of the inline function of src/PS2/Renderer/stopwatch.h: the same 176 bytes as at 0x0018D318. The compiler writes it behind the last function of ps2Timer.cpp, and nothing calls this copy"
+0x001B44D8,function,func_001B44D8__FPfT0,"void func_001B44D8(float *v0, float *v1)",a0 and a1 are read. No call
+0x001B45D0,function,func_001B45D0__FPfN20,"void func_001B45D0(float *v0, float *v1, float *v2)",a0 to a2 are read. No call
+0x001B4600,function,func_001B4600__FPfN20,"void func_001B4600(float *v0, float *v1, float *v2)",a0 to a2 are read. No call
+0x001B4630,function,func_001B4630__FPfN20,"void func_001B4630(float *v0, float *v1, float *v2)",a0 to a2 are read. No call
+0x001B4680,function,func_001B4680__FPfN20,"void func_001B4680(float *v0, float *v1, float *v2)",a0 to a2 are read. No call
+0x001B4698,function,func_001B4698__FPfN20,"void func_001B4698(float *v0, float *v1, float *v2)","set_bounds gives it mins, mins and maxs, three vectors in a0 to a2: the larger number of each pair (vmax)"
+0x001B4750,function,func_001B4750__FPfT0,"void func_001B4750(float *v0, float *v1)",a0 and a1 are read. No call
+0x001B4768,function,func_001B4768__FPfT0,"void func_001B4768(float *v0, float *v1)",a0 and a1 are read. No call
+0x001B4A28,function,func_001B4A28__FPA3_fT0,"void func_001B4A28(float (*m0)[4], float (*m1)[4])",copies the four rows of a1 to a0. No call
+0x001B4D28,function,func_001B4D28__FPf,float func_001B4D28(float *v0),set_bounds multiplies what it returns by 1.1
+0x001B6F40,function,mpegmovie__FPcUiii,"int mpegmovie(char *name, unsigned int volume, int width, int height)",four parameters: all are kept on the stack at the head
+0x001B7270,function,func_001B7270__FPcUiiiPFi_i,"int func_001B7270(char *name, unsigned int volume, int width, int height, int (*callback)(int))","stores the third and fourth parameter as the size of the film and the fifth as a function that readMpeg calls with the number of pictures (0x001B73A0), and calls mpegmovie with the rest"
+0x001B7BD0,function,defMain__FPv,static void defMain(void *),stores a0 (0x001B7BE0); without the parameter one instruction is missing
+0x001B7CC8,made by the compiler,__static_initialization_and_destruction_0,"void __static_initialization_and_destruction_0(int __initialize_p, int __priority)",made by the compiler: fills the first three sizes of movie_buffers
+0x001B8060,made by the compiler,_GLOBAL_$I$movie_width,void _GLOBAL_$I$movie_width(),made by the compiler: calls __static_initialization_and_destruction_0
+0x001BB058,function,func_001BB058__Fii,"void func_001BB058(int port, int slot)",calls MemCardAccept with both parameters; mc_func (0x001DECB0) and MC_Control call it
+0x001BB0C8,function,func_001BB0C8__Fv,int func_001BB0C8(),no argument register is read; it says whether the first result of the card was 0 or 4. mc_func and MC_Control call it
+0x001BDAC8,function,func_001BDAC8__FP10IDEC_MOVIE,void func_001BDAC8(IDEC_MOVIE *pMovieInfo),StartDecTex and EndDecTex in one; UpdateTexChannel (0x001E9428) calls it with the film
+0x001BF500,function,PS2SoundSystemInitialise__Fii,"void PS2SoundSystemInitialise(int effect_count, int player_sound_count)",a second parameter: it is kept on the stack
+0x001C0000,function,func_001C0000__Fv,int func_001C0000(),"no argument register is read, and it returns a number"
+0x001C0018,function,PS2SoundBackupPlayerSounds__Fiii,"void PS2SoundBackupPlayerSounds(int player, int first_sound, int count)","its assert has the name; it reads a0, a1 and a2, and func_0018D228 hands its three parameters on to it"
+0x001C00B8,function,PS2SoundRestorePlayerSounds__Fiii,"void PS2SoundRestorePlayerSounds(int player, int first_sound, int count)","its assert has the name; it reads a0, a1 and a2, and func_0018D248 hands its three parameters on to it"
+0x001C1088,function,func_001C1088__Ffff,"void func_001C1088(float x, float y, float z)","the same code as StartBlockEffect, which hands its three floats on in f12 to f14"
+0x001C8AB0,function,FX_ParticlesUpdate__FP24_CharParticleFXContaineri,"void FX_ParticlesUpdate(CharParticleFXContainer *pCPFC, int iPlayerID)","a second parameter: it reads G_Objects[iPlayerID + 1] with it, and the 22 *_GameTaskUpdate functions of the newfx files give it iPlayerID"
+0x001C8D28,function,FX_SetProjectileDirection__FP24_CharParticleFXContaineriiii,"void FX_SetProjectileDirection(CharParticleFXContainer *pCPFC, int iFlip_f, int iXDir, int iYDir, int iZDir)",see iProjectileFlip_f
+0x001CA408,function,FX_ParticlesRemoveAll__FP24_CharParticleFXContainerbP15G_OBJECT_STRUCT,"void FX_ParticlesRemoveAll(CharParticleFXContainer *pCPFC, bool bKillInstant, G_Object_Type *pGObj)",both callers pass a2; read at 0x001CA44C
+0x001CA940,function,func_001CA940__FP11_MystiqueFX,void func_001CA940(MystiqueFX *pFX),as FX_TOAD_Lense_Crack_Update
+0x001CA988,function,func_001CA988__FP11_MystiqueFXP15G_OBJECT_STRUCTii,"void func_001CA988(MystiqueFX *pFX, G_Object_Type *pGObj, int iAnim, int iLifeTime)",as FX_TOAD_Lense_Crack_Start; FX_MYSTIQUE_ProcessEffectTrigger hands four arguments over
+0x001CAC28,function,func_001CAC28__FP16GS_OBJECT_STRUCT11MASTER_ENUM,"int func_001CAC28(GS_Object_Type *sobject_p, MASTER_ENUM sprite)","as FX_TOAD_Assign_Sprite, with the picture of the scope"
+0x001CB7B8,function,func_001CB7B8__FP13_Sentinel_aFX,void func_001CB7B8(Sentinel_aFX *pFX),"as func_001CA940, for Sentinel A"
+0x001CB818,function,func_001CB818__FP13_Sentinel_aFXP15G_OBJECT_STRUCTii,"void func_001CB818(Sentinel_aFX *pFX, G_Object_Type *pGObj, int iAnim, int iLifeTime)","as func_001CB7B8, for Sentinel A"
+0x001CBAB0,function,func_001CBAB0__FP16GS_OBJECT_STRUCT11MASTER_ENUM,"int func_001CBAB0(GS_Object_Type *sobject_p, MASTER_ENUM sprite)","as func_001CB7B8, for Sentinel A"
+0x001CF4C0,function,func_001CF4C0__Fffffff,"void func_001CF4C0(float x1, float z1, float x2, float z2, float camera_x, float camera_z)",main_loop gives it x and z of both characters and of the camera in f12 to f17
+0x001CFE08,function,func_001CFE08__Fi,void func_001CFE08(int asset),the counterpart of func_001CFE60: locks row a0 of g_Assets when it is below 128; func_001D11D8 and func_001D1420 give it such numbers
+0x001CFE60,function,func_001CFE60__Fi,void func_001CFE60(int asset),GameMain gives it the number of an entry; it reads a0 only (table at 0x0026F768)
+0x001CFEB0,function,func_001CFEB0__Fv,void func_001CFEB0(),no argument register is read; func_001EAF68 calls it without one: unlocks all 128 rows
+0x001CFF20,function,SaveAssetsUnlockInfo__Fv,void SaveAssetsUnlockInfo(),"name from its own px_assert (""SaveAssetsUnlockInfo"", fe_Assets.cpp); no argument register is read, no value at its end; cbSave calls it"
+0x001D0070,function,LoadAssetsUnlockInfo__Fv,void LoadAssetsUnlockInfo(),"name from its own px_assert (""LoadAssetsUnlockInfo""); the same; cbLoad calls it"
+0x001D01B8,function,px_assert__FbPcN21iT1,"void px_assert(bool holds, char *text, char *message, char *file, int line, char *function)","PxDebug.h's second px_assert, which isn't expanded in fe_Assets.cpp: it stands behind that file's last function, hands t0 on as a number and a3 and t1 as texts"
+0x001D11D8,function,func_001D11D8__Fv,void func_001D11D8(),"no argument register is read, no value at its end; restore_params calls it: locks the fighters again that are locked at the start, with their rows of g_Assets"
+0x001D1420,function,func_001D1420__Fv,void func_001D1420(),the same for the costumes; restore_params calls it behind func_001D11D8
+0x001D15C0,function,func_001D15C0__Fv,int func_001D15C0(),returns g_bSecondSkinLock; func_001E2418 keeps it (0x1E2468)
+0x001D15F8,function,func_001D15F8__Fi,int func_001D15F8(int char_sel),"like IsSkinUnlocked, for the third set of costumes (g_bThirdSkinLock); func_001E2418, 0x1E24CC"
+0x001D1668,function,IsSkinUnlocked__Fi,int IsSkinUnlocked(int char_sel),"one int is stored and goes through g_CharListIds into g_bSkinLockInfo, whose int it returns (0: not locked, in spite of the name); func_001E2418, 0x1E2530"
+0x001D16D8,function,feIsCharLocked__Fi,int feIsCharLocked(int char_sel),"the list of fighters is gone from the parameters: menu_init (0x1DA910) and SetCharInfo (0x1E1028) give char_sel in a0 alone; it returns 0, 1 (locked) or 2 (locked and secret)"
+0x001D1D18,function,func_001D1D18__FP6T_Menui,"void func_001D1D18(S_Menu *pmm, int pad)","menu and pad, like HideCharSelectFrame in front of it; menu_init (0x1DA8C8), SelectOpp (0x1DDBF0)"
+0x001D28E0,function,func_001D28E0__FP6T_Menu,void func_001D28E0(S_Menu *pmm),"takes the menu; Draw_Front calls it"
+0x001D5F10,function,func_001D5F10__FP6T_Menu,void func_001D5F10(S_Menu *pmm),pfnDrawMenu of the menu at 0x002727E8 points at it
+0x001D7628,function,func_001D7628__FP6T_Menu,void func_001D7628(S_Menu *pmm),stor_menu.pfnDrawMenu points at it
+0x001D7A28,function,func_001D7A28__Fiii,"void func_001D7A28(int x, int y, int iYes)","a0, a1 and a2 are stored; the first two go to PrintStringCentered, the third chooses which answer flashes. Nothing calls it"
+0x001DDFD0,function,func_001DDFD0__FP6T_Menu,void func_001DDFD0(S_Menu *pmm),pFunc of the menu at 0x002727E8 points at it
+0x001DE498,function,func_001DE498__FP6T_Menu,void func_001DE498(S_Menu *pmm),pFunc of show_asset_menu points at it
+0x001E2418,function,func_001E2418__FP6T_Menui,"void func_001E2418(S_Menu *pmm, int pad)","menu and pad: arcade_func, surv_func, vers_func, acad_func and SelectOpp"
+0x001E25F8,function,func_001E25F8__FP6T_Menui,"void func_001E25F8(S_Menu *pmm, int pad)",menu and pad: vers_func
+0x001E26A8,function,func_001E26A8__FP6T_Menui,"void func_001E26A8(S_Menu *pmm, int pad)",menu and pad: vers_func
+0x001E2B48,function,func_001E2B48__FP6T_Menui,"void func_001E2B48(S_Menu *pmm, int pad)",menu and pad: the same five as func_001E2418
+0x001E3098,function,func_001E3098__FP6T_Menu,void func_001E3098(S_Menu *pmm),stores a0 and does nothing; nothing calls it. The type of the parameter is a guess
+0x001E32C0,function,IsArenaLocked__Fi,int IsArenaLocked(int iArena),"takes a place of g_ArenaLockInfo: setBigArenaTex (0x1E33C0) and arena_func (0x1DC774) give pmm->sel, Do_Practice_Toggle_Arena a number of g_FirstArena. int because RandomSelect takes it as `int (*)(int)` beside feIsCharLocked"
+0x001E3320,function,setBigArenaTex__FP6T_Menu,void setBigArenaTex(S_Menu *pmm),"the second parameter is gone: a1 is not read, and sel comes from the menu (0x1DA68C, 0x1E1238)"
+0x001E4490,function,IsFrontEndSoundPlaying__Fv,bool IsFrontEndSoundPlaying(),"the parameter is gone: a0 is not stored (0x1E4490: `move fp,sp`, `sw zero,0(fp)`); nothing calls it"
+0x001E44C8,function,func_001E44C8__Fi,void func_001E44C8(int which),"which message: 1 or 2 for a pad, 3 for any, 4 ""paused"": six menus give 1 or 2 (0x1DBBE4 in arcade_func), frontend gives 3 (0x1E9A00), func_00113F58 a local (0x114108)"
+0x001E49D0,function,func_001E49D0__Fi,bool func_001E49D0(int pad),pad: arcade_func and the other four; asks func_001E5280 of g_RandomChar[pad]
+0x001E4A48,function,func_001E4A48__Fi,bool func_001E4A48(int pad),pad: asks func_001E52D0 of g_RandomChar[pad]
+0x001E4AB8,function,func_001E4AB8__Fi,bool func_001E4AB8(int pad),"pad (stored, not used): asks func_001E5280 of g_RandomArena; arena_func"
+0x001E4B18,function,func_001E4B18__Fi,bool func_001E4B18(int pad),"pad (stored, not used): asks func_001E52D0 of g_RandomArena; arena_func"
+0x001E4B78,function,func_001E4B78__Fi,void func_001E4B78(int pad),pad: starts g_RandomChar[pad]
+0x001E4BF0,function,func_001E4BF0__Fi,int func_001E4BF0(int pad),pad: the fighter that g_RandomChar[pad] stands on
+0x001E4C88,function,func_001E4C88__Fi,void func_001E4C88(int pad),pad (not used): starts g_RandomArena
+0x001E4CE8,function,func_001E4CE8__Fi,int func_001E4CE8(int pad),pad (not used): the arena that g_RandomArena stands on
+0x001E4D58,function,func_001E4D58__FP6T_Menui,"void func_001E4D58(S_Menu *pmm, int pad)",menu and pad: moves the cursor of the player with g_RandomChar
+0x001E4E58,function,func_001E4E58__FP6T_Menui,"void func_001E4E58(S_Menu *pmm, int pad)",menu and pad: moves the cursor of arena_menu with g_RandomArena
+0x001E4F30,made by the compiler,__static_initialization_and_destruction_0,"void __static_initialization_and_destruction_0(int __initialize_p, int __priority)",made by the compiler: constructs g_RandomChar and g_RandomArena
+0x001E5058,constructor,__12RandomSelect,RandomSelect::RandomSelect(),constructor: __static_initialization_and_destruction_0 calls it for three objects of 28 bytes; it returns this
+0x001E50A0,method,func_001E50A0__12RandomSelectiiPFi_ii,"void RandomSelect::func_001E50A0(int count, int delay, int (*pfnIsLocked)(int), int state)","keeps a1 to t0 as m_count, m_delay, m_pfnIsLocked and m_state (this in a0); func_001E4B78 and func_001E4C88 give it a count, a delay and IsArenaLocked or feIsCharLocked"
+0x001E50F0,method,func_001E50F0__12RandomSelect,void RandomSelect::func_001E50F0(),only this: one frame of the choice
+0x001E5280,method,func_001E5280__12RandomSelect,bool RandomSelect::func_001E5280(),only this; m_state is 0 (off)
+0x001E52D0,method,func_001E52D0__12RandomSelect,bool RandomSelect::func_001E52D0(),only this; m_state is 3 (done in this frame)
+0x001E5320,method,func_001E5320__12RandomSelect,int RandomSelect::func_001E5320(),only this; returns m_value
+0x001E5368,made by the compiler,_GLOBAL_$I$g_RandomChar,void _GLOBAL_$I$g_RandomChar(),"made by the compiler: calls __static_initialization_and_destruction_0. The name follows from the first variable of the file, whose name is ours"
+0x001E53B0,function,func_001E53B0__Fi,void func_001E53B0(int character_type),one argument; check_unlock_character gives it a character
+0x001E5520,function,func_001E5520__Fi,void func_001E5520(int character_type),one argument; check_unlock_character gives it a character
+0x001E5690,function,func_001E5690__Fi,void func_001E5690(int which),"one argument, compared with 1 and 2"
+0x001E5848,function,func_001E5848__Fi,void func_001E5848(int which),"one argument, compared with 1 and 2"
+0x001E5A00,function,func_001E5A00__Fiii,"void func_001E5A00(int player, int count, int hidden_f)","three arguments: the first counts rows of five sprites, the third goes to hidden_f"
+0x001E9238,function,func_001E9238__Fv,void func_001E9238(),no argument register is read; nothing calls it
+0x001E9278,function,func_001E9278__Fv,void func_001E9278(),no argument register is read; func_001E44C8 calls it before it shows its message
+0x001E92C0,function,func_001E92C0__Fv,void func_001E92C0(),no argument register is read; func_001E44C8 calls it (0x001E49A0)
+0x001E9320,function,func_001E9320__Fi,bool func_001E9320(int iTexChannel),a0 is the index into g_MovieInfo; sltiu of frame_cnt is what it returns; nothing calls it
+0x001E97B0,function,ProcessPlayback__FPciiii,"int ProcessPlayback(char *file_name, int movie, int volume, int width, int height)","MoviePlayback gives fmv_num, the volume, and width and height of the film (0x001E966C to 0x001E9688); a1 isn't used"
+0x001EAD60,function,func_001EAD60__Fi,void func_001EAD60(int iButtons),frontend gives it what func_00138EA0 returns (0x001E9F88)
+0x001EAE18,function,func_001EAE18__Fv,void func_001EAE18(),no argument register is read; frontend
+0x001EAEA0,function,func_001EAEA0__Fv,bool func_001EAEA0(),"returns 0 or 1, frontend tests it (0x001E9FB0)"
+0x001EAF68,function,func_001EAF68__Fv,void func_001EAF68(),no argument register is read; frontend
+0x001EB0A8,function,func_001EB0A8__Fi,void func_001EB0A8(int iPicture),frontend gives it 0 (0x001E986C); a place in loading_texture_info
+0x001EB2C0,function,func_001EB2C0__Fi,void func_001EB2C0(int iPicture),the same
+0x001EB4D8,function,func_001EB4D8__Fv,void func_001EB4D8(),no argument register is read
+0x001EB528,function,func_001EB528__Fii,"void func_001EB528(int frames, int bLoad)",the second decides whether func_001EB4D8 is called (0x001EB6B0)
+0x001EB6E0,function,func_001EB6E0__Fi,void func_001EB6E0(int picture),"func_001360C8 gives it a number, a place in ending_texture_info"
+0x001EB828,function,func_001EB828__Fv,void func_001EB828(),Frontend.cpp: no argument
+0x001EB8F0,function,func_001EB8F0__Fv,void func_001EB8F0(),Frontend.cpp: no argument
+0x001F0528,function,func_001F0528__Fv,void func_001F0528(),no argument register is read; Control calls it
+0x001F0630,function,func_001F0630__FP15G_OBJECT_STRUCTT0,"void func_001F0630(G_Object_Type *attacker, G_Object_Type *defender)",when_hit gives it both fighters
+0x001F06E0,function,func_001F06E0__Fv,void func_001F06E0(),no argument register is read; IGM_Update_Menu_Controls calls it twice
+0x001F0768,function,func_001F0768__Fv,void func_001F0768(),no argument register is read; GameMain calls it without one
+0x001F1A68,function,func_001F1A68__FP15G_OBJECT_STRUCTi,"bool func_001F1A68(G_Object_Type *pObject, int iAnim)","anim_nig.cpp, between Start_Nightcrawler_Level_4_Super and Update_Nightcrawler_Level_4_Super; do_combo uses the answer"
