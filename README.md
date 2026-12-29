@@ -117,8 +117,9 @@ The map and the figures count the code that this project decompiles: 988,616 of 
 
 | What | Functions | Bytes | |
 |---|---|---|---|
-| Programs for the vector units |  | 15,136 | **not decompiled**; not C |
 | Code without names in this release: in the American one minilzo, Sony's and the C library stand there |  | 211,284 | libraries |
+
+The programs for the vector units, 15,136 bytes, are here: 2 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLES_508.98 vu` compares them with the original, and all are identical. The figures don't count them.
 
 **Before any code is left out of this project, for whatever reason, the project's owner has to be asked.** That goes for people and for AI agents alike.
 
