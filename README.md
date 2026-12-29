@@ -1,4 +1,33 @@
-# X-Men: Next Dimension decompilation (USA, build of 2002-07-07)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <img src="docs/readme/banner-light.svg" alt="X-Men: Next Dimension. USA, a build of 2002. It kept every name. With the share of its functions and code matched so far." width="100%">
+</picture>
+
+<div align="center">
+
+*A byte-matching decompilation of X-Men: Next Dimension*<br>
+*(PlayStation 2, USA): C++ that the original compiler turns back*<br>
+*into the game's own instructions, function by function.*
+
+</div>
+
+<div align="center">
+
+<sub>[status](docs/status.svg) &nbsp;·&nbsp; [what the code revealed](NOTES.md) &nbsp;·&nbsp; [which C gives which code](docs/idioms.md) &nbsp;·&nbsp; [the source rules](AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-how-it-works-dark.svg">
+  <img src="docs/readme/heading-how-it-works-light.svg" alt="How it works" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/how-it-works-dark.svg">
+  <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
+</picture>
 
 A byte-matching decompilation of **X-Men: Next Dimension**, PlayStation 2, a build of the American version of 2002-07-07.
 Its executable still has the debug info, so types, names, source files and lines are the originals. The game is written in C++, most of it in the style of C: 86% plain functions, 23 classes with methods, 4 with virtual functions. 56 of its files aren't optimised, 128 are.
@@ -8,10 +37,12 @@ Four functions are open: `notes/open/` has the best version of each, and "Not do
 
 NOTES.md says how the compiler was found, which odd forms the source has and why, which mistakes the original has, and what is still open.
 
-No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game's executable. The texts that stand in the code are here, because the source doesn't match without them. They belong to their owners.
-This is an unofficial project, not connected with the game's developer or publishers.
+<a id="setup"></a>
 
-## Setup
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-setup-dark.svg">
+  <img src="docs/readme/heading-setup-light.svg" alt="Setup" width="100%">
+</picture>
 
 1. Put the build's executable in `orig/` as `SLUS_000.00` (22,282,123 bytes). SHA-1: `f718b407f480f8d576518ac96160c9a3dd8aa6c4`. The game as it was sold is another one, without debug info, and doesn't do.
 2. Get `ee-gcc2.95.3-114` and `ee-gcc2.9-991111` from the release "compilers" of [decompme/compilers](https://github.com/decompme/compilers), each in a folder of its name under `~/ps2-compilers` in WSL:
@@ -28,7 +59,12 @@ This is an unofficial project, not connected with the game's developer or publis
 
 You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
 
-## Working on a function
+<a id="working-on-a-function"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-working-dark.svg">
+  <img src="docs/readme/heading-working-light.svg" alt="Working on a function" width="100%">
+</picture>
 
 ```
 python tools/show.py PhysicsGroupArray::GetGroupNode    # instructions with source lines, blocks, variables with registers
@@ -57,14 +93,30 @@ build/bin/rules                                         # check src/ against the
 A function counts as matched when its length and every instruction are identical, every address points at the same function, variable or constant as in the original, and it declares the same static variables. It must also pass the [match] rules (`rules`); until then it stands in `notes/open/`, not in `src/`.
 In a few places the original only shows that something stood there, not what: a comment that begins with `guess` says so, and NOTES.md, "Accepted forms", lists these functions.
 
-## Which files
+<table>
+<tr>
+<td>
+<details>
+<summary><b>The progress map</b></summary>
+
+<img src="docs/status.svg" alt="Progress map" width="780">
+
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`.</sub>
+
+<!-- status:figures -->2,281 of 2,325 functions matched (98.11%), 1,093,108 of 1,099,288 bytes (99.44%).
+
+</details>
+<details>
+<summary><b>Which files</b></summary>
 
 `src/` is the original's `C:/Projects/`: `XMen3/SOURCE/Gamecode/arcade.cpp`, `PS2/Renderer/Character/ps2render.cpp`. `XMen3` is the game's own folder; `PS2`, `Paradox` and `Tools` have what draws, plays and loads. The files keep the spelling of the debug info. An inline function of a header stands in that header; its class stands in `include/types.h`.
 Ten more files hold only variables.
 
 **Left out:** minilzo, which is public source. Sony's and the C library have no debug info.
 
-## Compiler
+</details>
+<details>
+<summary><b>Compiler</b></summary>
 
 | | |
 |---|---|
@@ -75,7 +127,9 @@ Ten more files hold only variables.
 
 NOTES.md has the evidence. There are no workarounds in the compiler.
 
-## Layout
+</details>
+<details>
+<summary><b>Layout</b></summary>
 
 | Path | |
 |---|---|
@@ -95,14 +149,18 @@ NOTES.md has the evidence. There are no workarounds in the compiler.
 | `NOTES.md` | what is known about the game's source and the compiler, and what is open |
 | `AGENTS.md` | the source rules |
 
-## Is the comparison to be trusted?
+</details>
+<details>
+<summary><b>Is the comparison to be trusted?</b></summary>
 
 `build/bin/mutate` plants a mistake in every matching function and compares again. One round over the source (`mutate -s src -n 1 -r 7`) and forty over the eight functions that came last planted 1,951 mistakes. 1,517 of them compiled, and 13 of these still matched. All were read, and none is a hole: they compile to the same code. NOTES.md, "Tests of the tools", names them.
 
 `bash tools/selftest.sh`, in WSL (`wsl.exe -e bash tools/selftest.sh`, about two minutes), tests the tools: the rule checker must give exactly the 175 findings that the examples in `tools/tests/rules` ask for, and `compare.py` and `match` must accept the right examples of the other folders and report each planted mistake.
 The examples have the names and types of the game, but most of their function bodies are made up; they aren't its source.
 
-## Not done yet
+</details>
+<details>
+<summary><b>Not done yet</b></summary>
 
 - Four functions are open. NOTES.md, "The open functions", says what is known about each.
 
@@ -119,6 +177,23 @@ The examples have the names and types of the game, but most of their function bo
 - The names of some locals, inline functions and constants are ours, because the debug info doesn't have them. They say `// our name`.
 - Several forms of source can give the same optimised code. In 42 of the functions the debug info lists other blocks than ours, or another variable. `python tools/records.py` lists all.
 
-## Credits
+</details>
+<details>
+<summary><b>Credits</b></summary>
 
-The tools come from the decompilations of [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp), Go Go Golf and [XGRA](https://github.com/lemiur/xgra-usa-decomp). The compilers are kept by [decompme](https://github.com/decompme/compilers).
+The tools come from the decompilations of [Hard Hitter Tennis](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp), Go Go Golf and [XGRA](https://github.com/Byrgenwerth-Labs/xgra-usa-decomp). The compilers are kept by [decompme](https://github.com/decompme/compilers).
+
+</details>
+<details>
+<summary><b>Disclaimer</b></summary>
+
+No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game's executable. The texts that stand in the code are here, because the source doesn't match without them. They belong to their owners.
+This is an unofficial project, not connected with the game's developer or publishers.
+
+Rights holders who have a concern about this repository can write to the e-mail address on
+[the organization's GitHub profile](https://github.com/Byrgenwerth-Labs).
+
+</details>
+</td>
+</tr>
+</table>
