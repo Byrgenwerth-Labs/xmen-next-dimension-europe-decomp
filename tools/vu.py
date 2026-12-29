@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
-"""Extract and assemble PS2 .vutext, without an SDK or companion files.
+"""Extract and assemble PS2 .vutext or standalone .vudata without an SDK.
 
     python vu.py extract game.elf src
     python vu.py build src program.bin
     python vu.py check game.elf src
     python vu.py verify game.elf src path/to/ee-dvp-as.exe
 
-Files are concatenated in filename order. Labels are local to a file. Their
-value in a DMA address or .word is an EE byte address, in a branch a VU
-instruction number. MPG sets the VU PC. Intervening VIF words don't advance
-it. A label just before the next packet can thus also denote the VU end PC.
+Files are concatenated in filename order. If .vutext is empty, the upload
+stream lives in .vudata and each file starts with .data for dvp-as.
+For stripped .vudata, an optional project config/symbols.csv supplies names.
+Labels are local to a file. Their value in a DMA address or .word is an EE
+byte address, in a branch a VU instruction number. MPG sets the VU PC.
+Intervening VIF words don't advance it. A label just before the next
+packet can thus also denote the VU end PC.
 
 Sources go straight to ee-dvp-as. ;@base records the EE origin, .space
 with ;@open reserves a named external asset, and ;@bits retains unused
@@ -18,6 +21,7 @@ Branch expressions use byte addends (one VU1 wrap is 0x4000 bytes).
 """
 import argparse
 from collections import defaultdict
+import csv
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -552,7 +556,7 @@ def finish_transfer(data, block, start, args):
     data[start + 2] = count8(str(count))
 
 
-def assemble(folder, expected_base=None):
+def assemble(folder, expected_base=None, expected_section=None):
     """Resolve forward branches and DMA relocations after laying out each file."""
     data = bytearray()
     holes = []
@@ -563,6 +567,7 @@ def assemble(folder, expected_base=None):
         labels, addresses, fixups, blocks = {}, {}, [], []
         pc = None
         start = len(data)
+        section = '.vutext'
         alignment = 1
         try:
             for where, line, comment in statements(path):
@@ -605,6 +610,12 @@ def assemble(folder, expected_base=None):
                     require(not data and len(args) == 1, 'misplaced @base')
                     origin = bits32(args[0])
                     require(expected_base is None or origin == expected_base, 'wrong @base')
+                    continue
+                if op == '.DATA':
+                    # A whole object in .vudata has the same flat layout as .vutext.
+                    require(not args and not blocks and offset == start and section == '.vutext',
+                            'misplaced .data')
+                    section = '.vudata'
                     continue
                 if op == '.SPACE':
                     if comment.startswith('@open '):
@@ -657,6 +668,8 @@ def assemble(folder, expected_base=None):
                 locations.append((offset, where))
 
             require(not blocks, 'missing end directive')
+            require(expected_section is None or section == expected_section,
+                    f'expected {expected_section}, got {section}')
             data.extend(bytes((start - len(data)) % alignment))
             for where, offset, text, pc, extra in fixups:
                 if pc is None:
@@ -727,10 +740,12 @@ class Image:
         self.elf = ELF32(path)
         headers, sections = self.elf.headers, self.elf.sections
         contents = self.elf.contents
-        vu = sections['.vutext']
+        text = sections.get('.vutext')
+        self.section = '.vutext' if text and text[5] else '.vudata'
+        vu = sections[self.section]
         self.base = vu[3]
         self.data = contents(vu)
-        require(len(self.data) == vu[5], 'truncated .vutext')
+        require(self.data, 'empty VU sections')
         self.names = defaultdict(list)
         self.markers = defaultdict(set)
         self.objects = {0}
@@ -745,7 +760,7 @@ class Image:
                 # Older linkers put even VU labels in section 1. Use the
                 # address interval, excluding unrelated symbols at its ends.
                 if (off == len(self.data) and index != headers.index(vu)
-                        and not name.startswith(('__vutext', '_$'))):
+                        and not name.startswith(('__' + self.section[1:], '_$'))):
                     continue
                 if off == 0 and name.startswith('__libupd_'):
                     continue
@@ -796,7 +811,24 @@ class Image:
         self.raw = {}
         self.holes = {}
         self.classify()
+        if self.section == '.vudata' and '.symtab' not in sections:
+            self.project_labels(Path(path))
         self.branches = self.branch_labels()
+
+    def project_labels(self, path):
+        # The European Bust-A-Move ELF is stripped. Its project map also
+        # includes unrelated EE variables, so accept only micro labels and
+        # DMA entry points. Packet layout never depends on this file.
+        table = path.parent.parent / 'config' / 'symbols.csv'
+        if path.parent.name != 'orig' or not table.is_file():
+            return
+        with table.open(encoding='utf-8-sig', newline='') as stream:
+            for row in csv.DictReader(stream):
+                off = int(row['address'], 0) - self.base
+                name = row['name']
+                if (off in self.boundaries and re.fullmatch(r'_\$\w+', name) or
+                        off in self.markers['dma'] and re.fullmatch(r'\w+', name)):
+                    self.names[off].append(name)
 
     def word(self, off):
         return struct.unpack_from('<I', self.data, off)[0]
@@ -817,6 +849,11 @@ class Image:
                     end = start + (1 + (self.word(start) & 65535)) * 16
                     require(self.word(end) == 0x70000000, 'missing DMAend')
                     self.markers['dma'].update((start, end))
+                    # An initial CNT can set up VIF before the CNT with
+                    # the first MPG. Its QWC must lead exactly to that tag.
+                    if start and self.word(0) == (0x10000000 | (start // 16 - 1)):
+                        self.markers['dma'].add(0)
+                        start = 0
                 if c.section.endswith('.0'):
                     self.objects.add(start)
 
@@ -924,6 +961,8 @@ def lines(image, begin, end):
 
     if begin == 0:
         yield f'    ;@base 0x{image.base:08x}'
+    if image.section == '.vudata':
+        yield '    .data'
     transfer = None
     gif_end = dma_end = None
     while True:
@@ -1051,7 +1090,7 @@ def extract(exe, folder):
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     for name, start, stop in objects(image):
-        header = [f'; .vutext +0x{start:05x}..+0x{stop:05x}  ({stop - start} bytes)',
+        header = [f'; {image.section} +0x{start:05x}..+0x{stop:05x}  ({stop - start} bytes)',
                   '; EE addresses are bytes. MPG and branch addresses count instruction pairs.',
                   '; Inside MPG, _$name is the EE label and name is the VU branch target.']
         path = folder / name
@@ -1064,6 +1103,8 @@ def link_object(obj, image, start):
     """
     require((obj.kind, obj.machine) == (1, 8), 'expected MIPS relocatable ELF')
     sections = obj.sections
+    if image.section == '.vudata':
+        require(not sections['.vutext'][5], 'expected .data for a .vudata upload')
     text_base = image.base + start
     align = max(1, sections['.vudata'][8])
     data_base = text_base + sections['.vutext'][5]
@@ -1118,7 +1159,7 @@ def link_object(obj, image, start):
 
     # Section type 0x7ffff421 describes a VU address interval. The SDK
     # repeats a fill byte (often zero) for the entire interval. The table
-    # points to the actual MPG payload in .vutext. Never append the fill.
+    # points to the actual MPG payload in the upload stream. Never append the fill.
     strings = obj.section('.DVP.ovlystrtab')
     overlays = {n for n in sections if n.startswith('.DVP.overlay.')}
     uploads = []
@@ -1206,7 +1247,7 @@ def verify(exe, folder, assembler):
 
 def check(exe, folder):
     image = Image(exe)
-    return compare(image, *assemble(folder, image.base))
+    return compare(image, *assemble(folder, image.base, image.section))
 
 
 def compare(image, actual, holes, locations, overlays_match=True):
@@ -1238,7 +1279,7 @@ def compare(image, actual, holes, locations, overlays_match=True):
                 continue
             while cursor + 1 < len(locations) and locations[cursor + 1][0] <= i:
                 cursor += 1
-            print(f'{locations[cursor][1]}: .vutext+0x{i:05x} (0x{image.base+i:08x}) '
+            print(f'{locations[cursor][1]}: {image.section}+0x{i:05x} (0x{image.base+i:08x}) '
                   f'expected {expected[i]:02x}, got {actual[i]:02x}')
             shown += 1
     if changed:
