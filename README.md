@@ -116,10 +116,11 @@ The map and the figures count the code that this project decompiles: 1,099,288 o
 | What | Functions | Bytes | |
 |---|---|---|---|
 | Libraries that come with the tools: Sony's, the C library, GCC's | 1108 | 208,736 | part of every PS2 game |
-| minilzo | 25 | 5,140 | public source |
 | Without a name: the space between functions, and small pieces of the libraries |  | 7,004 |  |
 
 The programs for the vector units, 14,944 bytes, are here: 2 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLUS_000.00 vu` compares them with the original, and all are identical. The figures don't count them.
+
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: minilzo 1.04. All 25 functions, 5,140 bytes, match, with everything they refer to: `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists them. The figures don't count them. minilzo is other people's work under its own licence, which stands in its files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
@@ -132,7 +133,7 @@ The programs for the vector units, 14,944 bytes, are here: 2 files in [`vu/`](vu
 `src/` is the original's `C:/Projects/`: `XMen3/SOURCE/Gamecode/arcade.cpp`, `PS2/Renderer/Character/ps2render.cpp`. `XMen3` is the game's own folder; `PS2`, `Paradox` and `Tools` have what draws, plays and loads. The files keep the spelling of the debug info. An inline function of a header stands in that header; its class stands in `include/types.h`.
 Ten more files hold only variables.
 
-**Left out:** minilzo, which is public source. Sony's and the C library have no debug info.
+**In `named/`:** minilzo. Sony's and the C library have no debug info and are left out.
 
 </details>
 <details>

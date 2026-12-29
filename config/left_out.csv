@@ -1,29 +1,4 @@
 address,size,name,file,what
-0x00203CB8,8,__lzo_ptr_linear,minilzo.cpp,minilzo
-0x00203CC0,104,__lzo_align_gap,minilzo.cpp,minilzo
-0x00203D28,8,lzo_assert,minilzo.cpp,minilzo
-0x00203D30,12,lzo_copyright,minilzo.cpp,minilzo
-0x00203D40,8,lzo_version,minilzo.cpp,minilzo
-0x00203D48,12,lzo_version_string,minilzo.cpp,minilzo
-0x00203D58,12,lzo_version_date,minilzo.cpp,minilzo
-0x00203D68,12,_lzo_version_string,minilzo.cpp,minilzo
-0x00203D78,12,_lzo_version_date,minilzo.cpp,minilzo
-0x00203D88,392,lzo_adler32,minilzo.cpp,minilzo
-0x00203F10,28,lzo_memcmp,minilzo.cpp,minilzo
-0x00203F30,28,lzo_memcpy,minilzo.cpp,minilzo
-0x00203F50,28,lzo_memmove,minilzo.cpp,minilzo
-0x00203F70,28,lzo_memset,minilzo.cpp,minilzo
-0x00203F90,8,basic_integral_check__Fv,minilzo.cpp,minilzo
-0x00203F98,8,basic_ptr_check__Fv,minilzo.cpp,minilzo
-0x00203FA0,528,ptr_check__Fv,minilzo.cpp,minilzo
-0x002041B0,348,_lzo_config_check,minilzo.cpp,minilzo
-0x00204310,52,schedule_insns_bug__Fv,minilzo.cpp,minilzo
-0x00204348,60,strength_reduce_bug__FPi,minilzo.cpp,minilzo
-0x00204388,228,__lzo_init2,minilzo.cpp,minilzo
-0x00204470,968,_lzo1x_1_do_compress__FPCUcUiPUcPUiPv,minilzo.cpp,minilzo
-0x00204838,320,lzo1x_1_compress,minilzo.cpp,minilzo
-0x00204978,828,lzo1x_decompress,minilzo.cpp,minilzo
-0x00204CB8,1100,lzo1x_decompress_safe,minilzo.cpp,minilzo
 0x0020EDC8,176,_start,,"Sony, C library, GCC"
 0x0020EE78,8,_exit,,"Sony, C library, GCC"
 0x0020EE80,8,_root,,"Sony, C library, GCC"

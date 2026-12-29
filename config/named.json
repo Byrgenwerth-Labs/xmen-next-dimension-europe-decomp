@@ -1,0 +1,13 @@
+[
+  {
+    "folder": "minilzo",
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/cc1.exe",
+    "as": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/ps2eeas.exe",
+    "cflags": "-O2 -g -G0 -fno-exceptions -D__cplusplus -D__GNUC__=2 -D__GNUC_MINOR__=95 -DLZO_REPRODUCE_BUILD",
+    "include": [
+      "named/minilzo/include"
+    ],
+    "language": "c++"
+  }
+]

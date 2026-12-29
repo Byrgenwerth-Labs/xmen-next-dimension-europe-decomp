@@ -9,7 +9,7 @@ X-Men: Next Dimension (USA), PlayStation 2, a build of 2002-07-07 whose executab
 - **Four are open,** 3,028 bytes: "The open functions" lists them, and `notes/open/` has the best version of each.
 - 180 of the 184 files with functions are complete, constants included, but for a text that nothing reads ("Headers of the original"). `src/` also has the ten files that hold only variables (Filename.cpp, movelst.cpp, ingame_text.cpp and others) and nine headers with inline functions.
 - `extract.py`: 1,457 types, 2,325 functions, 2,105 variables. `build.py --types`: all 6,051 checks of sizes and offsets pass, and 2,236 of 2,236 functions get the original's mangled name from our headers. `rules`: no [match] finding.
-- Left out: minilzo (public source, version 1.04 by its own check, compiled as C++; 25 functions, 5,140 bytes), and everything without debug info: Sony's libraries, the C library, the compiler's own.
+- minilzo (public source, version 1.04 by its own check, compiled as C++; 25 functions, 5,140 bytes) is in `named/`. Left out: everything without debug info: Sony's libraries, the C library, the compiler's own.
 
 ## What is in the executable
 
