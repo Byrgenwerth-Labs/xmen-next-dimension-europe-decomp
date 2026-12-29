@@ -1,7 +1,7 @@
 """named.py [--write] [FILE...]: compile named/ and compare it with the original, function by function
 
 named/ has code that is compared by the names of its functions alone: libraries, and files of the game that were
-compiled without debug info. config/named.json says how each folder of it was compiled, and
+compiled without debug info. config/named.json says how each folder or file of it was compiled, and
 config/named.csv lists the functions. A function matches when all its instructions are the original's and everything it
 refers to is the same: the same functions and variables by name, the same constants by their contents, and each variable
 without a name always at one address. --write brings the files' names and the results in config/named.csv up to date.
@@ -28,14 +28,14 @@ def compile_all(units):
         parts = json.load(f)
     buffer, lines = io.BytesIO(), []
     with tarfile.open(fileobj=buffer, mode='w', format=tarfile.USTAR_FORMAT) as tar:
-        for name in units + [n for folder in ('include', 'src', 'named') for n in files_below(folder, ('.h', '.inl'))]:
+        for name in units + [n for folder in ('include', 'src', 'named') for n in files_below(folder, ('.h', '.inl', '.def', '.s'))]:
             with open(os.path.join(ROOT, name), 'rb') as f:
                 text = f.read().replace(b'\r\n', b'\n')
             info = tarfile.TarInfo(name)
             info.size = len(text)
             tar.addfile(info, io.BytesIO(text))
     for unit in units:
-        p = next(p for p in parts if unit.startswith('named/' + p['folder']))
+        p = next(p for p in parts if (unit in p['files'] if 'files' in p else unit.startswith('named/' + p['folder'])))
         plus = not unit.endswith('.c') or p.get('language') == 'c++'
         defines = [x for x in p['cflags'].split() if x[:2] in ('-D', '-U')]
         flags = [x for x in p['cflags'].split() if x[:2] not in ('-D', '-U')]

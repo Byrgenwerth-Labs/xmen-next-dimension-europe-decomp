@@ -9,5 +9,94 @@
       "named/minilzo/include"
     ],
     "language": "c++"
+  },
+  {
+    "files": [
+      "named/newlib/libc/locale/locale.c",
+      "named/newlib/libc/reent/signalr.c",
+      "named/newlib/libc/signal/signal.c",
+      "named/newlib/libc/stdio/fflush.c",
+      "named/newlib/libc/stdio/findfp.c",
+      "named/newlib/libc/stdio/fiprintf.c",
+      "named/newlib/libc/stdio/fread.c",
+      "named/newlib/libc/stdio/fvwrite.c",
+      "named/newlib/libc/stdio/makebuf.c",
+      "named/newlib/libc/stdio/printf.c",
+      "named/newlib/libc/stdio/refill.c",
+      "named/newlib/libc/stdio/sprintf.c",
+      "named/newlib/libc/stdio/sscanf.c",
+      "named/newlib/libc/stdio/ungetc.c",
+      "named/newlib/libc/stdio/vfiprintf.c",
+      "named/newlib/libc/stdio/vfprintf.c",
+      "named/newlib/libc/stdio/vfscanf.c",
+      "named/newlib/libc/stdio/wsetup.c",
+      "named/newlib/libc/stdlib/abort.c",
+      "named/newlib/libc/stdlib/dtoa.c",
+      "named/newlib/libc/stdlib/exit.c",
+      "named/newlib/libc/stdlib/malign.c",
+      "named/newlib/libc/stdlib/malloc.c",
+      "named/newlib/libc/stdlib/mprec.c",
+      "named/newlib/libc/stdlib/qsort.c",
+      "named/newlib/libc/stdlib/strtod.c",
+      "named/newlib/libc/stdlib/strtol.c",
+      "named/newlib/libc/stdlib/strtoul.c",
+      "named/newlib/libc/string/index.c",
+      "named/newlib/libc/string/strcasecmp.c",
+      "named/newlib/libc/string/strrchr.c",
+      "named/newlib/libm/math/ef_fmod.c",
+      "named/newlib/libm/math/ef_pow.c",
+      "named/newlib/libm/math/sf_ceil.c",
+      "named/newlib/libm/math/wf_fmod.c",
+      "named/newlib/libm/math/wf_pow.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/stdlib/freer.c",
+      "named/newlib/libc/stdlib/malignr.c",
+      "named/newlib/libc/stdlib/reallocr.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES -DINTERNAL_NEWLIB -DSIZE_T_SMALLER_THAN_LONG -DMALLOC_ALIGNMENT=16",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libc/stdlib/mallocr.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES -DINTERNAL_NEWLIB -DDEFINE_MALLOC -DSIZE_T_SMALLER_THAN_LONG -DMALLOC_ALIGNMENT=16",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/newlib/libgcc/libgcc2.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -DL__main",
+    "include": [
+      "named/newlib/include",
+      "named/newlib/libm/common"
+    ]
   }
 ]
