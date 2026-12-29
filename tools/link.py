@@ -144,7 +144,7 @@ def places(o, unit, original):
             elif kind == LOW and high and high[0] == s:
                 votes[s.section][((high[2] & 0xFFFF) << 16) + signed(there) - ((high[1] & 0xFFFF) << 16) - signed(ours) - s.value] += 1
             elif kind in (GPREL, LITERAL):
-                votes[s.section][original.gp + signed(there) - signed(ours) - own_gp * (s.kind == 3) - s.value] += 1
+                votes[s.section][original.gp + signed(there) - signed(ours) - own_gp - s.value] += 1
             elif kind == WORD:
                 votes[s.section][there - ours - s.value] += 1
     return {n: known(n) for n, s in enumerate(o.sections) if s.flags & 2 and s.size and s.type in (1, NOBITS) and known(n) is not None}
