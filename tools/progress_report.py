@@ -1,0 +1,104 @@
+"""progress_report.py [--version | FILE]: the progress as an objdiff report (version 2, JSON), which bytematch.dev reads
+
+It compiles nothing and needs no game: like tools/status_chart.py it takes every function from config/functions.csv, and
+one counts as matched when it isn't open, which is what tools/compare.py proves. .github/workflows/progress.yml runs it
+after each push and hands the report on.
+An open function gets the share of its instructions that are right, as the first lines of its file in notes/open/ say,
+but never 100; without a number there it gets 0. Assembly of the original is left out, or counts as not matched where
+status_chart.py counts it. No file is marked as linked: the comparison goes function by function, nothing is linked.
+--version prints the name of the version, that of the game's executable."""
+import json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import status_chart as chart
+
+EQUAL = re.compile(r'(?:OPEN:|bytes\):) matches\b|a form that matches|instructions are right|Differs: nothing')
+COUNT = re.compile(r'([\d,]+) of ([\d,]+) instructions( are the same)?')
+
+
+def version():
+    name = 'SLUS_205.68'                                        # a project without config/game.json
+    if os.path.exists(chart.path('config', 'game.json')):
+        with open(chart.path('config', 'game.json'), encoding='utf-8') as f:
+            name = json.load(f)['exe']
+    return re.sub(r'\.(elf|debug)$', '', name)
+
+
+def nearly():
+    """{name in notes/open/: per cent of the instructions that are right}"""
+    out, folder = {}, chart.path('notes', 'open')
+    for name in os.listdir(folder) if os.path.isdir(folder) else []:
+        with open(os.path.join(folder, name), encoding='utf-8', errors='replace') as f:
+            top = ' '.join(line.strip(' /*\n') for line in f.readlines()[:12])
+        m, right = COUNT.search(top), 0
+        if EQUAL.search(top):
+            right = 1
+        elif m:
+            part = int(m[1].replace(',', '')) / int(m[2].replace(',', ''))
+            right = part if m[3] else 1 - part
+        out[os.path.splitext(name)[0]] = min(99.99, max(0, 100 * right))
+    return out
+
+
+def readable(name):
+    """The name of a C++ function as the source has it, or None for one that isn't mangled"""
+    try:
+        import demangle
+        n = demangle.demangle(name)
+        if not n:
+            return None
+        method = {'constructor': n.cls, 'destructor': f'~{n.cls}'}.get(n.kind, n.method)
+        return (f'{n.cls}::' if n.cls else '') + f"{method}({', '.join(demangle.spell(a) for a in n.args)})" + \
+            (' const' if n.const else '')
+    except (ImportError, ValueError):                           # a type that the reader doesn't know
+        return None
+
+
+def measures(functions, units, percent=lambda part, whole: round(100 * part / whole, 4) if whole else 0):
+    size, done = sum(f['bytes'] for f in functions), [f for f in functions if f['percent'] == 100]
+    code = sum(f['bytes'] for f in done)
+    return {'fuzzy_match_percent': percent(sum(f['bytes'] * f['percent'] / 100 for f in functions), size),
+            'total_code': str(size), 'matched_code': str(code), 'matched_code_percent': percent(code, size),
+            'total_functions': len(functions), 'matched_functions': len(done),
+            'matched_functions_percent': percent(len(done), len(functions)), 'total_units': units}
+
+
+def report():
+    rows, assembly_counted = chart.functions()
+    records = {(int(r['address'], 16), r['file']): r for r in chart.table('functions.csv')}
+    share, files = nearly(), {}
+    for address, size, file, state in rows:
+        if state == 'assembly' and not assembly_counted:
+            continue
+        r = records[address, file]
+        right = 100 if state == 'matched' else 0 if state == 'assembly' else \
+            max((share[n] for n in chart.plain(r) if n in share), default=0)
+        f = {'name': r['name'], 'bytes': size, 'percent': right, 'address': address}
+        files.setdefault(file, []).append(f)
+    units = []
+    for file, functions in sorted(files.items()):
+        listed = []
+        for f in functions:
+            about = {'virtual_address': str(f['address'])}
+            if 'kind' in records[f['address'], file] and readable(f['name']):
+                about['demangled_name'] = readable(f['name'])
+            listed.append({'name': f['name'], 'size': str(f['bytes']), 'fuzzy_match_percent': round(f['percent'], 4),
+                           'metadata': about})
+        units.append({'name': os.path.splitext(file)[0], 'measures': measures(functions, 1), 'functions': listed,
+                      'metadata': {'source_path': f'src/{file}'}})
+    return {'version': 2, 'measures': measures([f for u in files.values() for f in u], len(units)), 'units': units}
+
+
+if __name__ == '__main__':
+    if sys.argv[1:] == ['--version']:
+        print(version())
+    elif len(sys.argv) == 2:
+        os.makedirs(os.path.dirname(os.path.abspath(sys.argv[1])), exist_ok=True)
+        done = report()
+        with open(sys.argv[1], 'w', encoding='utf-8', newline='\n') as f:
+            json.dump(done, f, separators=(',', ':'))
+        m = done['measures']
+        print(f"{version()}: {m['matched_functions']} of {m['total_functions']} functions, "
+              f"{m['matched_code']} of {m['total_code']} bytes")
+    else:
+        sys.exit(__doc__)
