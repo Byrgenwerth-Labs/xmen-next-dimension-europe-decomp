@@ -1,10 +1,39 @@
-# X-Men: Next Dimension decompilation (Europe, SLES-50898)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <img src="docs/readme/banner-light.svg" alt="X-Men: Next Dimension. Europe. It was sold without its names. With the share of its functions and code matched so far." width="100%">
+</picture>
+
+<div align="center">
+
+*A byte-matching decompilation of X-Men: Next Dimension*<br>
+*(PlayStation 2, Europe): C++ that the original compiler turns back*<br>
+*into the game's own instructions, function by function.*
+
+</div>
+
+<div align="center">
+
+<sub>[status](docs/status.svg) &nbsp;·&nbsp; [what the code revealed](NOTES.md) &nbsp;·&nbsp; [which C gives which code](docs/idioms.md) &nbsp;·&nbsp; [the source rules](AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-how-it-works-dark.svg">
+  <img src="docs/readme/heading-how-it-works-light.svg" alt="How it works" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/how-it-works-dark.svg">
+  <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
+</picture>
 
 A byte-matching decompilation of **X-Men: Next Dimension**, PlayStation 2, the European release as it was sold. The game is written in C++, most of it in the style of C.
 
 **Progress: 2,364 of 2,413 functions** of the game's own code compile to the original's bytes, 99.66% of 988,616 bytes. The other 49 (3,404 bytes) are assembly in the original, most of them for the vector unit; they stand in `src/` as assembly, are identical, and aren't counted. No function is open, and the constants, tables and texts of all files agree as well.
 
-**This executable has no names, no types and no debug info.** An American build of 2002-07-07 has all of them, and [its decompilation](https://github.com/lemiur/xmen-next-dimension-usa-decomp) was the start of this one: each function here was assigned to the American one that it comes from, and took its name, parameters and types from there, as far as the code of this release still fits them. The European game is some months younger: 710 functions have changed, and 230 are new.
+**This executable has no names, no types and no debug info.** An American build of 2002-07-07 has all of them, and [its decompilation](https://github.com/Byrgenwerth-Labs/xmen-next-dimension-usa-decomp) was the start of this one: each function here was assigned to the American one that it comes from, and took its name, parameters and types from there, as far as the code of this release still fits them. The European game is some months younger: 710 functions have changed, and 230 are new.
 
 - A function without an American counterpart is called `func_` with its address. It has no invented name; the comment above it says what it does.
 - `// our name` marks what was named for this project: new locals, members, variables and constants.
@@ -13,9 +42,12 @@ A byte-matching decompilation of **X-Men: Next Dimension**, PlayStation 2, the E
 
 **The game was never run from this source.** Functions are compared one by one; there is no link step, and no complete executable is built.
 
-No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts and tables that stand in the code are here, because the source doesn't match without them. They belong to their owners. This is an unofficial project, not connected with the game's developer or publishers.
+<a id="setup"></a>
 
-## Setup
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-setup-dark.svg">
+  <img src="docs/readme/heading-setup-light.svg" alt="Setup" width="100%">
+</picture>
 
 1. Put the game's executable, `SLES_508.98` from the disc, in `orig/`. `orig/README.md` has its size and SHA-1.
 2. Get `ee-gcc2.95.3-114` from the release "compilers" of [decompme/compilers](https://github.com/decompme/compilers), and put it in a folder of its name under `~/ps2-compilers` in WSL. It is SN Systems' GCC, for Windows. Three programs of `lib/gcc-lib/ee/2.95.3/` are used:
@@ -35,7 +67,12 @@ You need Python 3.9 or later. `pip install capstone` adds instruction text to th
 
 The American project isn't needed for any of this. Some tools compare with it, and want it beside this folder; see "With the American build". `rules` says at its start that it leaves out what it would compare with it.
 
-## Working on a function
+<a id="working-on-a-function"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-working-dark.svg">
+  <img src="docs/readme/heading-working-light.svg" alt="Working on a function" width="100%">
+</picture>
 
 ```
 python tools/show.py -i AnimationMovementBodge          # the original's instructions, with the names of what they use
@@ -58,7 +95,21 @@ build/bin/rules                                         # check src/ against the
 
 A function counts as matched when its length and every instruction are identical, and every address points at the same function, variable or constant as in the original. It must also pass the [match] rules (`rules`).
 
-## With the American build
+<table>
+<tr>
+<td>
+<details>
+<summary><b>The progress map</b></summary>
+
+<img src="docs/status.svg" alt="Progress map" width="780">
+
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`.</sub>
+
+<!-- status:figures -->2,364 of 2,413 functions matched (97.97%), 985,212 of 988,616 bytes (99.66%).
+
+</details>
+<details>
+<summary><b>With the American build</b></summary>
 
 `include/types.h`, `functions.h`, `globals.h` and most tables of `config/` are written by tools, from the American project and the hand-written tables of `config/` that say what has changed. To write them again, or to see a function of both releases side by side, put the American project beside this folder as `xmen-decomp`, set it up by its own README, its executable included, and run its `python tools/extract.py`. `rules` then also checks locals and types against its debug info. The tools and tables call the American build "the sister".
 
@@ -72,7 +123,9 @@ wsl.exe -e build/bin/assign                             #   work out again which
 wsl.exe -e build/bin/assign 0x0013D338                  #   or tell why one function has its name
 ```
 
-## What this release does differently
+</details>
+<details>
+<summary><b>What this release does differently</b></summary>
 
 From reading both sources, not from playing.
 
@@ -97,13 +150,17 @@ From reading both sources, not from playing.
 | drawing | lights for 16 objects | for 32; the shadow of a fighter is drawn through a grid that lies on the floor (`func_0019D278`) |
 | messages for the developers | printed | `printf` does nothing |
 
-## Which files
+</details>
+<details>
+<summary><b>Which files</b></summary>
 
 `src/` is the original's `C:/Projects/`: `XMen3/SOURCE/Gamecode/arcade.cpp`, `PS2/Renderer/Character/ps2render.cpp`. `XMen3` is the game's own folder; `PS2`, `Paradox` and `Tools` have what draws, plays and loads. The names of the files come from the American build and from the texts of asserts. Six have none, and are called `unnamed_` with an address. An inline function of a header stands in that header; its class stands in `include/types.h`.
 
 **Left out:** the libraries of Sony and of C.
 
-## Compiler
+</details>
+<details>
+<summary><b>Compiler</b></summary>
 
 | | |
 |---|---|
@@ -114,7 +171,9 @@ From reading both sources, not from playing.
 
 NOTES.md has the evidence. There are no workarounds in the compiler.
 
-## Layout
+</details>
+<details>
+<summary><b>Layout</b></summary>
 
 | Path | |
 |---|---|
@@ -135,7 +194,9 @@ NOTES.md has the evidence. There are no workarounds in the compiler.
 | `NOTES.md` | what is known about the game's source and the compiler, and what isn't |
 | `AGENTS.md` | the source rules |
 
-## Is the comparison to be trusted?
+</details>
+<details>
+<summary><b>Is the comparison to be trusted?</b></summary>
 
 `build/bin/mutate` plants a mistake in every matching function and compares again. One round over the source (`mutate -s src -n 1 -r 7`) planted 1,778 mistakes. 1,511 of them compiled, and 5 of these still matched. All were read, and none is a hole: they compile to the same code. NOTES.md names them.
 
@@ -144,6 +205,22 @@ The examples have the names and types of the game, but most of their function bo
 
 A match doesn't prove a name, a type that leaves no trace, or a parameter that a function only hands on. Several forms of source can give the same optimised code.
 
-## Credits
+</details>
+<details>
+<summary><b>Credits</b></summary>
 
-The names, and the start of most functions, come from the decompilation of the [American build](https://github.com/lemiur/xmen-next-dimension-usa-decomp). The tools come from there and from the decompilations of [Hard Hitter Tennis](https://github.com/lemiur/hard-hitter-tennis-decomp), Go Go Golf and [XGRA](https://github.com/lemiur/xgra-usa-decomp). The compilers are kept by [decompme](https://github.com/decompme/compilers).
+The names, and the start of most functions, come from the decompilation of the [American build](https://github.com/Byrgenwerth-Labs/xmen-next-dimension-usa-decomp). The tools come from there and from the decompilations of [Hard Hitter Tennis](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp), Go Go Golf and [XGRA](https://github.com/Byrgenwerth-Labs/xgra-usa-decomp). The compilers are kept by [decompme](https://github.com/decompme/compilers).
+
+</details>
+<details>
+<summary><b>Disclaimer</b></summary>
+
+No executable, picture, sound or other file of the game is in this repository, and neither is a compiler. You need your own copy of the game. The texts and tables that stand in the code are here, because the source doesn't match without them. They belong to their owners. This is an unofficial project, not connected with the game's developer or publishers.
+
+Rights holders who have a concern about this repository can write to the e-mail address on
+[the organization's GitHub profile](https://github.com/Byrgenwerth-Labs).
+
+</details>
+</td>
+</tr>
+</table>
