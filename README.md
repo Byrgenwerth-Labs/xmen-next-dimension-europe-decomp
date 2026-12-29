@@ -101,9 +101,11 @@ In a few places the original only shows that something stood there, not what: a 
 
 <img src="docs/status.svg" alt="Progress map" width="780">
 
-<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`. `python tools/progress_report.py FILE` writes the same figures as an objdiff report, which [ByteMatch](https://bytematch.dev) reads.</sub>
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. Grey is assembly in the original, which is counted apart. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`. `python tools/progress_report.py FILE` writes an objdiff report for [ByteMatch](https://bytematch.dev); it counts every function, the libraries included.</sub>
 
 <!-- status:figures -->2,281 of 2,325 functions matched (98.11%), 1,093,108 of 1,099,288 bytes (99.44%).
+
+<!-- whole:figures -->With the libraries that the program contains: 2,368 of 3,458 functions (68.48%), 1,131,960 of 1,313,156 bytes (86.20%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/xmen-next-dimension-usa-decomp) shows these.
 
 <!-- linked:figures -->Linked: 137 of 184 files, 654,384 of 1,099,288 bytes (59.53%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -111,7 +113,7 @@ In a few places the original only shows that something stood there, not what: a 
 <details>
 <summary><b>What is missing</b></summary>
 
-The map and the figures count the code that this project decompiles: 1,099,288 of the 1,335,112 bytes of code in the executable (82%). The rest isn't here:
+The map and the first line of figures count the code of `src/`: 1,099,288 of the 1,335,112 bytes of code in the executable (82%). The rest isn't here:
 
 | What | Functions | Bytes | |
 |---|---|---|---|
@@ -120,7 +122,7 @@ The map and the figures count the code that this project decompiles: 1,099,288 o
 
 The programs for the vector units, 14,944 bytes, are here: 2 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLUS_000.00 vu` compares them with the original, and all are identical. The figures don't count them.
 
-More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: minilzo 1.04, the C library (newlib 1.8.2) and GCC's own functions, not all of them. Of its 91 functions 87 match (38,852 bytes), with everything they refer to; 4 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The figures don't count them. newlib and GCC's library are other people's work under their own licences: `named/newlib/COPYING.NEWLIB`, `named/newlib/COPYING.GCC` and the heads of the files. minilzo is other people's work under the GPL; its notice stands in its files.
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: minilzo 1.04, the C library (newlib 1.8.2) and GCC's own functions, not all of them. Of its 91 functions 87 match (38,852 bytes), with everything they refer to; 4 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. newlib and GCC's library are other people's work under their own licences: `named/newlib/COPYING.NEWLIB`, `named/newlib/COPYING.GCC` and the heads of the files. minilzo is other people's work under the GPL; its notice stands in its files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
