@@ -109,6 +109,17 @@ A function counts as matched when its length and every instruction are identical
 
 </details>
 <details>
+<summary><b>What is missing</b></summary>
+
+The map and the figures count the code that this project decompiles: 988,616 of the 1,215,036 bytes of code in the executable (81%). The rest isn't here:
+
+| What | Functions | Bytes | |
+|---|---|---|---|
+| Programs for the vector units |  | 15,136 | **not decompiled**; not C |
+| Code without names in this release: in the American one minilzo, Sony's and the C library stand there |  | 211,284 | libraries |
+
+</details>
+<details>
 <summary><b>With the American build</b></summary>
 
 `include/types.h`, `functions.h`, `globals.h` and most tables of `config/` are written by tools, from the American project and the hand-written tables of `config/` that say what has changed. To write them again, or to see a function of both releases side by side, put the American project beside this folder as `xmen-decomp`, set it up by its own README, its executable included, and run its `python tools/extract.py`. `rules` then also checks locals and types against its debug info. The tools and tables call the American build "the sister".
