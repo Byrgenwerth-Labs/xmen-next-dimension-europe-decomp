@@ -5,7 +5,8 @@ one counts as matched when it isn't open, which is what tools/compare.py proves.
 after each push and hands the report on.
 An open function gets the share of its instructions that are right, as the first lines of its file in notes/open/ say,
 but never 100; without a number there it gets 0. Assembly of the original is left out, or counts as not matched where
-status_chart.py counts it. No file is marked as linked: the comparison goes function by function, nothing is linked.
+status_chart.py counts it. The files that tools/link.py found to come out of the linker identical, code, constants and
+variables (config/linked.csv), are marked as linked.
 --version prints the name of the version, that of the game's executable."""
 import json, os, re, sys
 
@@ -54,13 +55,15 @@ def readable(name):
         return None
 
 
-def measures(functions, units, percent=lambda part, whole: round(100 * part / whole, 4) if whole else 0):
+def measures(functions, units, linked, percent=lambda part, whole: round(100 * part / whole, 4) if whole else 0):
     size, done = sum(f['bytes'] for f in functions), [f for f in functions if f['percent'] == 100]
     code = sum(f['bytes'] for f in done)
     return {'fuzzy_match_percent': percent(sum(f['bytes'] * f['percent'] / 100 for f in functions), size),
             'total_code': str(size), 'matched_code': str(code), 'matched_code_percent': percent(code, size),
             'total_functions': len(functions), 'matched_functions': len(done),
-            'matched_functions_percent': percent(len(done), len(functions)), 'total_units': units}
+            'matched_functions_percent': percent(len(done), len(functions)),
+            'complete_code': str(sum(f['bytes'] for f in linked)), 'complete_code_percent': percent(sum(f['bytes'] for f in linked), size),
+            'total_units': units, 'complete_units': len({f['file'] for f in linked})}
 
 
 def report():
@@ -73,9 +76,9 @@ def report():
         r = records[address, file]
         right = 100 if state == 'matched' else 0 if state == 'assembly' else \
             max((share[n] for n in chart.plain(r) if n in share), default=0)
-        f = {'name': r['name'], 'bytes': size, 'percent': right, 'address': address}
+        f = {'name': r['name'], 'bytes': size, 'percent': right, 'address': address, 'file': file}
         files.setdefault(file, []).append(f)
-    units = []
+    whole, units = {r['file'] for r in chart.table('linked.csv') if r['linked'] == 'yes'}, []
     for file, functions in sorted(files.items()):
         listed = []
         for f in functions:
@@ -84,9 +87,10 @@ def report():
                 about['demangled_name'] = readable(f['name'])
             listed.append({'name': f['name'], 'size': str(f['bytes']), 'fuzzy_match_percent': round(f['percent'], 4),
                            'metadata': about})
-        units.append({'name': os.path.splitext(file)[0], 'measures': measures(functions, 1), 'functions': listed,
-                      'metadata': {'source_path': f'src/{file}'}})
-    return {'version': 2, 'measures': measures([f for u in files.values() for f in u], len(units)), 'units': units}
+        units.append({'name': os.path.splitext(file)[0], 'measures': measures(functions, 1, functions if file in whole else []), 'functions': listed,
+                      'metadata': {'complete': file in whole, 'source_path': f'src/{file}'}})
+    everything = [f for functions in files.values() for f in functions]
+    return {'version': 2, 'measures': measures(everything, len(units), [f for f in everything if f['file'] in whole]), 'units': units}
 
 
 if __name__ == '__main__':
@@ -99,6 +103,6 @@ if __name__ == '__main__':
             json.dump(done, f, separators=(',', ':'))
         m = done['measures']
         print(f"{version()}: {m['matched_functions']} of {m['total_functions']} functions, "
-              f"{m['matched_code']} of {m['total_code']} bytes")
+              f"{m['matched_code']} of {m['total_code']} bytes; linked: {m['complete_units']} of {m['total_units']} files, {m['complete_code']} bytes")
     else:
         sys.exit(__doc__)
