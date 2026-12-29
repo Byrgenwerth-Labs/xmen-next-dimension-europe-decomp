@@ -107,6 +107,21 @@ In a few places the original only shows that something stood there, not what: a 
 
 </details>
 <details>
+<summary><b>What is missing</b></summary>
+
+The map and the figures count the code that this project decompiles: 1,099,288 of the 1,335,112 bytes of code in the executable (82%). The rest isn't here:
+
+| What | Functions | Bytes | |
+|---|---|---|---|
+| Libraries that come with the tools: Sony's, the C library, GCC's | 1108 | 208,736 | part of every PS2 game |
+| minilzo | 25 | 5,140 | public source |
+| Programs for the vector units |  | 14,944 | **not decompiled**; not C |
+| Without a name: the space between functions, and small pieces of the libraries |  | 7,004 |  |
+
+[`config/left_out.csv`](config/left_out.csv) names every function of it.
+
+</details>
+<details>
 <summary><b>Which files</b></summary>
 
 `src/` is the original's `C:/Projects/`: `XMen3/SOURCE/Gamecode/arcade.cpp`, `PS2/Renderer/Character/ps2render.cpp`. `XMen3` is the game's own folder; `PS2`, `Paradox` and `Tools` have what draws, plays and loads. The files keep the spelling of the debug info. An inline function of a header stands in that header; its class stands in `include/types.h`.
