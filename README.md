@@ -107,6 +107,8 @@ A function counts as matched when its length and every instruction are identical
 
 <!-- status:figures -->2,364 of 2,413 functions matched (97.97%), 985,212 of 988,616 bytes (99.66%).
 
+<!-- linked:figures -->Linked: 123 of 187 files, 305,316 of 988,616 bytes (30.88%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
+
 </details>
 <details>
 <summary><b>What is missing</b></summary>
@@ -117,6 +119,8 @@ The map and the figures count the code that this project decompiles: 988,616 of 
 |---|---|---|---|
 | Programs for the vector units |  | 15,136 | **not decompiled**; not C |
 | Code without names in this release: in the American one minilzo, Sony's and the C library stand there |  | 211,284 | libraries |
+
+**Before any code is left out of this project, for whatever reason, the project's owner has to be asked.** That goes for people and for AI agents alike.
 
 </details>
 <details>

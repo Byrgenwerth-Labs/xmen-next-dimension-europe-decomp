@@ -1,5 +1,7 @@
 # Source rules
 
+**Before any code is left out of this project, for whatever reason, the project's owner has to be asked.** That goes for people and for AI agents alike.
+
 What counts: every instruction and every address is the original's (`python tools/compare.py`), and `build/bin/rules` has no [match] finding. The aim is source that a programmer of 2002 could have written and that reads well; the bytes are its proof. Every function is written; what can still get better is how it reads, and a change must not lose a match. Ask before you stretch a rule, and before any new setting, macro or odd form.
 
 **This executable has no names, types or lines.** They come from the American build of 2002-07-07 and its decompilation (README.md, "With the American build"), and hold only as far as this executable's code shows them. `src/` stands for itself: it doesn't mention the other build.

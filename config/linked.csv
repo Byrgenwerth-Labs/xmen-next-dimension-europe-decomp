@@ -1,0 +1,188 @@
+file,bytes,linked,why
+PS2/FileIODrv/FileIODrv.cpp,2508,yes,
+PS2/General/General.cpp,216,yes,
+PS2/JoypadDrv/JoyPadDrv.cpp,1628,yes,
+PS2/Main/PS2Main.cpp,1388,no,.text: 4 of 350 words differ
+PS2/Maths/ps2math.cpp,5412,yes,
+PS2/MemoryCard/Memcard.cpp,13136,yes,
+PS2/Renderer/Character/framebuf.cpp,8456,no,.text: 6 of 2124 words differ
+PS2/Renderer/Character/ps2Setup.cpp,42372,no,2 functions are not in its object
+PS2/Renderer/Character/ps2render.cpp,47376,no,".data: overlaps another file; .text: 56 of 11914 words differ; ambient: has no value here, but one in the original"
+PS2/Renderer/Effects/Sprite.cpp,7068,yes,
+PS2/Renderer/Effects/beamdraw.cpp,5452,yes,
+PS2/Renderer/Effects/meshdraw.cpp,9456,yes,
+PS2/Renderer/Effects/particlesystem.cpp,6148,yes,
+PS2/Renderer/Effects/trails.cpp,1652,yes,
+PS2/Renderer/StateMngr.cpp,252,yes,
+PS2/Renderer/Texture/TextureManager.cpp,14940,no,1 functions are not in its object
+PS2/Renderer/Texture/TextureSort.cpp,2216,no,.data: overlaps another file
+PS2/Renderer/Texture/tim2.cpp,2948,yes,
+PS2/Renderer/endian.cpp,48,yes,
+PS2/Renderer/ps2Timer.cpp,516,no,.text: 1 of 132 words differ
+PS2/Renderer/ps2_3dfont.cpp,5536,no,.data: overlaps another file
+PS2/Sound/PS2Sound.cpp,3292,yes,
+PS2/mpegmovie/audiodec.cpp,2304,yes,
+PS2/mpegmovie/disp.cpp,3052,no,.data: 4 of 8 words differ; .text: 10 of 766 words differ
+PS2/mpegmovie/ps2Movie.cpp,5472,no,.text: 6 of 1376 words differ
+PS2/mpegmovie/read.cpp,796,yes,
+PS2/mpegmovie/readbuf.cpp,240,yes,
+PS2/mpegmovie/strfile.cpp,828,no,.text: 2 of 208 words differ
+PS2/mpegmovie/util.cpp,40,yes,
+PS2/mpegmovie/vibuf.cpp,4084,yes,
+PS2/mpegmovie/videodec.cpp,2040,yes,
+PS2/mpegmovie/vobuf.cpp,444,yes,
+PS2/streamTex/StreamTex.cpp,4708,yes,
+Paradox/Anim/SubObjs.cpp,480,yes,
+Paradox/Anim/pxAnimate.cpp,27560,no,1 functions are not in its object
+Paradox/Array_Manager.cpp,1788,yes,
+Paradox/Async_Manager.cpp,608,yes,
+Paradox/ClothHair/BonedAnim.cpp,7532,yes,
+Paradox/Debug/PxDebug.cpp,80,no,.rodata: its place is not known
+Paradox/Math/matrixmath.cpp,3280,yes,
+Paradox/Memory_Manager.cpp,1548,yes,
+Paradox/VariableLink.cpp,912,yes,
+Paradox/pxSound.cpp,1148,yes,
+Paradox/unnamed_0018CBE0.cpp,116,yes,
+Paradox/unnamed_0018CC58.cpp,276,yes,
+Paradox/unnamed_0018D268.cpp,352,no,.text: 2 of 88 words differ
+Tools/ParadoxME/PME_Source/MEFile.cpp,6128,yes,
+XMen3/SOURCE/Gamecode/AI.cpp,32064,yes,
+XMen3/SOURCE/Gamecode/ANIM_SHA.cpp,1148,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/Anim.cpp,18692,no,.text: 16 of 4680 words differ
+XMen3/SOURCE/Gamecode/Anim_bea.cpp,44,yes,
+XMen3/SOURCE/Gamecode/Anim_bps.cpp,44,yes,
+XMen3/SOURCE/Gamecode/Anim_cyc.cpp,84,yes,
+XMen3/SOURCE/Gamecode/Anim_for.cpp,684,yes,
+XMen3/SOURCE/Gamecode/Anim_gam.cpp,296,yes,
+XMen3/SOURCE/Gamecode/Anim_hav.cpp,44,yes,
+XMen3/SOURCE/Gamecode/Anim_lad.cpp,44,yes,
+XMen3/SOURCE/Gamecode/Anim_mag.cpp,120,yes,
+XMen3/SOURCE/Gamecode/Anim_mys.cpp,508,yes,
+XMen3/SOURCE/Gamecode/Anim_pho.cpp,44,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/Anim_sab.cpp,96,no,.bss: its place is not known; .rodata: its place is not known
+XMen3/SOURCE/Gamecode/Anim_sto.cpp,44,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/Anim_toa.cpp,44,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/Anim_wol.cpp,44,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/Animtrig.cpp,21792,no,.text: 2 of 5452 words differ
+XMen3/SOURCE/Gamecode/Async.cpp,4412,no,.data: overlaps another file
+XMen3/SOURCE/Gamecode/Backgrnd.cpp,4860,no,.data: overlaps another file; .text: 6 of 1220 words differ
+XMen3/SOURCE/Gamecode/BeamFX.cpp,1660,yes,
+XMen3/SOURCE/Gamecode/Chunk_Container.cpp,1988,yes,
+XMen3/SOURCE/Gamecode/DRAW.CPP,676,yes,
+XMen3/SOURCE/Gamecode/Debug.cpp,5644,yes,
+XMen3/SOURCE/Gamecode/DustSystem.cpp,2184,yes,
+XMen3/SOURCE/Gamecode/Extras.cpp,4128,yes,
+XMen3/SOURCE/Gamecode/Fade.cpp,280,yes,
+XMen3/SOURCE/Gamecode/Frontend.cpp,6232,no,.data: 11 of 26 words differ; .text: 106 of 1564 words differ
+XMen3/SOURCE/Gamecode/GameEvents.cpp,6148,yes,
+XMen3/SOURCE/Gamecode/GameInit.cpp,936,no,2 functions are not in its object
+XMen3/SOURCE/Gamecode/GameMem.cpp,788,yes,
+XMen3/SOURCE/Gamecode/GameTasks.cpp,728,yes,
+XMen3/SOURCE/Gamecode/Gameload.cpp,8268,no,.text: 1 of 2084 words differ
+XMen3/SOURCE/Gamecode/Gamepsx.cpp,1308,yes,
+XMen3/SOURCE/Gamecode/HitFX.cpp,200,yes,
+XMen3/SOURCE/Gamecode/INTRO.cpp,3236,no,.rodata: overlaps another file
+XMen3/SOURCE/Gamecode/InGame_Sprites.cpp,296,yes,
+XMen3/SOURCE/Gamecode/JoyPad.cpp,1712,yes,
+XMen3/SOURCE/Gamecode/LoadScreenLoad.cpp,256,yes,
+XMen3/SOURCE/Gamecode/Local.cpp,972,yes,
+XMen3/SOURCE/Gamecode/Main.cpp,14880,no,".text: 5 of 3726 words differ; fade_f: is not in the original; temp: has no value here, but one in the original"
+XMen3/SOURCE/Gamecode/Menu.cpp,84780,no,.data: 798 of 1294 words differ; .text: 74 of 21212 words differ
+XMen3/SOURCE/Gamecode/Obj_Proc.cpp,10104,yes,
+XMen3/SOURCE/Gamecode/Objects.cpp,960,no,.data: its place is not known
+XMen3/SOURCE/Gamecode/Opponent.cpp,2032,yes,
+XMen3/SOURCE/Gamecode/Panel.cpp,21596,yes,
+XMen3/SOURCE/Gamecode/PanelLoad.cpp,244,yes,
+XMen3/SOURCE/Gamecode/Physics.cpp,29196,no,.data: 16 of 160 words differ; .text: 3 of 7334 words differ
+XMen3/SOURCE/Gamecode/PhysicsGroup.cpp,424,yes,
+XMen3/SOURCE/Gamecode/PhysicsModel.cpp,4696,yes,
+XMen3/SOURCE/Gamecode/Practice.cpp,8648,no,.text: 72 of 2168 words differ
+XMen3/SOURCE/Gamecode/SFX_Cntl.cpp,1672,yes,
+XMen3/SOURCE/Gamecode/STUBS.cpp,1320,no,.text: overlaps another file
+XMen3/SOURCE/Gamecode/Sound.cpp,3352,no,.text: 2 of 848 words differ
+XMen3/SOURCE/Gamecode/Splines.cpp,4824,yes,
+XMen3/SOURCE/Gamecode/Transition.cpp,8848,no,.data: 16 of 28388 words differ; .text: 32 of 2218 words differ
+XMen3/SOURCE/Gamecode/Tweak.cpp,2748,yes,
+XMen3/SOURCE/Gamecode/VarLink.cpp,652,yes,
+XMen3/SOURCE/Gamecode/WideScrn.cpp,1456,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/anim_bas.cpp,44,yes,
+XMen3/SOURCE/Gamecode/anim_bis.cpp,784,yes,
+XMen3/SOURCE/Gamecode/anim_blo.cpp,44,yes,
+XMen3/SOURCE/Gamecode/anim_dar.cpp,44,yes,
+XMen3/SOURCE/Gamecode/anim_jug.cpp,104,yes,
+XMen3/SOURCE/Gamecode/anim_nig.cpp,3568,yes,
+XMen3/SOURCE/Gamecode/anim_psy.cpp,248,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/anim_pyr.cpp,44,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/anim_rog.cpp,208,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/anim_sna.cpp,44,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/anim_snb.cpp,44,no,.rodata: its place is not known
+XMen3/SOURCE/Gamecode/arcade.cpp,3560,no,.text: 3 of 896 words differ
+XMen3/SOURCE/Gamecode/beamsystem.cpp,2048,yes,
+XMen3/SOURCE/Gamecode/calculat.cpp,272,yes,
+XMen3/SOURCE/Gamecode/camera.cpp,9260,yes,
+XMen3/SOURCE/Gamecode/charact.cpp,24512,no,.data: 1 of 1534 words differ; .text: 1 of 6138 words differ
+XMen3/SOURCE/Gamecode/cmb_rate.cpp,2772,yes,
+XMen3/SOURCE/Gamecode/collide.cpp,8072,no,.text: 3 of 2026 words differ
+XMen3/SOURCE/Gamecode/control.cpp,38836,no,.text: 7 of 9736 words differ
+XMen3/SOURCE/Gamecode/defines.cpp,364,yes,
+XMen3/SOURCE/Gamecode/drawtext.cpp,2956,yes,
+XMen3/SOURCE/Gamecode/feMeshProc.cpp,4564,yes,
+XMen3/SOURCE/Gamecode/feStreamTex.cpp,904,yes,
+XMen3/SOURCE/Gamecode/fe_Assets.cpp,1096,yes,
+XMen3/SOURCE/Gamecode/fe_audioUtil.cpp,504,no,.data: 2 of 4 words differ; .text: 1 of 128 words differ
+XMen3/SOURCE/Gamecode/fe_camera.cpp,852,yes,
+XMen3/SOURCE/Gamecode/fe_charinfo.cpp,6704,no,.text: 9 of 1690 words differ
+XMen3/SOURCE/Gamecode/fe_draw.cpp,23200,no,.data: 547 of 634 words differ; .text: 140 of 5814 words differ
+XMen3/SOURCE/Gamecode/fe_mcutil.cpp,9572,no,.text: 77 of 2398 words differ
+XMen3/SOURCE/Gamecode/fe_menu.cpp,41380,no,.data: 263 of 1660 words differ; .rodata: overlaps another file; .text: 289 of 10372 words differ
+XMen3/SOURCE/Gamecode/fe_sound.cpp,52,yes,
+XMen3/SOURCE/Gamecode/fe_spr_lst.cpp,11260,no,.rodata: overlaps another file
+XMen3/SOURCE/Gamecode/fmv_play.cpp,736,no,.text: 1 of 186 words differ
+XMen3/SOURCE/Gamecode/fx_gen.cpp,928,yes,
+XMen3/SOURCE/Gamecode/ingame_menu.cpp,12964,no,.data: 60 of 592 words differ; .text: 16 of 3256 words differ
+XMen3/SOURCE/Gamecode/joypadShared.cpp,6408,yes,
+XMen3/SOURCE/Gamecode/main_not.cpp,39700,no,.text: 2564 of 9956 words differ
+XMen3/SOURCE/Gamecode/menu_particle.cpp,9896,no,.text: 1 of 2480 words differ
+XMen3/SOURCE/Gamecode/meshanimate.cpp,2564,yes,
+XMen3/SOURCE/Gamecode/newcharacter.cpp,676,yes,
+XMen3/SOURCE/Gamecode/neweffects.cpp,1412,yes,
+XMen3/SOURCE/Gamecode/newfx_bastion.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_beast.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_bishop.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_blob.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_bpsylocke.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_cyclops.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_darkphoenix.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_forge.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_gambit.cpp,1432,yes,
+XMen3/SOURCE/Gamecode/newfx_havok.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_juggernaut.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_ladydeath.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_magneto.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_main.cpp,20796,yes,
+XMen3/SOURCE/Gamecode/newfx_mystique.cpp,1028,yes,
+XMen3/SOURCE/Gamecode/newfx_nightcrawler.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_phoenix.cpp,816,yes,
+XMen3/SOURCE/Gamecode/newfx_psylocke.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_pyro.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_rogue.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_sabretooth.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_sentinel_a.cpp,1044,yes,
+XMen3/SOURCE/Gamecode/newfx_sentinel_b.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_storm.cpp,368,yes,
+XMen3/SOURCE/Gamecode/newfx_toad.cpp,1016,yes,
+XMen3/SOURCE/Gamecode/newfx_wolverine.cpp,368,yes,
+XMen3/SOURCE/Gamecode/params.cpp,336,yes,
+XMen3/SOURCE/Gamecode/particles.cpp,12892,yes,
+XMen3/SOURCE/Gamecode/particles_arena.cpp,1824,yes,
+XMen3/SOURCE/Gamecode/present.cpp,15528,no,.text: 1 of 3890 words differ
+XMen3/SOURCE/Gamecode/readpairs.cpp,612,yes,
+XMen3/SOURCE/Gamecode/rounds.cpp,8468,no,.text: 2 of 2120 words differ
+XMen3/SOURCE/Gamecode/spritesUtil.cpp,14140,no,.text: 4 of 3546 words differ
+XMen3/SOURCE/Gamecode/story.cpp,19920,no,.text: 2 of 5006 words differ
+XMen3/SOURCE/Gamecode/survival.cpp,1576,no,.text: overlaps another file
+XMen3/SOURCE/Gamecode/trails_game.cpp,2228,yes,
+XMen3/SOURCE/Gamecode/unnamed_00113C30.cpp,2708,no,.data: overlaps another file; .text: 6 of 684 words differ
+XMen3/SOURCE/Gamecode/unnamed_001E44C8.cpp,3776,no,1 functions are not in its object
+XMen3/SOURCE/Gamecode/unnamed_001EB0A8.cpp,2268,no,.text: 17 of 572 words differ
+XMen3/SOURCE/Gamecode/wall.cpp,2636,yes,
