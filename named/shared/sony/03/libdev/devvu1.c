@@ -32,23 +32,32 @@ void sceVu0MemWriteQ(u_short addr, QWORD data)
             : : "r"(data.q), "r"(addr) : "$3", "$5", "memory");
 }
 
-/* VU macro assembly. Read a quadword without disturbing VI1 or VF1. */
-QWORD sceVu0MemReadQ(u_short addr)
-{
-    QWORD data;
-    u_int vi;
-    u_long128 vf;
-    __asm__("cfc2 %1,$vi1\n"
-            "qmfc2 %2,$vf1\n"
-            "ctc2 %3,$vi1\n"
-            "vlqi.xyzw $vf1,($vi1++)\n"
-            "qmfc2 $2,$vf1\n"
-            "ctc2 %1,$vi1\n"
-            "qmtc2 %2,$vf1\n"
-            "sq $2,%0"
-            : "=m"(data.q), "=&r"(vi), "=&r"(vf) : "r"(addr) : "$2", "memory");
-    return data;
-}
+/* VU macro assembly. Read address $5, preserving VI1 and VF1. The EE
+   structure return passes a result buffer in $4 (QWORD ABI is a guess). */
+__asm__(
+    ".text\n.p2align 3\n.set push\n.set noreorder\n"
+    ".globl sceVu0MemReadQ\n.ent sceVu0MemReadQ\n"
+    "sceVu0MemReadQ:\n"
+    "    addiu $sp,$sp,-16\n"
+    "    andi  $5,$5,0xffff\n"
+    "    cfc2  $6,$vi1\n"
+    "    qmfc2 $3,$vf1\n"
+    "    ctc2  $5,$vi1\n"
+    "    vlqi.xyzw $vf1,($vi1++)\n"
+    "    qmfc2 $2,$vf1\n"
+    "    ctc2  $6,$vi1\n"
+    "    qmtc2 $3,$vf1\n"
+    /* Stage the quadword on the aligned stack, then return both halves. */
+    "    sq    $2,0($sp)\n"
+    "    move  $2,$4\n"
+    "    ld    $3,0($sp)\n"
+    "    ld    $5,8($sp)\n"
+    "    sd    $3,0($4)\n"
+    "    sd    $5,8($4)\n"
+    "    jr    $31\n"
+    "     addiu $sp,$sp,16\n"
+    ".end sceVu0MemReadQ\n.set pop\n"
+);
 
 /* Assert reset through the COP2 control register FBRST. */
 void sceDevVu1Reset(void)

@@ -63,15 +63,21 @@ int sceDmaReset(int mode)
 /* Validate channel selectors and install stall, ring and priority settings. */
 int sceDmaPutEnv(sceDmaEnv *env)
 {
-    /* The hardware reads precede all selector checks, including error returns. */
-    u_int ctrl = D_CTRL, pcr = D_PCR, sqwc = D_SQWC;
-    void *base = D_RBOR;
-    u_int mask = D_RBSR;
+    u_int ctrl, pcr, sqwc, mask;
+    void *base;
+
+    /* The controller is sampled even on validation failure. Only CTRL
+     * keeps bits from its old value when the settings are written back. */
+    ctrl = D_CTRL;
+    pcr = D_PCR;
+    sqwc = D_SQWC;
+    base = D_RBOR;
+    mask = D_RBSR;
 
     if (env->sts >= DMA_CHANNELS) return -1;
     if (env->std >= DMA_CHANNELS) return -2;
     if (env->mfd >= DMA_CHANNELS) return -3;
-    if (env->rcycle > 6) return -4;
+    if (env->rcycle > D_MAX_RCYCLE) return -4;
 
     ctrl = (ctrl & ~D_STS) | (ststbl[env->sts] << 4);
     ctrl = (ctrl & ~D_STD) | (stdtbl[env->std] << 6);

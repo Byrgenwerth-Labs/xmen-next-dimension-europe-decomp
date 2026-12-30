@@ -3,6 +3,11 @@
 #include "ee_regs.h"
 #define DOUBLE_BIAS 1023
 #define FRACTION_BITS 52
+#define SIGNIFICAND_BITS (FRACTION_BITS + 1)
+#define SIGN_EXP_BITS 12
+#define GUARD_BITS 2
+#define GUARD_MASK ((1UL << GUARD_BITS) - 1)
+#define FTOI_OVERFLOW 9999
 #define HIDDEN_BIT (1UL << FRACTION_BITS)
 #define DECIMAL_SCALE 1000000.0
 
@@ -52,19 +57,19 @@ static void serialPutchar(int ch)
 /* Extract the significand and round when both low guard bits are set. */
 static int ftoi(u_long bits)
 {
-    long shift = (bits << 1) >> 53;
+    long shift = (bits << 1) >> SIGNIFICAND_BITS;
     shift -= DOUBLE_BIAS + FRACTION_BITS;
-    if (shift < -53) return 0;
-    if (shift > 12) return 9999;
-    bits = (bits << 12) >> 12;
+    if (shift < -SIGNIFICAND_BITS) return 0;
+    if (shift > SIGN_EXP_BITS) return FTOI_OVERFLOW;
+    bits = (bits << SIGN_EXP_BITS) >> SIGN_EXP_BITS;
     bits |= HIDDEN_BIT;
     if (shift < 0) {
         shift = -shift;
-        bits >>= shift - 2;
-        if ((bits & 3) == 3) {
-            bits = (bits >> 2) + 1;
+        bits >>= shift - GUARD_BITS;
+        if ((bits & GUARD_MASK) == GUARD_MASK) {
+            bits = (bits >> GUARD_BITS) + 1;
         } else {
-            bits >>= 2;
+            bits >>= GUARD_BITS;
         }
     } else {
         bits <<= shift;
@@ -111,6 +116,8 @@ void _printf(const char *format, PrintArgs args)
 {
     char number[NUMBER_SIZE];
     char *p;
+    long value;
+    u_long magnitude;
     int intr = DIntr();
     while (*format) {
         char *pad = 0;
@@ -120,12 +127,14 @@ void _printf(const char *format, PrintArgs args)
                 switch (*++format) {
                 case '0': {
                     int width = format[1] - '0';
+                    int next = format[2];
                     if ((u_char)width < 10) {
-                        ++format;
-                        if ((u_int)(format[1] - '0') < 10) {
-                            ++format;
-                            width = width * 10 + (*format - '0');
+                        if ((u_int)(next - '0') < 10) {
+                            width = width * 10 + (next - '0');
+                            format += 2;
                             if (width >= NUMBER_SIZE) width = NUMBER_SIZE - 1;
+                        } else {
+                            ++format;
                         }
                         pad = &number[NUMBER_SIZE - 1 - width];
                         while (width > 0) {
@@ -141,15 +150,15 @@ void _printf(const char *format, PrintArgs args)
                     length = 'h';
                     continue;
                 case 'o': {
-                    u_long value = GET_NUMBER(u_int, u_short, u_long);
+                    magnitude = GET_NUMBER(u_int, u_short, u_long);
                     p = &number[NUMBER_SIZE - 1];
                     *p = 0;
-                    if (!value) {
+                    if (!magnitude) {
                         *--p = '0';
                     } else {
-                        while (value) {
-                            *--p = '0' + (value & 7);
-                            value >>= 3;
+                        while (magnitude) {
+                            *--p = '0' + (magnitude & 7);
+                            magnitude >>= 3;
                         }
                     }
                     if (pad && pad < p) p = pad;
@@ -157,16 +166,17 @@ void _printf(const char *format, PrintArgs args)
                     break;
                 }
                 case 'x': {
-                    u_long value = GET_NUMBER(u_int, u_short, u_long);
+                    magnitude = GET_NUMBER(u_int, u_short, u_long);
                     p = &number[NUMBER_SIZE - 1];
                     *p = 0;
-                    if (!value) {
+                    if (!magnitude) {
                         *--p = '0';
                     } else {
-                        while (value) {
-                            u_long digit = value & 15;
-                            *--p = digit < 10 ? '0' + digit : 'a' + digit - 10;
-                            value >>= 4;
+                        while (magnitude) {
+                            u_long digit = magnitude & 15;
+                            if (digit >= 10) *--p = 'a' + digit - 10;
+                            else *--p = '0' + digit;
+                            magnitude >>= 4;
                         }
                     }
                     if (pad && pad < p) p = pad;
@@ -174,7 +184,7 @@ void _printf(const char *format, PrintArgs args)
                     break;
                 }
                 case 'd': {
-                    long value = GET_NUMBER(int, short, long);
+                    value = GET_NUMBER(int, short, long);
                     p = &number[NUMBER_SIZE - 1];
                     *p = 0;
                     if (!value) {
@@ -194,15 +204,15 @@ void _printf(const char *format, PrintArgs args)
                     break;
                 }
                 case 'u': {
-                    u_long value = GET_NUMBER(u_int, u_short, u_long);
+                    magnitude = GET_NUMBER(u_int, u_short, u_long);
                     p = &number[NUMBER_SIZE - 1];
                     *p = 0;
-                    if (!value) {
+                    if (!magnitude) {
                         *--p = '0';
                     } else {
-                        while (value) {
-                            *--p = '0' + value % 10;
-                            value /= 10;
+                        while (magnitude) {
+                            *--p = '0' + magnitude % 10;
+                            magnitude /= 10;
                         }
                     }
                     if (pad && pad < p) p = pad;
@@ -211,11 +221,11 @@ void _printf(const char *format, PrintArgs args)
                 }
                 case 'e':
                 case 'f': {
-                    float value = NEXT_ARG(args, double);
-                    if (value == 0.0f) {
+                    float real = NEXT_ARG(args, double);
+                    if (real == 0.0f) {
                         _putchar('0');
                     } else {
-                        printfloat(value);
+                        printfloat(real);
                     }
                     break;
                 }
@@ -235,19 +245,19 @@ void _printf(const char *format, PrintArgs args)
                     break;
                 }
                 case 'c': {
-                    long value = NEXT_ARG(args, char);
+                    value = NEXT_ARG(args, char);
                     _putchar(value);
                     break;
                 }
                 default:
                     break;
                 }
+                ++format;
                 break;
             }
         } else {
-            _putchar(*format);
+            _putchar(*format++);
         }
-        ++format;
     }
     if (intr) EIntr();
 }

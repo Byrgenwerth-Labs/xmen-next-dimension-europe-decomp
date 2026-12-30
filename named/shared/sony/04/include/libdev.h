@@ -12,10 +12,8 @@
 #define VIF1_FIFO_IO EE_IO(u_long128, VIF1_FIFO_ADDR)
 #define VIF_STAT(base)  EE_IO(u_int, base)
 #define VIF_FBRST(base) EE_IO(u_int, (base) + 0x10)
-#define VIF_ERR_ADDR(base) ((base) + 0x20)
-#define VIF_ERR(base) EE_REG(u_int, VIF_ERR_ADDR(base))
-/* A snapshot must read the full port, even though cnd->error is a byte. */
-#define VIF_ERR_SAMPLE(base) EE_IO(u_int, VIF_ERR_ADDR(base))
+/* Read or write the full error register, even for a byte snapshot. */
+#define VIF_ERR(base)   EE_IO(u_int, (base) + 0x20)
 #define VIF_MARK(base)  EE_IO(u_int, (base) + 0x30)
 #define VIF_CYCLE(base) EE_IO(u_int, (base) + 0x40)
 #define VIF_MODE(base)  EE_IO(u_int, (base) + 0x50)
@@ -40,6 +38,6 @@ enum { VIF_RESET = 1, VIF_BREAK = 2, VIF_STOP = 4, VIF_RESUME = 8 };
 #define VIF_ERR_BITS 0x3000
 #define VIF_FULL 0x10000000
 #define VIF1_FQC 0x1f000000
-int sceDevVif0Reset(void);
-int sceDevVif1Reset(void);
+void sceDevVif0Reset(void);
+void sceDevVif1Reset(void);
 #endif

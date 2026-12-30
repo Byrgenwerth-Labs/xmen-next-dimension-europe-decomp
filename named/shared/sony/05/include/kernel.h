@@ -10,8 +10,8 @@ typedef unsigned long u_long;
 #define T3_MODE (*(u_int *)0x10001810)
 #define T_MODE_CMPE 0x100
 
-/* Sample an EE hardware register. Keep its address available for polling.
-   The memory operand describes the register being sampled. */
+/* Poll a hardware register in EE assembly. Keep the address separate
+   from the sampled value so that a polling loop can reuse it. */
 static __inline__ u_int readEEReg(const u_int *addr)
 {
     u_int value;
@@ -19,7 +19,7 @@ static __inline__ u_int readEEReg(const u_int *addr)
     return value;
 }
 
-/* Write an EE hardware register through its register address. */
+/* Write a hardware register in EE assembly. */
 static __inline__ void writeEEReg(u_int *addr, u_int value)
 {
     __asm__("sw %z1,0(%2)" : "=m"(*addr) : "rJ"(value), "r"(addr));
@@ -36,10 +36,11 @@ int sceTtyWrite(char *buf, int nbytes);
 int sceTtyRead(char *buf, int nbytes);
 char *EndOfHeap(void);
 void Exit(int status);
+extern char _end[];
 
 #define STATUS_EIE 0x10000
 
-/* Read the EE interrupt enable bit in CP0 Status. */
+/* Read the interrupt enable bit in CP0 Status with EE assembly. */
 static __inline__ u_int interrupt_state(void)
 {
     u_int stat, mask;
@@ -52,18 +53,16 @@ static __inline__ u_int interrupt_state(void)
 static __inline__ void disable_interrupts(void)
 {
     u_int stat, mask;
-    __asm__(".set push\n\t.set noreorder\n"
-            "1:\tdi\n\t"
-            "sync.p\n\t"
-            "mfc0 %0,$12\n\t"
-            "lui %1,1\n\t"
-            "and %0,%0,%1\n\t"
-            "bnez %0,1b\n\t"
-            "nop\n\t.set pop"
-            : "=&r"(stat), "=&r"(mask) :: "memory");
+    do {
+        __asm__("di" ::: "memory");
+        __asm__("sync.p" ::: "memory");
+        __asm__("mfc0 %0,$12" : "=r"(stat) :: "memory");
+        /* Load the EIE mask in the CP0 read delay slot. */
+        __asm__("lui %0,%1" : "=r"(mask) : "i"(STATUS_EIE >> 16) : "memory");
+    } while (stat & mask);
 }
 
-/* Restore interrupts after an EE critical section. */
+/* Restore interrupts with the EE assembly instruction EI. */
 static __inline__ void enable_interrupts(void)
 {
     __asm__("ei" ::: "memory");

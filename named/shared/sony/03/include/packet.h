@@ -21,6 +21,10 @@ typedef struct {
 
 enum { DMA_CNT = 0x10000000, DMA_REF = 0x30000000, DMA_END = 0x70000000,
        DMA_ADDR = 0x9fffffff, VIF_DIRECT = 0x50000000, VIF_IRQ = 0x80000000 };
+/* sceVif1PkAlign takes the log2 of the word count and a word index. */
+#define QWORD_LOG2_WORDS 2
+#define QWORD_LAST_WORD  3
+#define QWORD_WORD_MASK (QWORD_LAST_WORD * sizeof(u_int))
 u_long128 *sceVif1PkTerminate(sceVif1Packet *);
-void sceVif1PkAlign(sceVif1Packet *, int, int);
+void sceVif1PkAlign(sceVif1Packet *, int log2Words, int wordIndex);
 #endif

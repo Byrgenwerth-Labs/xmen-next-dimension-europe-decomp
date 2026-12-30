@@ -9,7 +9,6 @@
 #define EE_PID 1
 
 static int ttyinit = 0;
-extern char _end[];
 
 /* Force the next terminal access to initialize the driver again. */
 void sceResetttyinit(void)

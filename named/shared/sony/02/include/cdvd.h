@@ -35,7 +35,11 @@ enum {
 #define CD_SECTOR_2328 2328
 #define CD_SECTOR_2340 2340
 enum { SCECdSecS2048, SCECdSecS2328, SCECdSecS2340 };
+/* Mode names ours. The no-disc interpretation of mode 1 is a guess. */
+enum { CD_INIT_NORMAL = 0, CD_INIT_NO_DISC = 1 };
 enum { CD_INIT_OK = 0xff, CD_INIT_DEBUG = 0xfe, CD_VERSION_UNIT = 256, CD_MIN_VERSION = 2 };
+/* Guess based on the two version comparisons in sceCdInit. */
+#define CD_INIT_OLD_VERSION 2
 #define CD_SECTOR_SIZE 2048
 #define CD_STREAM_RETRY_US 600
 #define CD_STREAM_COMMAND 15

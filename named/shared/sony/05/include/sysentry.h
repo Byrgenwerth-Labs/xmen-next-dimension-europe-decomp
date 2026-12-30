@@ -13,6 +13,12 @@ typedef struct {
     int TimeZone:11;
 } OsdConfigParam;
 
+/* Embedded images supplied by the kernel library. */
+extern u_int srcfile[0x740 / sizeof(u_int)];
+extern u_int eenull[0x28 / sizeof(u_int)];
+extern u_int tlbsrc[0x330 / sizeof(u_int)];
+extern u_int osdsrc[0x7a8 / sizeof(u_int)];
+
 /* Kernel entry numbers shared by the patch installers. */
 #define ENTRY_COPY          0x5a
 #define ENTRY_LOOKUP        0x5b

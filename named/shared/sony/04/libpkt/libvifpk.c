@@ -55,7 +55,7 @@ void sceVif1PkAddUpkData32(sceVif1Packet *packet, u_int data)
  * The arithmetic shift suggests a signed long (guess). */
 void sceVif1PkAddUpkData64(sceVif1Packet *packet, long data)
 {
-    *packet->pCurrent++ = (int)data;
+    *packet->pCurrent++ = data;
     *packet->pCurrent++ = data >> 32;
 }
 
@@ -73,8 +73,8 @@ void sceVif1PkAddUpkData128(sceVif1Packet *packet, u_long128 data)
     payload.quad = data;
     low = payload.halves[0];
     high = payload.halves[1];
-    *packet->pCurrent++ = (int)low;
+    *packet->pCurrent++ = low;
     *packet->pCurrent++ = low >> 32;
-    *packet->pCurrent++ = (int)high;
+    *packet->pCurrent++ = high;
     *packet->pCurrent++ = high >> 32;
 }

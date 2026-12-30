@@ -16,6 +16,9 @@ int sceGsPutDrawEnv(sceGifTag *);
 #define GIF_IMAGE 2
 #define GS_CENTER 2048
 #define GS_MAX_LOOP 0x7fff
+/* A+D entries in sceGsDrawEnv1 and the optional sceGsClear packet. */
+#define GS_DRAW_WRITES 8
+#define GS_CLEAR_WRITES 6
 #define GS_FRAME 1
 #define GS_INTERLACE 1
 #define GS_REG_TEX0_1 6

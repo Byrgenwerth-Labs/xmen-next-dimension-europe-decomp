@@ -32,6 +32,10 @@ enum { PACK_START = 0x1ba, SYSTEM_START = 0x1bb, PROGRAM_END = 0x1b9,
 #define PSS_DATA            0xbdff900000UL
 #define PSS_TYPE_MASK       0xffffff0000UL
 #define PSS_CHANNEL_MASK    0xffff
+#define DVD_SUBPICTURE_CHANNEL_MASK 31
+#define DVD_AUDIO_CHANNEL_MASK       7
+#define VIDEO_CHANNEL_MASK          15
+#define AUDIO_CHANNEL_MASK          31
 #define DVD_SUBPICTURE      PRIVATE_ID(0xbd20)
 #define DVD_AC3             PRIVATE_ID(0xbd80)
 #define DVD_DTS             PRIVATE_ID(0xbd88)

@@ -6,7 +6,7 @@ u_long128 *sceGifPkTerminate(sceGifPacket *packet)
 {
     u_int *p = packet->pCurrent;
     u_long128 *tag = packet->pDmaTag;
-    while ((u_int)p & 12)
+    while ((u_int)p & QWORD_WORD_MASK)
         *p++ = 0;
     if (tag) {
         int count = (u_long128 *)p - tag - 1;

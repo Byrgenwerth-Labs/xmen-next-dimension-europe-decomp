@@ -31,5 +31,6 @@ int EnableDmac(int);
 int AddDmacHandler(int, int (*)(), int);
 int RemoveDmacHandler(int, int);
 #define UNCACHED(p) ((void *)((u_int)(p) | 0x20000000))
-#define CACHE_ALIGNED __attribute__((aligned(64)))
+#define CACHE_LINE_SIZE 64
+#define CACHE_ALIGNED __attribute__((aligned(CACHE_LINE_SIZE)))
 #endif

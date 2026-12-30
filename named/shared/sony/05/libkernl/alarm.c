@@ -9,10 +9,6 @@ enum {
     ALARM_AUX = 0x12c, RFU008 = 8
 };
 
-/* Image data supplied by the kernel library. */
-extern u_int srcfile[0x740 / sizeof(u_int)];
-extern u_int eenull[0x28 / sizeof(u_int)];
-
 static struct SysEntry SysEntry[] = {
     {ENTRY_COPY, kCopy}, {ENTRY_LOOKUP, ALARM_CODE},
     {ALARM_SET, 0}, {ALARM_ISET, 0}, {ALARM_RELEASE, 0}, {ALARM_IRELEASE, 0},

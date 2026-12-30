@@ -27,6 +27,7 @@
 #define D_MFD 0x0c
 #define D_RELE 2
 #define D_RCYC 0x300
+#define D_MAX_RCYCLE 6
 #define D_CHCR(chan) EE_IO(u_int, &(chan)->chcr)
 #define SIO_ISR EE_IO(u_int, 0x1000f130)
 #define SIO_TXFIFO EE_IO(u_char, 0x1000f180)

@@ -52,14 +52,14 @@ int _id2type(sceMpegStrType *type, int *channel, u_long id)
             switch (map->id) {
             case DVD_SUBPICTURE:
                 base = id & DVD_SUBPICTURE_MASK;
-                channels = 31;
+                channels = DVD_SUBPICTURE_CHANNEL_MASK;
                 break;
             case DVD_AC3:
             case DVD_DTS:
             case DVD_SDDS:
             case DVD_LPCM:
                 base = id & DVD_AUDIO_MASK;
-                channels = 7;
+                channels = DVD_AUDIO_CHANNEL_MASK;
                 break;
             default:
                 base = id & PRIVATE_MASK;
@@ -74,10 +74,10 @@ int _id2type(sceMpegStrType *type, int *channel, u_long id)
         case ID_MASK:
             if (map->id == VIDEO) {
                 base = id & VIDEO_TYPE_MASK;
-                channels = 15;
+                channels = VIDEO_CHANNEL_MASK;
             } else if (map->id == AUDIO) {
                 base = id & AUDIO_TYPE_MASK;
-                channels = 31;
+                channels = AUDIO_CHANNEL_MASK;
             } else {
                 base = id & ID_MASK;
                 channels = 0;

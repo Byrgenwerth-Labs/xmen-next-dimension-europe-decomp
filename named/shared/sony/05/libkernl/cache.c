@@ -11,7 +11,8 @@
 #define INDEX_INVALIDATE "0x16"
 
 /* Index load tag and CP0 TagLo read are EE assembly in the original.
-   The low bit selects the way. */
+   The low bit selects the way. In the debug names, t is the masked tag,
+   i the cache offset and z the line address tested against [x, y]. */
 #define CHECK_LINE(way, op) {                                        \
     __asm__(".set push\n\t.set noreorder\n\t"                        \
             "sync.l\n\tcache " INDEX_LOAD_TAG "," #way "(%1)\n\t"    \

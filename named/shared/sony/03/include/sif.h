@@ -73,6 +73,9 @@ enum { SIF0 = 5, SIF_DMA_CMD = 0x44, SIF_SUBADDR = 2, SIF_SMFLAG = 4,
        SIF_CMD_TABLE = 0x80000001, SIF_RPC_ADDR = 0x80000002,
        SIF_CHANGE_ADDR = 0x80000000, SIF_INIT = 0x80000002, SIF_RESET = 0x80000003 };
 
+u_int sceSifGetSreg(int);
+u_int sceSifSetSreg(int, u_int);
+void *sceSifGetDataTable(void);
 u_int sceSifGetReg(u_int);
 int sceSifSetReg(u_int, u_int);
 u_int sceSifSetDma(sceSifDmaData *, int);

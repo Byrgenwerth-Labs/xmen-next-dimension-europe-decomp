@@ -13,7 +13,7 @@ enum { EXC_MOD = 1, EXC_TLBL, EXC_TLBS, EXC_TRAP = 13 };
 void (*_kTLBRefillHandler)() = 0;
 void (*_kDebugHandler[16])() = {0};
 void *_kExecArg = 0;
-extern u_int tlbsrc[0x330 / sizeof(u_int)];
+
 static struct SysEntry SysEntry[] = {
     {ENTRY_COPY, kCopy}, {ENTRY_LOOKUP, TLB_CODE}, {ENTRY_EXIT_TLB, _kExitTLBHandler},
     {ENTRY_PUT_TLB, 0}, {ENTRY_SET_TLB, 0}, {ENTRY_GET_TLB, 0},
@@ -203,9 +203,15 @@ static int InitTLB32MB(void)
         for (tlb = TLBInfo.unfixTLB; index < end; index++, tlb++)
             _SetTLBEntry(index, tlb->pageMask, tlb->entryHi, tlb->entryLo0, tlb->entryLo1);
     }
-    for (i = index; i < TLB_SLOTS; i++) {
-        hi = INVALID_VPN + i * PAGE_PAIR;
+    /* The delay slot at 0x21f4bc converts the first spare slot to a
+       byte index, even when the table is already full. */
+    i = index;
+    index *= PAGE_PAIR;
+    hi = INVALID_VPN + index;
+    while (i < TLB_SLOTS) {
         _SetTLBEntry(i, 0, hi, 0, 0);
+        i++;
+        hi += PAGE_PAIR;
     }
     return index;
 }

@@ -14,6 +14,7 @@ typedef struct {
     u_int code0, code1;
     char data0[LF_LIMIT], data1[LF_LIMIT];
 } _sceLoadFileData;
+/* The fourth word is named dummy in both LOADFILE and IOP heap type records. */
 typedef struct { u_int epc, gp, sp, dummy; } sceExecData;
 extern char __ps2_klibinfo__[];
 #endif

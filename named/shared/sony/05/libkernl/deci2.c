@@ -48,7 +48,7 @@ void sceDeci2Poll(int s)
 /* Register a handler for a protocol group. */
 int sceDeci2GrpOpen(unsigned char grp, void *opt, int (*handler)())
 {
-    u_int args[5];
+    u_int args[5];  /* Debug bounds are 0..4, only three words are set. */
     args[0] = grp;
     args[1] = (u_int)opt;
     args[2] = (u_int)handler;

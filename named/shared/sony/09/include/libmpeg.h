@@ -100,7 +100,13 @@ extern RefImage _refBot0, _refBot1, _refBot2;
 extern int _isTop32dirty;
 extern u_int _showCount[16];
 extern u_char defIQM[64], defNIQM[64];
-extern u_long128 *_sprtag;
+/* Our name for the 16-byte EE source-chain tag. In REF and REFE transfers
+ * only the low half carries a descriptor. */
+typedef struct {
+    u_long descriptor;
+    u_long data;
+} MpegDmaTag;
+extern MpegDmaTag *_sprtag;
 extern void *_refBlockp;
 extern int _dispatchMpegCallback(sceMpeg *, sceMpegCbData *);
 extern int _dispatchMpegCbNodata(sceMpeg *);
@@ -143,7 +149,7 @@ void _motionVector(int *, int *, int, int, int, int, int);
 void _motionVectors(int [2][2][2], int *, int [2][2], int, int, int, int, int, int, int);
 int _sliceB(void);
 
-/* Motion prediction work area, names ours except for the assembler offsets.
+/* Motion prediction work area. Private fields are our guesses except for the assembler offsets.
  * Four luma and four chroma passes per macroblock, double buffered. */
 typedef struct {
     void *c;
@@ -181,7 +187,22 @@ extern MBControl _mbcont;
 typedef int Predictors[2][2][2];
 typedef int FieldSelect[2][2];
 enum { SLICE_DONE, SLICE_RETRY, SLICE_ERROR, SLICE_NEXT };
-extern RefFunc _rix[8], _ri0[8];
+void _rix_000(RefArgs *);
+void _rix_001(RefArgs *);
+void _rix_010(RefArgs *);
+void _rix_011(RefArgs *);
+void _rix_100(RefArgs *);
+void _rix_101(RefArgs *);
+void _rix_110(RefArgs *);
+void _rix_111(RefArgs *);
+void _ri0_000(RefArgs *);
+void _ri0_001(RefArgs *);
+void _ri0_010(RefArgs *);
+void _ri0_011(RefArgs *);
+void _ri0_100(RefArgs *);
+void _ri0_101(RefArgs *);
+void _ri0_110(RefArgs *);
+void _ri0_111(RefArgs *);
 extern void _copyRefImage(sceIpuRAW8 *, void *);
 extern void _copyAddRefImage(sceIpuRAW8 *, void *, sceIpuRAW16 *);
 void _getAllRefs(int, int, int, int, Predictors, FieldSelect, int *);

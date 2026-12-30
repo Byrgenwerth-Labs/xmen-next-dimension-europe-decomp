@@ -3,7 +3,6 @@
 #define EXEC_PS2_PATCH (-0x3bfe)
 #define OSD_CODE ((u_int *)0x80074000)
 
-extern u_int osdsrc[0x7a8 / sizeof(u_int)];
 struct SysEntry SysExecPS2Entry[] = {
     {ENTRY_COPY, kCopy}, {ENTRY_LOOKUP, OSD_CODE}, {EXEC_PS2_PATCH, 0}
 };

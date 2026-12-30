@@ -4,12 +4,11 @@
 static int sceDevVif0Sync(void);
 
 /* Reset the interface and mask the two error interrupts.
- * The mask in v0 is the guessed return value. */
-int sceDevVif0Reset(void)
+ * Guess: the caller ignores the result and v0 supplies the final store. */
+void sceDevVif0Reset(void)
 {
     VIF_FBRST(BASE) = VIF_RESET;
     VIF_ERR(BASE) = VIF_ERR_MASK;
-    return VIF_ERR_MASK;
 }
 
 /* Request a forced break or stop when the interface is active. */
@@ -84,7 +83,7 @@ int sceDevVif0GetCnd(sceDevVif0Cnd *cnd)
     cnd->itops = VIF_ITOPS(BASE);
     cnd->mark = VIF_MARK(BASE);
     cnd->num = VIF_NUM(BASE);
-    cnd->error = VIF_ERR_SAMPLE(BASE);
+    cnd->error = VIF_ERR(BASE);
     cnd->cl = cycle;
     cnd->wl = cycle >> 8;
     cnd->cmod = VIF_MODE(BASE);

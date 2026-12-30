@@ -96,19 +96,22 @@ void sceGsSetDefDBuff(sceGsDBuff *dp, short psm, short w, short h,
     }
     GIF_CLEAR(dp->giftag0);
     GIF_CLEAR(dp->giftag1);
-    dp->giftag0.NLOOP = clear ? 14 : 8;
+    dp->giftag0.NLOOP = clear ? GS_DRAW_WRITES + GS_CLEAR_WRITES : GS_DRAW_WRITES;
     dp->giftag0.EOP = 1;
     dp->giftag0.NREG = 1;
     dp->giftag0.REGS0 = GIF_AD;
-    dp->giftag1.NLOOP = clear ? 14 : 8;
+    dp->giftag1.NLOOP = clear ? GS_DRAW_WRITES + GS_CLEAR_WRITES : GS_DRAW_WRITES;
     dp->giftag1.EOP = 1;
     dp->giftag1.NREG = 1;
     dp->giftag1.REGS0 = GIF_AD;
     depth = sceGszbufaddr(psm, w, h);
     if ((gp->sceGsInterMode == GS_INTERLACE && gp->sceGsFFMode == GS_FRAME) ||
         !gp->sceGsInterMode) {
-        dp->disp[1].dispfb.FBP = (short)(depth >> 1);
-        dp->draw0.frame1.FBP = depth >> 1;
+        int frameBase = depth >> 1;
+        /* Guess from the sign extension and the short display parameters. */
+        short displayBase = frameBase;
+        dp->disp[1].dispfb.FBP = displayBase;
+        dp->draw0.frame1.FBP = frameBase;
     }
 }
 
@@ -257,6 +260,7 @@ u_long sceGsSetHalfOffset(sceGsDrawEnv1 *draw, short centerx, short centery, sho
 #define VIF_ITOP_CODE 0x04000000
 #define VIF_UNMASK_PATH3 0x06000000
 #define VIF_MASK_ME0 2
+#define VU1_RESET 0x200
 #define VIF_BASE_CODE 0x03000000
 #define VIF_OFFSET_CODE 0x02000000
 
@@ -268,15 +272,16 @@ void sceGsResetPath(void)
         VIF_STCYCL_4_4, VIF_STMASK, 0, VIF_STMOD,
         VIF_UNMASK_PATH3, VIF_BASE_CODE, VIF_OFFSET_CODE, VIF_ITOP_CODE
     };
-    u_long128 *commands = (u_long128 *)init_vif_regs;
+    u_long128 *commands;
     VIF_FBRST(VIF1_BASE) = VIF_RESET;
     VIF_ERR(VIF1_BASE) = VIF_MASK_ME0;
     __asm__("sync\n\t"
             "cfc2 $4,$28\n\t"
-            "ori $4,$4,0x200\n\t"
+            "ori $4,$4,%0\n\t"
             "ctc2 $4,$28\n\t"
             "sync.p"
-            : : : "$4", "memory");
+            : : "i"(VU1_RESET) : "$4", "memory");
+    commands = (u_long128 *)init_vif_regs;
     VIF1_FIFO_IO = commands[0];
     VIF1_FIFO_IO = commands[1];
     GIF_CTRL = GIF_RESET;

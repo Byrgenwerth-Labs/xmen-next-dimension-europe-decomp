@@ -36,6 +36,18 @@ typedef struct {
 #define IPU_TOP REG64(0x10002030)
 #define IPU_BUSY 0x80000000
 #define IPU_RESET 0x40000000
+#define IPU_CMD_SHIFT 28
+#define IPU_CTRL_IDP 16
+#define IPU_CTRL_AS 20
+#define IPU_CTRL_IVF 21
+#define IPU_CTRL_QST 22
+#define IPU_CTRL_PCT 24
+#define IPU_BP_MASK 127
+#define IPU_VDEC_TABLE_SHIFT 26
+#define IPU_BDEC_MBI 27
+#define IPU_BDEC_DCR 26
+#define IPU_BDEC_DT 25
+#define IPU_BDEC_QSC 16
 #define IPU_ECD 0x4000
 #define IPU_SCD 0x8000
 #define IPU_BCLR 0
@@ -68,13 +80,16 @@ typedef struct {
 #define D_ENABLEW REG32(0x1000f590)
 #define DMA_SUSPEND 0x10000
 #define DMA_START 0x100
+#define DMA_SCRATCHPAD 0x80000000
+#define DMA_FROM_DEVICE 0
 #define DMA_TO_DEVICE 1
 #define DMA_CHAIN 4
 #define DMA_IPU_FROM 3
 #define DMA_REF 3
 #define DMA_REFE 0
 #define SPR_BASE 0x70000000
-#define WAIT_WHILE(test) do { while (test) { } } while (0)
+/* Read the device even on the first iteration after a write to the same port. */
+#define WAIT_WHILE(test) do { } while (test)
 void sceIpuStopDMA(sceIpuDmaEnv *);
 void sceIpuRestartDMA(sceIpuDmaEnv *);
 int sceIpuSync(int, int);
@@ -85,11 +100,21 @@ int sceIpuSync(int, int);
 
 /* COP0 interrupt control protects changes to channel state while the
  * DMA controller is suspended. Read back enable state before resuming. */
-#define SET_CHCR(channel,value) do { \
-    DI(); \
-    D_ENABLEW = D_ENABLER | DMA_SUSPEND; \
-    (channel) = (value); \
-    D_ENABLEW = D_ENABLER & ~DMA_SUSPEND; \
-    EI(); \
-} while (0)
-#define WAIT_IPU() WAIT_WHILE(IPU_CTRL & IPU_BUSY)
+static __inline__ void setChannelControl(u_int *channel, u_int value)
+{
+    DI();
+    D_ENABLEW = D_ENABLER | DMA_SUSPEND;
+    *channel = value;
+    D_ENABLEW = D_ENABLER & ~DMA_SUSPEND;
+    EI();
+}
+
+/* IPU_CTRL.BUSY is the sign bit of the control word. */
+#define WAIT_IPU() WAIT_WHILE((int)IPU_CTRL < 0)
+
+/* Make the address and count visible before starting DMA. Keep any
+ * subsequent IPU command after the channel start. */
+static __inline__ void startDMA(u_int *channel, u_int mode)
+{
+    *channel = DMA_START | mode;
+}
