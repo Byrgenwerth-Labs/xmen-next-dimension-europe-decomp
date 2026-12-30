@@ -126,25 +126,26 @@ typedef int sceVu0IVECTOR[4] __attribute__((aligned(16)));
 typedef float sceVu0FVECTOR[4] __attribute__((aligned(16)));
 typedef float sceVu0FMATRIX[4][4] __attribute__((aligned(16)));
 
-/* Our RPC type names follow the SDK convention. The server pointer is at
-   0x24. Unaccessed fields and their names are guesses. */
-typedef struct {
-    void *pkt_addr;
-    u_int rpc_id;
-    int sema_id;
+/* The game's types.h puts the server pointer at 0x24 in the RPC client. */
+struct _sif_rpc_data {
+    void *paddr;
+    u_int pid;
+    int tid;
     u_int mode;
-} sceSifRpcData;
+};
+typedef struct _sif_rpc_data sceSifRpcData;
+typedef void (*sceSifEndFunc)();
 
-typedef void (*sceSifEndFunc)(void *);
-typedef struct {
-    sceSifRpcData hdr;
+struct _sif_client_data {
+    struct _sif_rpc_data rpcd;
     u_int command;
     void *buff;
     void *cbuff;
     sceSifEndFunc func;
-    void *param;
-    void *serve;
-} sceSifClientData;
+    void *para;
+    struct _sif_serve_data *serve;
+};
+typedef struct _sif_client_data sceSifClientData;
 
 /* Our type name for the two partial cache lines returned by DMA reads. */
 typedef struct {
@@ -184,7 +185,17 @@ int StartThread(int id, void *arg);
 void ExitThread(void);
 extern int _gp;
 
+/* Our type name for the heap load request. */
+enum { IOP_HEAP_PATH = 252 };
+typedef struct {
+    void *addr;
+    char name[IOP_HEAP_PATH];
+} IopHeapLoad;
+
+int sceSifInitIopHeap(void);
+void *sceSifAllocIopHeap(u_int size);
 int sceSifFreeIopHeap(void *addr);
+int sceSifLoadIopHeap(const char *name, void *addr);
 int printf(const char *format, ...);
 size_t strlen(const char *s);
 char *strcpy(char *dst, const char *src);

@@ -4,8 +4,10 @@
 #include "stdarg.h"
 
 int _sceFs_q[FS_MAX] = {
-    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1,
-    -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1
+    FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE,
+    FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE,
+    FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE,
+    FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE
 };
 static u_int ee_retbuf_sel = 0;
 static int _fs_init = 0;
@@ -189,7 +191,8 @@ int *scePowerOffHandler(scePowerOffHandlerFunc func, void *arg)
     return old;
 }
 
-/* Call the power handler in its own GP context. EE assembly restores interrupts. */
+/* Call the power handler in its own GP context. The EE assembly changes
+   GP as a side effect of saving it, then restores GP and enables interrupts. */
 static void _sceFs_Poff_Intr(void *pkt, void *data)
 {
     _sceFsPoffData *handler = data;
@@ -489,9 +492,10 @@ int sceWrite(int fd, const void *buf, int size)
     req->ee_fds = io - _iob;
     FS_PREPARE(req);
     FS_QUEUE(req, flags);
-    prefix = (u_int)buf & (DMA_ALIGN - 1);
-    if (prefix)
-        prefix = DMA_ALIGN - prefix;
+    if (((u_int)buf & (DMA_ALIGN - 1)) == 0)
+        prefix = 0;
+    else
+        prefix = ((u_int)buf / DMA_ALIGN) * DMA_ALIGN + DMA_ALIGN - (u_int)buf;
     if (size < prefix)
         prefix = size;
     if (!(flags & FS_NOCACHE))

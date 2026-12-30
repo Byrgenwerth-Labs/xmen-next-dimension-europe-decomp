@@ -1,11 +1,10 @@
 /*
- * File name is ours: src/libkernl/execps2.c
+ * exit.c (original name from .mdebug)
  * PlayStation 2 libkernl EE program and OSD execution wrappers.
  */
 
 #include "ee.h"
 
-/* Without a name in this program (gcc2_compiled. at 0x22f788); this one isn't the program's. */
 extern void TerminateLibrary(void);
 
 /* Shut down library state and transfer execution to a loaded EE program via _ExecPS2. */

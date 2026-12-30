@@ -57,7 +57,7 @@ typedef struct _sif_serve_data {
 } sceSifServeData;
 typedef struct _sif_queue_data {
     int key, active;
-    sceSifServeData *link, *start, *end;
+    struct _sif_serve_data *link, *start, *end;
     struct _sif_queue_data *next;
 } sceSifQueueData;
 

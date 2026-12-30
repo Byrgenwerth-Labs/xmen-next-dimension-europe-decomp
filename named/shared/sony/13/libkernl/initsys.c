@@ -1,34 +1,24 @@
 /*
- * File name is ours: src/libkernl/initsys.c
+ * initsys.c (original name from .mdebug)
  * PlayStation 2 libkernl syscall table discovery and kernel library initialization.
  */
 
 #include "ee.h"
 
+#define SYSCALL_SET 0x74
 #define SYSCALL_FIND_ADDR 0x83
+#define KERNEL_BASE 0x80000000U
 
-/* Syscall installation entry (number and handler); type and field names are ours (guess). */
-typedef struct {
-    int num;
-    void *func;
-} SysEntryInfo;
-
-extern SysEntryInfo SysEntry;
-extern void **_SyscallEntry;
-
-extern void setup(int num, void *func);
 extern void **FindAddress(void *target);
-/* Without a name in this program (gcc2_compiled. at 0x22f4c8); this one isn't the program's. */
 extern void supplement_crt0(void);
 extern void InitAlarm(void);
 extern void InitThread(void);
 extern void InitExecPS2(void);
-extern void InitTLBFunctions(void);
 
 /* Scan kernel memory from 0x80000000 for target pointer and return its address (guess). */
-void *kFindAddress(void *target)
+static void *kFindAddress(void *target)
 {
-    void **addr = (void **)0x80000000;
+    void **addr = (void **)KERNEL_BASE;
 
     while (*addr != target) {
         addr++;
@@ -36,22 +26,24 @@ void *kFindAddress(void *target)
     return addr;
 }
 
+/* The third word of this 12-byte record is zero. Its purpose is unknown. */
+static InitSysEntry SysEntry = { SYSCALL_FIND_ADDR, kFindAddress, 0 };
+
 /* Install kFindAddress as a temporary syscall to locate and return the kernel syscall table base. */
-void **GetSystemCallTableEntry(void)
+static void **GetSystemCallTableEntry(void)
 {
     setup(SysEntry.num, SysEntry.func);
     return FindAddress(kFindAddress) - SYSCALL_FIND_ADDR;
 }
 
-/* Invoke SetSyscall (0x74) to register a syscall handler and return its table slot address. */
+/* Use the EE SetSyscall assembly veneer and return the installed slot. */
 void **_setup(int num, void *func)
 {
-    /* Syscall 0x74 (SetSyscall) requires assembly. */
     __asm__(
-        "addiu $3, $0, 0x74\n\t"
+        "addiu $3, $0, %2\n\t"
         "syscall"
         :
-        : "r"(num), "r"(func)
+        : "r"(num), "r"(func), "I"(SYSCALL_SET)
         : "memory"
     );
     return _SyscallEntry + num;

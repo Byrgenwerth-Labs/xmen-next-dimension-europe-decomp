@@ -145,6 +145,9 @@ class Comparison:
                     ok = self.same_target(s, signed(ours) + (0 if s.is_global else self.own_gp), self.original.gp + signed(there), function)
             else:
                 ok = ours == there and not kind
+                if ok and ours >> 26 == 0 and ours & 63 in (0x21, 0x25, 0x2D) and not ours >> 16 & 31:     # move: the high half of an address goes along
+                    copies = {(x[0], ours >> 11 & 31): y for x, y in high.items() if isinstance(x, tuple) and x[1] == ours >> 21 & 31}
+                    high.update(copies)
             if not ok:
                 wrong.append(at)
         return wrong
@@ -185,10 +188,10 @@ def main():
     done = matched = 0
     for r in rows:
         where = [u for u, c in comparisons.items() if r['name'] in c.functions and (not r['file'] or u == r['file'] or '--write' in sys.argv)]
-        if len(where) > 1:                                            # a name in two files: the one that matches, then the one whose other functions are nearest
+        if len(where) > 1:                                            # a name in two files: the one that matches, then the one in the list, then the nearest
             start = int(r['address'], 16)
             end = start + int(r['size'])
-            where.sort(key=lambda u: (not comparisons[u].fits(r['name'], start, end - start), min((min(abs(home[n][0] - end), abs(home[n][0] + sizes[home[n][0]] - start))
+            where.sort(key=lambda u: (not comparisons[u].fits(r['name'], start, end - start), u != r['file'], min((min(abs(home[n][0] - end), abs(home[n][0] + sizes[home[n][0]] - start))
                                           for n in comparisons[u].functions if len(home[n]) == 1), default=1 << 32)))
         if not where:
             if not wanted or r['file'] in wanted:

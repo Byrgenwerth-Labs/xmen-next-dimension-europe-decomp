@@ -1,40 +1,42 @@
 /*
- * File name is ours: src/libkernl/tlbfunc.c
+ * tlbfunc.c (original name from .mdebug)
  * PlayStation 2 libkernl EE TLB kernel patch and syscall registration.
  */
 
-#include "ee.h"
+#include "sysentry.h"
 
-#define TLB_CODE ((void *)0x80075000)
-#define TLB_SRC_WORDS (0x328 / sizeof(u_int))
-#define TLB_SYS_ENTRY_COUNT 8
-#define ENTRY_COUNT(a) (sizeof(a) / sizeof((a)[0]))
+enum {
+    COPY_SLOT,
+    LOOKUP_SLOT,
+    EXIT_TLB_SLOT,
+    FIRST_UNRESOLVED_SLOT
+};
 
-/* Syscall installation entry (number and handler); type and field names are ours (guess). */
-typedef struct {
-    int num;
-    void *func;
-} SysEntryInfo;
-
-extern SysEntryInfo SysEntry[TLB_SYS_ENTRY_COUNT];
-extern u_int tlbsrc[TLB_SRC_WORDS];
-
-extern void Copy(void *dst, void *src, int size);
-extern void *GetEntryAddress(int num);
-extern void setup(int num, void *func);
+/* The copy, lookup and exit handlers are installed before the remaining
+ * entry points can be resolved in the newly copied kernel image. */
+static struct SysEntry SysEntry[] = {
+    { ENTRY_COPY, kCopy },
+    { ENTRY_LOOKUP, TLB_CODE },
+    { ENTRY_EXIT_TLB, _kExitTLBHandler },
+    { ENTRY_PUT_TLB, NULL },
+    { ENTRY_SET_TLB, NULL },
+    { ENTRY_GET_TLB, NULL },
+    { ENTRY_PROBE_TLB, NULL },
+    { ENTRY_EXPAND_SPAD, NULL }
+};
 
 /* Copy the TLB handler code into kernel memory, flush caches, and register TLB syscalls. */
 void InitTLBFunctions(void)
 {
     int i;
 
-    setup(SysEntry[0].num, SysEntry[0].func);
+    setup(SysEntry[COPY_SLOT].num, SysEntry[COPY_SLOT].func);
     Copy(TLB_CODE, tlbsrc, sizeof(tlbsrc));
     FlushCache(WRITEBACK_DCACHE);
     FlushCache(INVALIDATE_ICACHE);
-    setup(SysEntry[1].num, SysEntry[1].func);
-    setup(SysEntry[2].num, SysEntry[2].func);
-    for (i = 3; i < ENTRY_COUNT(SysEntry); i++) {
+    setup(SysEntry[LOOKUP_SLOT].num, SysEntry[LOOKUP_SLOT].func);
+    setup(SysEntry[EXIT_TLB_SLOT].num, SysEntry[EXIT_TLB_SLOT].func);
+    for (i = FIRST_UNRESOLVED_SLOT; i < ENTRY_COUNT(SysEntry); i++) {
         setup(SysEntry[i].num, GetEntryAddress(SysEntry[i].num));
     }
 }

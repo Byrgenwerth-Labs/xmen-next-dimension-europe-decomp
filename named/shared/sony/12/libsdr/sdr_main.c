@@ -1,9 +1,9 @@
-/* Sound driver remote RPC client (libsdr). File name is ours. */
+/* Sound driver remote RPC client (libsdr). */
 #include "libsdr.h"
 
-SdRpcBuf sbuff DMA_ALIGN;
-sceSifClientData sceSd_gCd DMA_ALIGN;
-sceSifEndFunc sceSd_gEnd_func;
+static SdRpcBuf sbuff DMA_ALIGN;
+static sceSifClientData sceSd_gCd DMA_ALIGN;
+static sceSifEndFunc sceSd_gEnd_func = NULL;
 
 /* Initializes SIF RPC and binds to the IOP sound driver server; returns 0 on success or -1 on error. */
 int sceSdRemoteInit(void)
@@ -73,6 +73,7 @@ int sceSdRemote(int mode, ...)
                       end, (void *)sbuff.result);
         result = sbuff.result;
     } else if (command == SD_GET_EFFECT) {
+        /* The original leaves the return register source unset on this path. */
         sceSifCallRpc(&sceSd_gCd, SD_GET_EFFECT | sbuff.args[0], rpcMode,
                       &sbuff, sizeof(sbuff), (void *)sbuff.args[1], sizeof(sbuff),
                       end, (void *)sbuff.args[1]);

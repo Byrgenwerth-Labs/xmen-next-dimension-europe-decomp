@@ -1,4 +1,4 @@
-/* Vector Unit 0 vector/matrix routines. File name is ours. */
+/* Vector Unit 0 vector/matrix routines. */
 #include "libvu0.h"
 
 /*

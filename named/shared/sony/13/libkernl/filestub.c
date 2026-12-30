@@ -1,155 +1,51 @@
 /*
- * File name is ours: src/libkernl/filestub.c
+ * filestub.c (original name from .mdebug)
  * PlayStation 2 libkernl FileIO SIF command handlers, power-off handler, and initialization.
  */
 
-#include "ee.h"
+#include "fspriv.h"
 
-/* FileIO command IDs and constants; FS_DEVCTL/FS_READLINK/FS_IOCTL2 numbering is a guess. */
-enum {
-    FS_READ = 2,
-    FS_IOCTL = 5,
-    FS_DREAD = 11,
-    FS_GETSTAT = 12,
-    FS_DEVCTL = 23,
-    FS_READLINK = 25,
-    FS_IOCTL2 = 26,
-    FS_POWEROFF = 27,
-    FS_INIT = 0xff,
-    FS_MAX = 32,
-    FS_Q_MAX = 32,
-    FS_VERSION_SIZE = 4,
-    FS_IOCTL_MAX = 0x400,
-    FS_READ_RCV_SIZE = 0xa4,
-    FS_NOWAIT = 0x8000,
-    FS_NOWBDC = 0x20000000,
-    FS_IOCTL_WAIT = 1,
-    FS_IOCTL_GETRET = 2,
-    FS_IOCTL_GETRET64 = 3,
-    FS_EBADF = -9,
-    FS_EAGAIN = -11,
-    FS_ERPC = -0x10001
+/* Negative IDs in the replies identify entries in this asynchronous queue. */
+int _sceFs_q[FS_Q_MAX] = {
+    FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE,
+    FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE,
+    FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE,
+    FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE, FS_FREE
 };
 
-#define FS_SERVICE 0x80000001
-#define FS_REPLY_CMD 0x80000011
-#define FS_POWER_CMD 0x80000013
-
-typedef void (*scePowerOffHandlerFunc)(void *);
-
-/* Power-off callback registration record; type and field names from the project's headers. */
-typedef struct {
-    scePowerOffHandlerFunc sceFsPoffCbfunc;
-    void *sceFsPoffCbdata;
-} _sceFsPoffData;
-
-/* FileIO open-file table entry; i_flag from the project's headers, other field names are ours (guess). */
-typedef struct {
-    int i_fd;
-    int i_flag;
-    int i_unit;
-    void *i_priv;
-} _sceFsIob;
-
-/* FileIO SIF command reply payloads; type and field names are ours (guess). */
-typedef struct {
-    struct sce_dirent *dst;
-    struct sce_dirent data;
-} FsDreadReply;
-
-typedef struct {
-    struct sce_stat *dst;
-    struct sce_stat data;
-} FsGetstatReply;
-
-typedef struct {
-    void *dst;
-    u_int len;
-    u_char data[FS_IOCTL_MAX];
-} FsIoctlReply;
-
-typedef struct {
-    int semid;
-    int type;
-    void *dst;
-    int size;
-    int result;
-    union {
-        SifReadEdges read;
-        FsDreadReply dread;
-        FsGetstatReply getstat;
-        FsIoctlReply ioctl;
-    } body;
-} FsRcvCmd;
-
-/* FileIO RPC request payloads; type and field names are ours (guess). */
-typedef struct {
-    int semid;
-    void *dst;
-    int rsize;
-    int fd;
-    void *buf;
-    int size;
-    void *intr_data;
-    int iob_idx;
-} FsReadReq;
-
-typedef struct {
-    int semid;
-    void *dst;
-    int rsize;
-    int fd;
-    int cmd;
-    u_char arg[FS_IOCTL_MAX];
-    void *rdata;
-    int rlen;
-    int arglen;
-} FsIoctlReq;
-
-extern int _sceFs_q[FS_Q_MAX];
-extern int _fs_init;
-extern int _fs_iob_semid;
-extern int _fs_fsq_semid;
-extern u_char _send_data[];
-extern u_char _rcv_data_rpc[64];
-extern FsRcvCmd _rcv_data_cmd;
-extern _sceFsIob _iob[FS_MAX];
-extern sceSifClientData _cd;
-extern char _fsversion[FS_VERSION_SIZE];
-extern u_char _sif_FsRcv_Data[64];
-extern u_char _sif_FsPoff_Data[64];
-
-extern _sceFsIob *get_iob(int fd);
-extern void _sceFsIobSemaMK(void);
-extern void _sceFsWaitS(int cmd);
-extern void _sceFsSigSema(void);
-
-int sceFsInit(void);
+static u_char _send_data[FS_SEND_SIZE] DMA_ALIGN;
+static u_char _rcv_data_rpc[EE_CACHE_LINE] DMA_ALIGN;
+static FsRcvCmd _rcv_data_cmd DMA_ALIGN;
+static _sceFsIob _iob[FS_MAX];
+static sceSifClientData _cd DMA_ALIGN;
+static char _fsversion[FS_VERSION_SIZE];
+static u_char _sif_FsRcv_Data[EE_CACHE_LINE] DMA_ALIGN;
+static u_char _sif_FsPoff_Data[EE_CACHE_LINE] DMA_ALIGN;
 
 /* SIF reply handler for IOP FileIO requests: unpack command-specific output and signal completion. */
-void _sceFs_Rcv_Intr(void *pkt, void *data)
+static void _sceFs_Rcv_Intr(void *pkt, void *data)
 {
     int semid;
     int type;
     void *dst;
-    int size;
+    u_int size;
     void *outbuf;
     u_int outlen;
     int i;
 
-    memcpy(&semid, UNCACHED(&_rcv_data_cmd.semid), sizeof(semid));
-    memcpy(&type, UNCACHED(&_rcv_data_cmd.type), sizeof(type));
-    memcpy(&dst, UNCACHED(&_rcv_data_cmd.dst), sizeof(dst));
-    memcpy(&size, UNCACHED(&_rcv_data_cmd.size), sizeof(size));
+    memcpy(&semid, UNCACHED(&_rcv_data_cmd.hdr.semid), sizeof(semid));
+    memcpy(&type, UNCACHED(&_rcv_data_cmd.hdr.type), sizeof(type));
+    memcpy(&dst, UNCACHED(&_rcv_data_cmd.hdr.dst), sizeof(dst));
+    memcpy(&size, UNCACHED(&_rcv_data_cmd.hdr.size), sizeof(size));
 
     if (semid >= 0) {
-        memcpy(dst, UNCACHED(&_rcv_data_cmd.result), size);
+        memcpy(dst, UNCACHED(&_rcv_data_cmd.status.result), size);
     }
 
     switch (type) {
     case FS_READ:
         {
-            SifReadEdges *edges = (SifReadEdges *)UNCACHED(&_rcv_data_cmd.body.read);
+            SifReadEdges *edges = UNCACHED(&_rcv_data_cmd.read.edges);
             u_char *p;
 
             if (edges->firstSize > 0) {
@@ -167,22 +63,22 @@ void _sceFs_Rcv_Intr(void *pkt, void *data)
         }
         break;
     case FS_DREAD:
-        memcpy(&outbuf, UNCACHED(&_rcv_data_cmd.body.dread.dst), sizeof(outbuf));
-        memcpy(outbuf, UNCACHED(&_rcv_data_cmd.body.dread.data), sizeof(struct sce_dirent));
+        memcpy(&outbuf, UNCACHED(&_rcv_data_cmd.dread.dst), sizeof(outbuf));
+        memcpy(outbuf, UNCACHED(&_rcv_data_cmd.dread.data), sizeof(struct sce_dirent));
         break;
     case FS_GETSTAT:
-        memcpy(&outbuf, UNCACHED(&_rcv_data_cmd.body.getstat.dst), sizeof(outbuf));
-        memcpy(outbuf, UNCACHED(&_rcv_data_cmd.body.getstat.data), sizeof(struct sce_stat));
+        memcpy(&outbuf, UNCACHED(&_rcv_data_cmd.getstat.dst), sizeof(outbuf));
+        memcpy(outbuf, UNCACHED(&_rcv_data_cmd.getstat.data), sizeof(struct sce_stat));
         break;
     case FS_DEVCTL:
     case FS_READLINK:
     case FS_IOCTL2:
-        memcpy(&outbuf, UNCACHED(&_rcv_data_cmd.body.ioctl.dst), sizeof(outbuf));
-        memcpy(&outlen, UNCACHED(&_rcv_data_cmd.body.ioctl.len), sizeof(outlen));
+        memcpy(&outbuf, UNCACHED(&_rcv_data_cmd.ioctl.dst), sizeof(outbuf));
+        memcpy(&outlen, UNCACHED(&_rcv_data_cmd.ioctl.len), sizeof(outlen));
         if (outlen > FS_IOCTL_MAX) {
             outlen = FS_IOCTL_MAX;
         }
-        memcpy(outbuf, UNCACHED(&_rcv_data_cmd.body.ioctl.data), outlen);
+        memcpy(outbuf, UNCACHED(&_rcv_data_cmd.ioctl.data), outlen);
         break;
     }
 
@@ -190,7 +86,7 @@ void _sceFs_Rcv_Intr(void *pkt, void *data)
         semid = -semid;
         for (i = 0; i < FS_Q_MAX; i++) {
             if (_sceFs_q[i] == semid) {
-                _sceFs_q[i] = -1;
+                _sceFs_q[i] = FS_FREE;
                 break;
             }
         }
@@ -218,10 +114,10 @@ int *scePowerOffHandler(scePowerOffHandlerFunc func, void *arg)
     return old;
 }
 
-/* SIF interrupt handler for IOP power-off notification: invoke the registered user callback. */
-void _sceFs_Poff_Intr(void *pkt, void *data)
+/* Invoke the power-off callback and exit with the EE SYNC/EI assembly sequence. */
+static void _sceFs_Poff_Intr(void *pkt, void *data)
 {
-    _sceFsPoffData *handler = (_sceFsPoffData *)data;
+    _sceFsPoffData *handler = data;
 
     if (handler->sceFsPoffCbfunc) {
         handler->sceFsPoffCbfunc(handler->sceFsPoffCbdata);
@@ -279,12 +175,11 @@ int sceRead(int fd, void *buf, int size)
 {
     struct SemaParam sp;
     int res;
-    FsReadReq *req = (FsReadReq *)_send_data;
+    _sceFsReadData *req = (_sceFsReadData *)_send_data;
     _sceFsIob *io;
-    int flag;
+    u_int flag;
     int semid;
     int rpc_res;
-    int i;
 
     io = get_iob(fd);
     _sceFsWaitS(FS_READ);
@@ -299,8 +194,8 @@ int sceRead(int fd, void *buf, int size)
 
     flag = io->i_flag;
     req->fd = io->i_fd;
-    req->iob_idx = io - _iob;
-    req->buf = buf;
+    req->ee_fds = io - _iob;
+    req->addr = (u_int)buf;
     req->size = size;
 
     sp.maxCount = 1;
@@ -308,18 +203,21 @@ int sceRead(int fd, void *buf, int size)
     sp.option = 0;
     semid = CreateSema(&sp);
 
-    req->dst = &res;
-    req->rsize = sizeof(res);
-    req->semid = semid;
+    req->ee_retadr = (u_int)&res;
+    req->ee_retsiz = sizeof(res);
+    req->ee_semid = semid;
 
     if (flag & FS_NOWAIT) {
+        int slot = 0;
+
         WaitSema(_fs_fsq_semid);
-        for (i = 0; i < FS_Q_MAX; i++) {
-            if (_sceFs_q[i] == -1) {
-                _sceFs_q[i] = req->semid;
-                req->semid = -req->semid;
+        while (slot < FS_Q_MAX) {
+            if (_sceFs_q[slot] == FS_FREE) {
+                _sceFs_q[slot] = req->ee_semid;
+                req->ee_semid = -req->ee_semid;
                 break;
             }
+            slot++;
         }
         SignalSema(_fs_fsq_semid);
     }
@@ -327,7 +225,7 @@ int sceRead(int fd, void *buf, int size)
     if (!(flag & FS_NOWBDC)) {
         sceSifWriteBackDCache(buf, size);
     }
-    sceSifWriteBackDCache(&_rcv_data_cmd, FS_READ_RCV_SIZE);
+    sceSifWriteBackDCache(&_rcv_data_cmd, sizeof(_rcv_data_cmd.read));
     sceSifWriteBackDCache(req, sizeof(*req));
 
     if (sceSifCallRpc(&_cd, FS_READ, 0, _send_data, sizeof(*req),
@@ -359,7 +257,7 @@ int sceIoctl(int fd, int cmd, void *arg)
     static int *ip0;
     struct SemaParam sp;
     int res;
-    FsIoctlReq *req = (FsIoctlReq *)_send_data;
+    _sceFsIoctlData *req = (_sceFsIoctlData *)_send_data;
     _sceFsIob *io;
     int semid;
     int rpc_res;
@@ -367,7 +265,7 @@ int sceIoctl(int fd, int cmd, void *arg)
 
     io = get_iob(fd);
     _sceFsWaitS(FS_IOCTL);
-    ip0 = (int *)arg;
+    ip0 = arg;
     if (!_fs_init) {
         sceFsInit();
     }
@@ -376,13 +274,13 @@ int sceIoctl(int fd, int cmd, void *arg)
         return FS_EBADF;
     }
 
-    req->rdata = NULL;
-    req->rlen = 0;
+    req->ret_argadr = NULL;
+    req->ret_argsiz = 0;
 
     switch (cmd) {
-    case FS_IOCTL_WAIT:
+    case FS_QUEUE_STATUS:
         WaitSema(_fs_fsq_semid);
-        for (i = 0; i < FS_Q_MAX && _sceFs_q[i] == -1; i++) {
+        for (i = 0; i < FS_Q_MAX && _sceFs_q[i] == FS_FREE; i++) {
         }
         if (i == FS_Q_MAX) {
             *ip0 = 0;
@@ -393,11 +291,11 @@ int sceIoctl(int fd, int cmd, void *arg)
         _sceFsSigSema();
         return 0;
     case FS_IOCTL_GETRET:
-        *(int *)arg = *(int *)UNCACHED(&_rcv_data_cmd.result);
+        *(int *)arg = *(int *)UNCACHED(&_rcv_data_cmd.status.result);
         _sceFsSigSema();
         return 0;
     case FS_IOCTL_GETRET64:
-        *(long *)arg = *(long *)UNCACHED(&_rcv_data_cmd.result);
+        *(long *)arg = *(long *)UNCACHED(&_rcv_data_cmd.seek.result);
         _sceFsSigSema();
         return 0;
     }
@@ -416,9 +314,9 @@ int sceIoctl(int fd, int cmd, void *arg)
     sp.option = 0;
     semid = CreateSema(&sp);
 
-    req->semid = semid;
-    req->dst = &res;
-    req->rsize = sizeof(res);
+    req->ee_semid = semid;
+    req->ee_retadr = (u_int)&res;
+    req->ee_retsiz = sizeof(res);
     sceSifWriteBackDCache(_send_data, sizeof(*req));
 
     if (sceSifCallRpc(&_cd, FS_IOCTL, 0, _send_data, sizeof(*req),

@@ -108,8 +108,6 @@ int sceMcClose(int fd);
 int sceMcSeek(int fd, int offset, int origin);
 int sceMcRead(int fd, void *buf, int size);
 int sceMcWrite(int fd, const void *buf, int size);
-void mcHearAlarm(int id, u_short time, void *arg);
-void mcDelayThread(u_short time);
 int sceMcSync(int mode, int *cmd, int *result);
 int sceMcGetInfo(int port, int slot, int *type, int *free, int *format);
 int sceMcUdCheckNewCard(void);

@@ -1,7 +1,7 @@
 #ifndef EE_H
 #define EE_H
 
-/* Public EE and SIF types from the game's types.h. */
+/* ee.h is our header name. Public EE and SIF types from the game's types.h. */
 typedef unsigned char u_char;
 typedef unsigned short u_short;
 typedef unsigned int u_int;
@@ -42,12 +42,31 @@ typedef struct {
     u_int opt;
 } sceSifCmdHdr;
 
+enum { SIF_CMD_PKT_QWORDS = 7 };
+/* Our view of a SIF command as a header or as complete DMA quadwords. */
+typedef union {
+    sceSifCmdHdr hdr;
+    u_long128 words[SIF_CMD_PKT_QWORDS];
+} SifCmdPacket;
+
 typedef void (*sceSifCmdHandler)();
 
 typedef struct {
     sceSifCmdHandler func;
     void *data;
 } sceSifCmdData;
+
+/* Command table fields from the sifcmd.c records in sif.h. */
+typedef struct {
+    void *cpbuffer;
+    void *sbuffer;
+    void *obuffer;
+    sceSifCmdData *sysdata;
+    int ssize;
+    sceSifCmdData *userdata;
+    int usize;
+    u_int *sreg;
+} sceSifCmdDataTable;
 
 typedef struct {
     sceSifCmdHdr chdr;
@@ -115,15 +134,6 @@ struct sce_dirent {
     void *d_private;
 };
 
-/* Standard DECI2 packet header; type and field names are ours (guess). */
-typedef struct {
-    u_short length;
-    u_short reserved;
-    u_short protocol;
-    char source;
-    char destination;
-} sceDeci2Hdr;
-
 /* Type name is ours: unaligned head/tail DMA read edges. */
 typedef struct {
     int firstSize, lastSize;
@@ -141,30 +151,24 @@ typedef struct {
 } DmacStatReg;
 
 #define NULL ((void *)0)
-#define PHYS(p) ((u_int)(p) & 0x0fffffff)
 #define UNCACHED(p) ((void *)((u_int)(p) | 0x20000000))
 #define D5_CHCR (((DmacChannelReg *)0x1000c000)->chcr)
 #define D_STAT (((DmacStatReg *)0x1000e010)->stat)
 #define DMAC_SIF0 5
-#define DMA_ALIGN __attribute__((aligned(64)))
+
+/* EE assembly to sample a memory-mapped DMAC register. */
+#define READ_DMAC(reg) \
+    ({ u_int sample; \
+       __asm__("lw %0,0(%1)" : "=&r"(sample) : "r"(&(reg)) : "memory"); \
+       sample; })
+
+#define EE_CACHE_LINE 64
+#define DMA_ALIGN __attribute__((aligned(EE_CACHE_LINE)))
 #define SIF_BIND_DELAY 0x100000
 #define SIF_RPC_NOWAIT 1
 #define WRITEBACK_DCACHE 0
 #define INVALIDATE_ICACHE 2
 #define INTC_VBLANK_E 3
-
-/* EE integer varargs occupy consecutive 64-bit slots; type name is ours. */
-typedef struct {
-    int word;
-    int hi;
-} EeVaSlot;
-
-typedef EeVaSlot *va_list;
-#define EE_ARG_REGS 8
-#define va_start(ap, last) \
-    ((ap) = (va_list)__builtin_next_arg(last) - (EE_ARG_REGS - __builtin_args_info(2)))
-#define va_arg(ap, type) ((type)((ap)++, (ap)[-1].word))
-#define va_end(ap) ((void)0)
 
 /* Exit EE interrupt handler (sync + ei): original is assembly for special instructions. */
 #define ExitHandler() __asm__("sync\n\tei" : : : "memory")
@@ -200,8 +204,25 @@ void _LoadExecPS2(const char *filename, int argc, char **argv);
 void LoadExecPS2(const char *filename, int argc, char **argv);
 void _ExecOSD(int argc, char **argv);
 void ExecOSD(int argc, char **argv);
+
+/* TLB patch installer entry . */
+struct SysEntry {
+    int num;
+    void *func;
+};
+
+/* Our name for the initsys.c record. The third field is a guess. */
+typedef struct {
+    int num;
+    void *func;
+    u_int reserved;
+} InitSysEntry;
+
+extern void **_SyscallEntry;
+void setup(int num, void *func);
 void InitTLBFunctions(void);
 
+void sceSifInitCmd(void);
 void sceSifInitRpc(u_int mode);
 int sceSifBindRpc(sceSifClientData *client, u_int id, int mode);
 int sceSifCallRpc(sceSifClientData *client, u_int func, int mode,
@@ -226,9 +247,6 @@ int sceSifSyncIop(void);
 
 int sceRead(int fd, void *buf, int size);
 int sceIoctl(int fd, int cmd, void *arg);
-
-int sceDeci2ReqSend(int s, char proto);
-int sceDeci2Poll(int s);
 
 int printf(const char *fmt, ...);
 int sprintf(char *buf, const char *fmt, ...);

@@ -639,12 +639,15 @@
   {
     "files": [
       "named/shared/sony/12/crt0/crt0.c",
-      "named/shared/sony/12/libcdvd/cdvd.c",
+      "named/shared/sony/12/libcdvd/eecdvd.c",
       "named/shared/sony/12/libmc/libmc.c",
+      "named/shared/sony/12/libmpeg/init.c",
+      "named/shared/sony/12/libmpeg/mpc.c",
       "named/shared/sony/12/libmpeg/mpeg.c",
+      "named/shared/sony/12/libmpeg/pack.c",
       "named/shared/sony/12/libpad/libpad.c",
       "named/shared/sony/12/libsdr/sdr_main.c",
-      "named/shared/sony/12/libvu0/vu0.c"
+      "named/shared/sony/12/libvu0/libvu0.c"
     ],
     "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
     "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
@@ -656,10 +659,12 @@
   },
   {
     "files": [
-      "named/shared/sony/13/libkernl/execps2.c",
+      "named/shared/sony/13/libkernl/diei.c",
+      "named/shared/sony/13/libkernl/exit.c",
       "named/shared/sony/13/libkernl/filestub.c",
       "named/shared/sony/13/libkernl/initsys.c",
       "named/shared/sony/13/libkernl/iopreset.c",
+      "named/shared/sony/13/libkernl/sifcmd.c",
       "named/shared/sony/13/libkernl/tlbfunc.c"
     ],
     "cpp": "ee-gcc2.9-991111/bin/ee-gcc",

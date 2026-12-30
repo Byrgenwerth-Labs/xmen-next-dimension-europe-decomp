@@ -105,7 +105,7 @@ In a few places the original only shows that something stood there, not what: a 
 
 <!-- status:figures -->2,281 of 2,325 functions matched (98.11%), 1,093,108 of 1,099,288 bytes (99.44%).
 
-<!-- whole:figures -->With the libraries that the program contains: 3,101 of 3,458 functions (89.68%), 1,248,060 of 1,313,104 bytes (95.05%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/xmen-next-dimension-usa-decomp) shows these.
+<!-- whole:figures -->With the libraries that the program contains: 3,108 of 3,453 functions (90.01%), 1,252,068 of 1,311,112 bytes (95.50%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/xmen-next-dimension-usa-decomp) shows these.
 
 <!-- linked:figures -->Linked: 137 of 184 files, 654,384 of 1,099,288 bytes (59.53%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -117,12 +117,12 @@ The map and the first line of figures count the code of `src/`: 1,099,288 of the
 
 | What | Functions | Bytes | |
 |---|---|---|---|
-| Libraries that come with the tools: Sony's, the C library, GCC's | 245 | 28,880 | part of every PS2 game |
+| Libraries that come with the tools: Sony's, the C library, GCC's | 242 | 27,872 | part of every PS2 game |
 | Without a name: the space between functions, and small pieces of the libraries |  | 7,004 |  |
 
 The programs for the vector units, 14,944 bytes, are here: 2 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLUS_000.00 vu` compares them with the original, and all are identical. The figures don't count them.
 
-More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: minilzo 1.04, the C library (newlib 1.8.2) and GCC's own functions, not all of them; and those parts of Sony's libraries, of the C library (newlib) and of GCC's own functions that are solved in one of these projects and have exactly the same instructions here (`named/shared/`). Of its 888 functions 820 match (154,952 bytes), with everything they refer to; 68 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. newlib and GCC's library are other people's work under their own licences: `named/newlib/COPYING.NEWLIB`, `named/newlib/COPYING.GCC` and the heads of the files. minilzo is other people's work under the GPL; its notice stands in its files. newlib and GCC's library are other people's work under their own licences: `named/shared/newlib/COPYING.NEWLIB`, `named/shared/newlib/COPYING.GCC` and the heads of the files.
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: minilzo 1.04, the C library (newlib 1.8.2) and GCC's own functions, not all of them; and those parts of Sony's libraries, of the C library (newlib) and of GCC's own functions that are solved in one of these projects and have exactly the same instructions here (`named/shared/`). Of its 886 functions 827 match (158,960 bytes), with everything they refer to; 59 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. newlib and GCC's library are other people's work under their own licences: `named/newlib/COPYING.NEWLIB`, `named/newlib/COPYING.GCC` and the heads of the files. minilzo is other people's work under the GPL; its notice stands in its files. newlib and GCC's library are other people's work under their own licences: `named/shared/newlib/COPYING.NEWLIB`, `named/shared/newlib/COPYING.GCC` and the heads of the files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 

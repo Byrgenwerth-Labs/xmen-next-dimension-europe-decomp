@@ -2,10 +2,25 @@
    scalar floats in $f12/$f13. Vectors and matrix columns are quadwords. */
 #include "libvu0.h"
 
+/* Coefficients of the x^9, x^7, x^5 and x^3 terms, respectively. */
+static sceVu0FVECTOR S5432 = {
+    2.60188699e-6f, -1.98074136e-4f, 8.3330255e-3f, -1.66666567e-1f
+};
+
+/* VIF0 setup words. STMASK takes the following word as its mask. */
+enum {
+    VIF_STCYCL_4_4 = 0x01000404, VIF_STMASK = 0x20000000,
+    VIF_STMOD_NORMAL = 0x05000000, VIF_ITOP_ZERO = 0x04000000
+};
+static u_int init_vif_regs[8] __attribute__((aligned(16))) = {
+    VIF_STCYCL_4_4, VIF_STMASK, 0, VIF_STMOD_NORMAL, VIF_ITOP_ZERO, 0, 0, 0
+};
+
 /* Multiply the four columns by x, y, z and w and sum. Assembly. */
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0ApplyMatrix\n"
     ".ent sceVu0ApplyMatrix\n"
     "sceVu0ApplyMatrix:\n"
@@ -28,6 +43,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0MulMatrix\n"
     ".ent sceVu0MulMatrix\n"
     "sceVu0MulMatrix:\n"
@@ -57,6 +73,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0OuterProduct\n"
     ".ent sceVu0OuterProduct\n"
     "sceVu0OuterProduct:\n"
@@ -75,6 +92,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0InnerProduct\n"
     ".ent sceVu0InnerProduct\n"
     "sceVu0InnerProduct:\n"
@@ -95,6 +113,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0Normalize\n"
     ".ent sceVu0Normalize\n"
     "sceVu0Normalize:\n"
@@ -119,6 +138,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0TransposeMatrix\n"
     ".ent sceVu0TransposeMatrix\n"
     "sceVu0TransposeMatrix:\n"
@@ -147,6 +167,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0InversMatrix\n"
     ".ent sceVu0InversMatrix\n"
     "sceVu0InversMatrix:\n"
@@ -186,6 +207,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0DivVector\n"
     ".ent sceVu0DivVector\n"
     "sceVu0DivVector:\n"
@@ -205,6 +227,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0DivVectorXYZ\n"
     ".ent sceVu0DivVectorXYZ\n"
     "sceVu0DivVectorXYZ:\n"
@@ -224,6 +247,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0InterVector\n"
     ".ent sceVu0InterVector\n"
     "sceVu0InterVector:\n"
@@ -245,6 +269,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0AddVector\n"
     ".ent sceVu0AddVector\n"
     "sceVu0AddVector:\n"
@@ -261,6 +286,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0SubVector\n"
     ".ent sceVu0SubVector\n"
     "sceVu0SubVector:\n"
@@ -277,6 +303,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0MulVector\n"
     ".ent sceVu0MulVector\n"
     "sceVu0MulVector:\n"
@@ -293,6 +320,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0ScaleVector\n"
     ".ent sceVu0ScaleVector\n"
     "sceVu0ScaleVector:\n"
@@ -310,6 +338,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0TransMatrix\n"
     ".ent sceVu0TransMatrix\n"
     "sceVu0TransMatrix:\n"
@@ -332,6 +361,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0CopyVector\n"
     ".ent sceVu0CopyVector\n"
     "sceVu0CopyVector:\n"
@@ -346,6 +376,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0CopyMatrix\n"
     ".ent sceVu0CopyMatrix\n"
     "sceVu0CopyMatrix:\n"
@@ -366,6 +397,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0FTOI4Vector\n"
     ".ent sceVu0FTOI4Vector\n"
     "sceVu0FTOI4Vector:\n"
@@ -381,6 +413,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0FTOI0Vector\n"
     ".ent sceVu0FTOI0Vector\n"
     "sceVu0FTOI0Vector:\n"
@@ -396,6 +429,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0ITOF4Vector\n"
     ".ent sceVu0ITOF4Vector\n"
     "sceVu0ITOF4Vector:\n"
@@ -411,6 +445,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0ITOF0Vector\n"
     ".ent sceVu0ITOF0Vector\n"
     "sceVu0ITOF0Vector:\n"
@@ -426,6 +461,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0UnitMatrix\n"
     ".ent sceVu0UnitMatrix\n"
     "sceVu0UnitMatrix:\n"
@@ -443,10 +479,55 @@ __asm__(
     ".set reorder\n"
 );
 
+/* VU0 assembly. Evaluate the sine polynomial at pi/2 - |angle| in vf6.x.
+   The result is cosine. Recover sine with the sign from a3. Return the
+   original angle's sine and cosine in vf4.xy and a zero vector in vf5. */
+__asm__(
+    ".text\n"
+    ".set noreorder\n"
+    ".align 3\n"
+    ".ent _sceVu0ecossin\n"
+    "_sceVu0ecossin:\n"
+    "    lui $8, %hi(S5432)\n"
+    "    addiu $8, $8, %lo(S5432)\n"
+    "    lqc2 $vf5, 0($8)\n"
+    "    vmr32.w $vf6, $vf6\n"
+    "    vaddx.x $vf4, $vf0, $vf6x\n"
+    "    vmul.x $vf6, $vf6, $vf6\n"
+    "    vmulx.yzw $vf4, $vf4, $vf0x\n"
+    "    vmulw.xyzw $vf8, $vf5, $vf6w\n"
+    "    vsub.xyzw $vf5, $vf0, $vf0\n"
+    "    vmulx.xyzw $vf8, $vf8, $vf6x\n"
+    "    vmulx.xyz $vf8, $vf8, $vf6x\n"
+    "    vaddw.x $vf4, $vf4, $vf8w\n"
+    "    vmulx.xy $vf8, $vf8, $vf6x\n"
+    "    vaddz.x $vf4, $vf4, $vf8z\n"
+    "    vmulx.x $vf8, $vf8, $vf6x\n"
+    "    vaddy.x $vf4, $vf4, $vf8y\n"
+    "    vaddx.x $vf4, $vf4, $vf8x\n"
+    "    vaddx.xy $vf4, $vf5, $vf4x\n"
+    "    vmul.x $vf7, $vf4, $vf4\n"
+    "    vsubx.w $vf7, $vf0, $vf7x\n"
+    "    vsqrt Q, $vf7w\n"
+    "    vwaitq\n"
+    "    bnez $7, _ecossin_01\n"
+    "    vaddq.x $vf7, $vf0, Q\n"
+    "    b _ecossin_02\n"
+    "    vaddx.x $vf4, $vf5, $vf7x\n"
+    "_ecossin_01:\n"
+    "    vsubx.x $vf4, $vf5, $vf7x\n"
+    "_ecossin_02:\n"
+    "    jr $31\n"
+    "    nop\n"
+    ".end _sceVu0ecossin\n"
+    ".set reorder\n"
+);
+
 /* Rotate each input column around Z. Assembly. */
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0RotMatrixZ\n"
     ".ent sceVu0RotMatrixZ\n"
     "sceVu0RotMatrixZ:\n"
@@ -506,6 +587,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0RotMatrixX\n"
     ".ent sceVu0RotMatrixX\n"
     "sceVu0RotMatrixX:\n"
@@ -566,6 +648,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0RotMatrixY\n"
     ".ent sceVu0RotMatrixY\n"
     "sceVu0RotMatrixY:\n"
@@ -626,6 +709,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0ClampVector\n"
     ".ent sceVu0ClampVector\n"
     "sceVu0ClampVector:\n"
@@ -646,6 +730,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0RotTransPersN\n"
     ".ent sceVu0RotTransPersN\n"
     "sceVu0RotTransPersN:\n"
@@ -681,6 +766,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0RotTransPers\n"
     ".ent sceVu0RotTransPers\n"
     "sceVu0RotTransPers:\n"
@@ -710,6 +796,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0InterVectorXYZ\n"
     ".ent sceVu0InterVectorXYZ\n"
     "sceVu0InterVectorXYZ:\n"
@@ -732,6 +819,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0ScaleVectorXYZ\n"
     ".ent sceVu0ScaleVectorXYZ\n"
     "sceVu0ScaleVectorXYZ:\n"
@@ -749,6 +837,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0ClipScreen\n"
     ".ent sceVu0ClipScreen\n"
     "sceVu0ClipScreen:\n"
@@ -779,6 +868,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0ClipScreen3\n"
     ".ent sceVu0ClipScreen3\n"
     "sceVu0ClipScreen3:\n"
@@ -815,6 +905,7 @@ __asm__(
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVu0ClipAll\n"
     ".ent sceVu0ClipAll\n"
     "sceVu0ClipAll:\n"
@@ -860,19 +951,11 @@ __asm__(
     ".set reorder\n"
 );
 
-/* VIF0 setup words. STMASK takes the following word as its mask. */
-enum {
-    VIF_STCYCL_4_4 = 0x01000404, VIF_STMASK = 0x20000000,
-    VIF_STMOD_NORMAL = 0x05000000, VIF_ITOP_ZERO = 0x04000000
-};
-static u_int init_vif_regs[8] __attribute__((aligned(16))) = {
-    VIF_STCYCL_4_4, VIF_STMASK, 0, VIF_STMOD_NORMAL, VIF_ITOP_ZERO, 0, 0, 0
-};
-
 /* Reset VIF0 and VU0 and feed both packets to the VIF0 FIFO. Assembly. */
 __asm__(
     ".text\n"
     ".set noreorder\n"
+    ".align 3\n"
     ".globl sceVpu0Reset\n"
     ".ent sceVpu0Reset\n"
     "sceVpu0Reset:\n"

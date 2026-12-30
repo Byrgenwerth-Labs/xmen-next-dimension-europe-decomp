@@ -1,18 +1,18 @@
-/* Memory card SIF RPC client (libmc). File name is ours. */
+/* Memory card SIF RPC client (libmc). */
 #include "libmc.h"
 
-int mcRunCmdNo = 0;
-int semaidRegFunc = -1;
-sceSifClientData mcClientID DMA_ALIGN;
-sceMcTblGetDir buffFileInfo;
-McOrd sifParamOrd DMA_ALIGN;
-McFname sifParamFname DMA_ALIGN;
-int retval[16] DMA_ALIGN;
-McNext sifParamNext DMA_ALIGN;
-char currentDir[MC_PATH] DMA_ALIGN;
-int *typeAddr;
-int *freeAddr;
-int *formAddr;
+static int mcRunCmdNo = 0;
+static int semaidRegFunc = -1;
+static sceSifClientData mcClientID DMA_ALIGN;
+static int *typeAddr;
+static int *freeAddr;
+static int *formAddr;
+static sceMcTblGetDir buffFileInfo;
+static McOrd sifParamOrd DMA_ALIGN;
+static McFname sifParamFname;
+static McNext sifParamNext DMA_ALIGN;
+static char currentDir[MC_PATH] DMA_ALIGN;
+static int retval[16] DMA_ALIGN;
 
 /* Creates the registration semaphore, binds to mcserv on IOP, and checks mcserv/mcman versions. */
 int sceMcInit(void)
@@ -262,15 +262,15 @@ int sceMcWrite(int fd, const void *buf, int size)
     return result;
 }
 
-/* Alarm interrupt handler that wakes the thread whose ID was passed in arg. */
-void mcHearAlarm(int id, u_short time, void *arg)
+/* Wake the sleeping thread and use the original sync and ei interrupt exit. */
+static void mcHearAlarm(int id, u_short time, void *arg)
 {
     iWakeupThread((int)arg);
     ExitHandler();
 }
 
 /* Sleeps the current thread for the given number of H-sync alarm ticks. */
-void mcDelayThread(u_short time)
+static void mcDelayThread(u_short time)
 {
     SetAlarm(time, mcHearAlarm, (void *)GetThreadId());
     SleepThread();

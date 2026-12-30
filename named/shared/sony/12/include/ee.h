@@ -98,6 +98,13 @@ typedef EeVaSlot *va_list;
 /* EE sync instruction: original code uses assembly here for DMA tag ordering. */
 #define SYNC() __asm__("sync" : : : "memory")
 
+/* Memory-mapped 32-bit EE port. */
+#define EE_REG32(addr) (*(u_int *)(addr))
+
+/* Our C accessors for repeated device reads and ordered DMA handoffs. */
+u_int eeRead32(const u_int *port);
+long eeRead64(const long *port);
+void eeWrite32(u_int *port, u_int value);
 
 /* Exit EE interrupt handler (sync + ei): assembly for special instructions. */
 #define ExitHandler() __asm__("sync\n\tei" : : : "memory")

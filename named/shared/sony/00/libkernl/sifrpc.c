@@ -295,11 +295,13 @@ static void _request_call(void *send, void *local)
     _sceRpcPacket *p = send;
     sceSifServeData *s = p->type.call.serve;
     sceSifQueueData *q = s->base;
-    if (!q->start)
+    if (!q->start) {
         q->start = s;
-    else
+        q->end = s;
+    } else {
         q->end->next = s;
-    q->end = s;
+        q->end = s;
+    }
     s->paddr = p->paddr;
     s->client = (sceSifClientData *)p->client;
     s->fno = p->type.call.fno;

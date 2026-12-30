@@ -18,7 +18,7 @@ enum { PAD_RPC_COMMAND = 1, PAD_BIND_DELAY = 0x10000, PAD_DMA_CAPACITY = 16,
 #define PAD_MAJOR 4
 #define PAD_MINOR 0
 
-/* Private types and field names are ours. Unknown bytes are reserved. */
+/* Private types and field names are ours (guess). Unknown bytes are reserved. */
 typedef struct {
     u_char data[32], reserved[16];
     u_char act[4][4], comb[4][4];
@@ -40,10 +40,18 @@ typedef struct {
     u_int dmaId;
     int open, port, slot;
 } PadPort;
+
+/* The open command returns both a result and the IOP DMA address.
+   The names and grouping of the RPC records are ours (guess). */
+typedef struct {
+    int command, port, slot;
+    int result;
+    void *addr;
+    PadOutput *iop;
+} PadOpenCommand;
 typedef struct {
     int command, port, slot;
     union {
-        struct { int result; void *addr; PadOutput *iop; } open;
         struct { int result, wait; } close;
         struct { int result, reserved; } init;
         struct { int offset, lock, result; } mode;
@@ -53,6 +61,12 @@ typedef struct {
         int result;
         int words[29];
     } args;
+} PadRequest;
+
+/* Every call sends and receives the entire 128-byte buffer. */
+typedef union {
+    PadOpenCommand open;
+    PadRequest request;
 } PadCommand;
 int scePadInit(int);
 int scePadEnd(void);

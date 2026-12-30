@@ -75,17 +75,6 @@ char *strcat(char *, const char *);
 int strcmp(const char *, const char *);
 int strncmp(const char *, const char *, size_t);
 
-/* EE interrupt masking must retry until COP0 Status.EIE clears. */
-#define DI() do { \
-    u_int status; \
-    do { \
-        __asm__("di"); \
-        __asm__("sync.p"); \
-        __asm__ volatile("mfc0 %0, $12" : "=r"(status)); \
-    } while (status & 0x10000); \
-} while (0)
-#define EI() __asm__("ei")
-
 /* Reconstructed entry points. Signatures without game declarations are guesses. */
 int SetAlarm(u_short ticks, AlarmHandler handler, void *arg);
 int ReleaseAlarm(int id);

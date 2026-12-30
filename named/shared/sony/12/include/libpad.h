@@ -46,8 +46,6 @@ typedef struct {
     int slot; /* guess */
 } PadSlot;
 
-int _send_to_iop(int port, int slot);
-PadDma *scePadGetDmaStr(int port, int slot);
 int scePadRead(int port, int slot, u_char *rdata);
 
 #endif

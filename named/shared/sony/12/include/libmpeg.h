@@ -1,41 +1,9 @@
 #ifndef LIBMPEG_H
 #define LIBMPEG_H
 
-#include "ee.h"
+#include "libipu.h"
 
-/* Public libipu and libmpeg types from the game headers. */
-typedef struct {
-    u_char y[256];
-    u_char cb[64];
-    u_char cr[64];
-} sceIpuRAW8;
-
-typedef struct {
-    short y[256];
-    short cb[64];
-    short cr[64];
-} sceIpuRAW16;
-
-typedef struct {
-    u_int pix[256];
-} sceIpuRGB32;
-
-typedef struct {
-    u_short pix[256];
-} sceIpuRGB16;
-
-typedef struct {
-    u_int d4madr;
-    u_int d4tadr;
-    u_int d4qwc;
-    u_int d4chcr;
-    u_int d3madr;
-    u_int d3qwc;
-    u_int d3chcr;
-    u_int ipubp;
-    u_int ipuctrl;
-} sceIpuDmaEnv;
-
+/* Public libmpeg types from the game headers. */
 typedef enum {
     sceMpegStrM2V = 0,
     sceMpegStrIPU = 1,
@@ -94,96 +62,21 @@ typedef struct {
     void *sys;
 } sceMpeg;
 
-typedef int (*sceMpegCallback)();
+typedef int (*sceMpegCallback)(sceMpeg *, sceMpegCbData *, void *);
 
-/* EE DMAC / IPU MMIO register layout: type name is ours, addresses . */
-typedef struct {
-    u_int reg;
-} EeReg32;
-
-typedef struct {
-    long reg;
-} EeReg64;
-
-/* EE IPU_BP bitfield layout (EE User's Manual): type name is ours. */
-typedef struct {
-    u_int bp : 7;
-    u_int pad0 : 1;
-    u_int ifc : 4;
-    u_int pad1 : 4;
-    u_int fp : 2;
-    u_int pad2 : 14;
-} IpuBpReg;
-
-#define IPU_CMD     (((EeReg32 *)0x10002000)->reg)
-#define IPU_CMD64   (((EeReg64 *)0x10002000)->reg)
-#define IPU_CTRL    (((EeReg32 *)0x10002010)->reg)
-#define IPU_BP      (((EeReg32 *)0x10002020)->reg)
-#define IPU_BP_REG  ((IpuBpReg *)0x10002020)
-#define IPU_TOP     (((EeReg64 *)0x10002030)->reg)
-#define D3_CHCR     (((EeReg32 *)0x1000b000)->reg)
-#define D3_MADR     (((EeReg32 *)0x1000b010)->reg)
-#define D3_QWC      (((EeReg32 *)0x1000b020)->reg)
-#define D4_CHCR     (((EeReg32 *)0x1000b400)->reg)
-#define D4_MADR     (((EeReg32 *)0x1000b410)->reg)
-#define D4_QWC      (((EeReg32 *)0x1000b420)->reg)
-#define D4_TADR     (((EeReg32 *)0x1000b430)->reg)
-#define D8_CHCR     (((EeReg32 *)0x1000d000)->reg)
-#define D8_MADR     (((EeReg32 *)0x1000d010)->reg)
-#define D8_QWC      (((EeReg32 *)0x1000d020)->reg)
-#define D8_SADR     (((EeReg32 *)0x1000d080)->reg)
-#define D9_CHCR     (((EeReg32 *)0x1000d400)->reg)
-#define D9_MADR     (((EeReg32 *)0x1000d410)->reg)
-#define D9_QWC      (((EeReg32 *)0x1000d420)->reg)
-#define D9_TADR     (((EeReg32 *)0x1000d430)->reg)
-#define D9_SADR     (((EeReg32 *)0x1000d480)->reg)
-#define D_STAT      (((EeReg32 *)0x1000e010)->reg)
-#define D_ENABLER   (((EeReg32 *)0x1000f520)->reg)
-#define D_ENABLEW   (((EeReg32 *)0x1000f590)->reg)
-#define IPU_BUSY    0x80000000
-#define IPU_RESET   0x40000000
-#define IPU_ECD     0x4000
-#define IPU_BCLR    0
-#define IPU_BDEC    0x20000000
-#define IPU_VDEC    0x30000000
-#define IPU_FDEC    0x40000000
-#define IPU_SETIQ   0x50000000
-#define IPU_SETNIQ  0x58000000
-#define IPU_CSC     0x70000000
-#define IPU_CMD_ID  28
-#define IPU_PCT     24
-#define IPU_QST     22
-#define IPU_IVF     21
-#define IPU_AS      20
-#define IPU_IDP     16
 #define MPEG_TIMEOUT 5000
-#define DMA_SUSPEND 0x10000
-#define DMA_START   0x100
-#define DMA_TO_DEVICE 1
-#define DMA_CHAIN   4
-#define DMA_SPR     0x80000000
-#define DMA_IPU_FROM 3
-#define DMA_IPU_TO  4
-#define DMA_REF     3
-#define DMA_REFE    0
-#define MAX_DMA_QWC 0xffff
 #define MB_QWC      24
 #define MB_RGB_QWC  64
 #define CSC_MAX_MB  1023
 #define ERROR_LENGTH 256
 #define OUTPUT_DONE 2
+#define FLAG_STRUCTURE 3
 #define FLAG_REPEAT    5
 #define FLAG_TOP_FIRST 6
+#define FLAG_PROGRESSIVE_FRAME 7
+#define FLAG_PROGRESSIVE_SEQ   8
 #define DISPLAY_MASK   0xf
 #define SPR_BASE    0x70000000
-#define WAIT_WHILE(test) do { while (test) { } } while (0)
-#define DMA_TAG(addr, id, qwc) (((u_long)PHYS(addr) << 32) | ((u_long)(id) << 28) | (u_int)(qwc))
-
-/* 128-bit EE DMA tag written via lower 64 bits: type name is ours. */
-typedef struct {
-    u_long lo;
-    u_long hi;
-} DmaTag;
 
 /* Chained CSC DMA channel-3 handler state: type and field names are ours. */
 typedef struct {
@@ -255,6 +148,13 @@ enum {
     SLICE_NEXT = 3
 };
 
+#define TEMPORAL_BITS 10
+#define MB_WIDTH 16
+#define MB_HEIGHT 16
+#define FIELD_ROWS 8
+#define C_WIDTH 8
+#define Y_SIZE (MB_WIDTH * MB_HEIGHT)
+#define MB_SIZE sizeof(sceIpuRAW8)
 #define MB_INTRA    1
 #define MB_PATTERN  2
 #define MB_BACKWARD 4
@@ -267,6 +167,7 @@ enum {
 #define THREE_HALVES(x) (((x) * 3 + ((x) > 0 ? 1 : 0)) >> 1)
 #define MB(sys)         ((sys)->mbcont.work[(sys)->mbcont.index])
 
+/* Motion predictor and field selector array names are ours. */
 typedef int Predictors[2][2][2];
 typedef int FieldSelect[2][2];
 
@@ -341,7 +242,7 @@ typedef struct {
 
 /* Motion prediction work area : type and field names are ours. */
 typedef struct {
-    void *c;
+    short *c;
     int fx_int;
     int cu;
     int cd;
@@ -364,7 +265,7 @@ typedef struct {
     sceIpuRAW8 *dest;
     int count;
     int intra;
-    int fieldDct;
+    int pattern;
     int predict;
     int skip;
 } MBWork;
@@ -383,11 +284,11 @@ typedef struct {
     MpegStream *streams;        /* 0x044 */
     int nstreams;               /* 0x048 */
     sceIpuDmaEnv dma;           /* 0x04c */
-    int useGap;                 /* 0x070 */
-    long gap;                   /* 0x078 */
-    int lastFrame;              /* 0x080 */
-    long time;                  /* 0x088 */
-    int timeValid;              /* 0x090 */
+    int interpolatePts;         /* 0x070 */
+    long framePeriod;           /* 0x078 */
+    int previousPts;            /* 0x080 */
+    long displayFields;         /* 0x088 */
+    int halfTicks;              /* 0x090 */
     int ni;                     /* 0x094 */
     int np;                     /* 0x098 */
     int nb;                     /* 0x09c */
@@ -440,7 +341,7 @@ typedef struct {
     int closedGop;              /* 0x1a4 */
     int brokenLink;             /* 0x1a8 */
     int temporalIndex;          /* 0x1ac */
-    int isOutputPicture;        /* 0x1b0: DC reset flag (kept as isOutputPicture for existing mpeg.c) */
+    int resetDC;                /* 0x1b0 */
     int quantScale;             /* 0x1b4 */
     MpegRefSet refs[3];         /* 0x1b8 */
     RefImage pictures[9];       /* 0x1e8 */
@@ -454,10 +355,10 @@ typedef struct {
     int top32len;               /* 0x83c */
     int loadIntraQM;            /* 0x840 */
     int loadNonIntraQM;         /* 0x844 */
-    int fieldMode;              /* 0x848: MPEG-2 flag (kept as fieldMode for existing mpeg.c) */
-    int unknown84c;             /* 0x84c: temporal reference base (kept as unknown84c for existing mpeg.c) */
-    int unknown850;             /* 0x850: max temporal index (kept as unknown850 for existing mpeg.c) */
-    int unknown854;             /* 0x854: new GOP flag (kept as unknown854 for existing mpeg.c) */
+    int mpeg2;                  /* 0x848 */
+    int temporalBase;           /* 0x84c */
+    int maxTemporalIndex;       /* 0x850 */
+    int newGop;                 /* 0x854 */
     sceMpeg *owner;             /* 0x858 */
     u_char pad85c[0x24];        /* 0x85c */
     u_char dmaTagBuf[0x840];    /* 0x880 */
@@ -465,14 +366,20 @@ typedef struct {
 
 /* Internal PSS demuxer state: type and field names are ours (guess). */
 typedef struct {
-    u_char pad00[0x18];
+    u_long cache;
+    u_char *start;
+    u_char *current;
+    int validBits;
     u_long bits;
-    u_char pad20[0x10];
+    u_char *base;
+    u_char *limit;
+    int size;
 } MpegSysBit;
 
 typedef struct {
     u_long id;
-    u_long pad08;
+    u_int packetLength;
+    u_int flags;
     long pts;
     long dts;
     int dataOff;
@@ -486,9 +393,7 @@ typedef struct {
     MpegPes pes;
 } MpegPack;
 
-/* Public libmpeg and libipu entry points. */
-void sceIpuInit(void);
-int sceIpuSync(int mode, int timeout);
+/* Public libmpeg entry points. */
 void sceMpegInit(void);
 int sceMpegCreate(sceMpeg *mp, u_char *work, int size);
 void sceMpegAddBs(sceMpeg *mp, u_char *data, int size);
@@ -500,16 +405,30 @@ int sceMpegDemuxPssRing(sceMpeg *mp, u_char *pss, int size, u_char *base, int bs
 /* Internal libmpeg helpers across object files. */
 extern u_char _defIQM[64];
 extern u_char _defNIQM[64];
-extern RefFunc _rix[8];
-extern RefFunc _ri0[8];
-extern int _isDirty[16];
+void _rix_000(RefArgs *);
+void _rix_001(RefArgs *);
+void _rix_010(RefArgs *);
+void _rix_011(RefArgs *);
+void _rix_100(RefArgs *);
+void _rix_101(RefArgs *);
+void _rix_110(RefArgs *);
+void _rix_111(RefArgs *);
+void _ri0_000(RefArgs *);
+void _ri0_001(RefArgs *);
+void _ri0_010(RefArgs *);
+void _ri0_011(RefArgs *);
+void _ri0_100(RefArgs *);
+void _ri0_101(RefArgs *);
+void _ri0_110(RefArgs *);
+void _ri0_111(RefArgs *);
+extern int _isDirty[10];
 extern u_int _showCount[16];
 
 void _sysbitInit(MpegSysBit *sb, u_char *pss, u_char *base, int bsize);
 u_int _sysbitNext(MpegSysBit *sb, int bits);
 u_char *_sysbitPtr(MpegSysBit *sb, int offset);
 void _pack_header(MpegSysBit *sb, MpegPack *pack);
-void _PES_packet(MpegSys *sys, MpegSysBit *sb, MpegPes *pes);
+int _PES_packet(MpegSys *sys, MpegSysBit *sb, MpegPes *pes);
 
 void _alalcInit(MpegAlloc *arena, u_char *buf, u_int size);
 void _alalcSetDynamic(MpegAlloc *arena);
@@ -537,7 +456,6 @@ void _initRefImages(RefImage *f0, RefImage *f1, RefImage *f2,
                     sceIpuRAW8 *buf0, sceIpuRAW8 *buf1, sceIpuRAW8 *buf2,
                     int width, int height);
 int _RefImageInit(RefImage *img, int width, int height);
-void _setDefaultQM(MpegSys *sys, u_int cmd, u_char *qm);
 void _sequenceExtension(MpegSys *sys);
 void _sequenceDisplayExtension(MpegSys *sys);
 
@@ -553,7 +471,6 @@ int _sliceB(MpegSys *sys);
 void _extrainfo(MpegSys *sys);
 void _pictureHeader(MpegSys *sys);
 void _pictureCodingExtension(MpegSys *sys);
-void _updateTempTackData(MpegSys *sys, int temporal);
 void _groupOfPicturesHeader(MpegSys *sys);
 void _quantMatrixExtension(MpegSys *sys);
 void _pictureDisplayExtension(MpegSys *sys);
@@ -561,7 +478,6 @@ void _motionVectors(MpegSys *sys, Predictors pmv, int *dmv, FieldSelect select,
                     int s, int count, int format, int hCode, int vCode, int dual, int scale);
 void _motionVector(MpegSys *sys, int *pmv, int *dmv, int hCode, int vCode,
                    int dual, int scale, int fullPel);
-void receiveDataFromIPU(void *dst, int size);
 int _pictureData0(MpegSys *sys);
 void _extensionAndUserData(MpegSys *sys);
 int _nextHeader(MpegSys *sys);
@@ -570,10 +486,7 @@ int _decPicture(MpegSys *sys);
 void _outputFrame(MpegSys *sys, int frameCount, int pending);
 void _dispRefImage(MpegSys *sys, RefImage *img, int frame);
 void _dispRefImageField(MpegSys *sys, RefImage *top, RefImage *bot, int frame);
-void dmaRefImage(MpegSys *sys);
-void _doCSC(MpegSys *sys, void *dst, int mbc);
-void _doCSC2(MpegSys *sys, void *dst, int mbc);
-int _ch4dma(int ch, void *arg, void *addr);
+void _cpr8(MpegSys *sys, RefImage *image);
 void _csc_storeRefImage(MpegSys *sys, RefImage *image);
 void _copyRefImage(sceIpuRAW8 *dst, void *src);
 void _copyAddRefImage(sceIpuRAW8 *dst, void *src, sceIpuRAW16 *res);

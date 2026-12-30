@@ -1,11 +1,11 @@
-/* PlayStation 2 controller (libpad) EE client routines. File name is ours. */
+/* PlayStation 2 controller (libpad) EE client routines. */
 #include "libpad.h"
 
-extern PadSlot PadInfo[PAD_PORTS][PAD_SLOTS];
-extern int isWarning;
+static PadSlot PadInfo[PAD_PORTS][PAD_SLOTS];
+static int isWarning = 1;
 
 /* Transfers the pending pad command packet for (port, slot) to IOP via SIF DMA. */
-int _send_to_iop(int port, int slot)
+static int _send_to_iop(int port, int slot)
 {
     sceSifDmaData dma[PAD_DMA_ENTRIES];
     PadOutput *out = PadInfo[port][slot].output;
@@ -37,7 +37,7 @@ int _send_to_iop(int port, int slot)
 }
 
 /* Synchronizes D-cache for the double-buffered pad DMA area and returns the newer frame. */
-PadDma *scePadGetDmaStr(int port, int slot)
+static PadDma *scePadGetDmaStr(int port, int slot)
 {
     PadDma *p = PadInfo[port][slot].input;
     int index;

@@ -19,7 +19,7 @@ enum { FS_EBADF = -9, FS_EAGAIN = -11, FS_ENODEV = -19, FS_EINVAL = -22,
 #define FS_NOWAIT 0x8000
 #define FS_NOCACHE 0x20000000
 #define FS_IOP_FLAGS 0x7fffffff
-enum { FS_FREE = -1, FS_MAX = 32, FS_PATH = 1024, FS_ARG = 1024, FS_VERSION_SIZE = 4 };
+enum { FS_FREE = -1, FS_PATH = 1024, FS_ARG = 1024, FS_VERSION_SIZE = 4 };
 
 enum {
     FS_SEND_SIZE = 49 * CACHE_LINE, FS_REPLY_SIZE = 17 * CACHE_LINE
@@ -224,7 +224,7 @@ typedef struct {
     u_char arg[FS_ARG];
 } _sceFsIntrRcvDevctlData;
 
-/* FsReply is our view of one command buffer. The three control replies share a layout. */
+/* FsReply is our view of one command buffer (guess). The three control replies share a layout. */
 typedef union {
     _sceFsIntrRcvData header;
     _sceFsIntrRcvDirData dir;

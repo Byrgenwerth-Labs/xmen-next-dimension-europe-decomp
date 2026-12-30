@@ -43,6 +43,8 @@ typedef struct {
 #define CD_SEARCH_SERVER 0x80000597
 #define CD_DISKREADY_SERVER 0x8000059a
 #define CD_POFF_CMD 0x80000012
+#define CD_CB_EXIT (-1)
+#define CD_CMD_SEARCH 1
 #define CD_POLL 1
 #define CD_NOT_READY 6
 #define CD_DISKREADY_RETRY 8 /* guess: mode returning -1 when busy/failed */
@@ -59,15 +61,11 @@ typedef struct {
     sceCdlFILE *dest;
 } CdSearch;
 
-void CB_DelayTh(int id, u_short time, void *arg);
 void sceCdDelayThread(u_short time);
 CdlCB sceCdCallback(CdlCB func);
 void _Cdvd_cbLoop(void);
 void _sceCd_cd_read_intr(SifReadEdges *edges);
-void cdvd_exit(void);
 CdlCB sceCdPOffCallback(CdlCB func, void *data);
-void _sceCd_Poff_Intr(void *packet, void *arg);
-int PowerOffCB(void);
 int sceCdSearchFile(sceCdlFILE *file, const char *name);
 
 int sceCdSync(int mode);
@@ -79,5 +77,17 @@ int _sceCd_scmd_prechk(int command);
 void _sceCd_cd_callback(int *cb_num);
 int sceCdStream(u_int lbn, u_int sectors, void *buf, u_int command, sceCdRMode *mode);
 int sceCdStRead(u_int sectors, u_int *buf, u_int mode, u_int *err);
+
+extern int SCE_CD_debug;
+extern int _sceCd_ncmd_semid;
+extern int _sceCd_scmd_semid;
+extern int _sceCd_c_cb_sem;
+extern int _sceCd_ee_read_mode;
+extern int sceCdCbfunc_num;
+extern int sceCdCbfunc_number;
+extern sceSifClientData _sceCd_cd_ncmd;
+extern sceSifClientData _sceCd_cd_scmd;
+extern int _sceCd_scmdsdata[258];
+extern int _sceCd_scmdrdata[264];
 
 #endif

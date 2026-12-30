@@ -46,6 +46,8 @@ int sceDevctl(const char *, int, const void *, u_int, void *, u_int);
 int sceSymlink(const char *, const char *);
 int sceReadlink(const char *, char *, u_int);
 
-extern int _sceFs_q[32];
+/* The descriptor and asynchronous queue capacities agree. Name ours. */
+enum { FS_MAX = 32 };
+extern int _sceFs_q[FS_MAX];
 extern char __ps2_klibinfo__[LIB_INFO_SIZE];
 #endif

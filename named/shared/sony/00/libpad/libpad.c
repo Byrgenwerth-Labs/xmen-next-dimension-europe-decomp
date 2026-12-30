@@ -90,22 +90,22 @@ static int scePadInit2(int mode)
         PadInfo[1][slot].slot = 0;
         PadInfo[1][slot].port = 0;
     }
-    buffer.command = PAD_INIT;
-    buffer.args.init.reserved = 0;
+    buffer.request.command = PAD_INIT;
+    buffer.request.args.init.reserved = 0;
     if (PAD_RPC() < 0)
         return 0;
-    return buffer.args.result;
+    return buffer.request.args.result;
 }
 
 /* Stop PADMAN and clear the initialized flag on success. */
 int scePadEnd(void)
 {
-    buffer.command = PAD_END;
+    buffer.request.command = PAD_END;
     if (PAD_RPC() < 0)
         return 0;
-    if (buffer.args.result == 1)
+    if (buffer.request.args.result == 1)
         isInit = 0;
-    return buffer.args.result;
+    return buffer.request.args.result;
 }
 
 /* Prepare both DMA frames and open a controller slot. */
@@ -113,7 +113,7 @@ int scePadPortOpen(int port, int slot, u_long128 *addr)
 {
     int i;
     PadFrame *frame;
-    PadOutput *out;
+    PadOpenCommand *cmd;
     if ((u_int)addr & (CACHE_LINE - 1)) {
         if (isWarning)
             scePrintf("libpad: buffer addr is not 64 byte align. %08x\n", addr);
@@ -133,20 +133,20 @@ int scePadPortOpen(int port, int slot, u_long128 *addr)
         memset(frame->data, 255, sizeof(frame->data));
         frame->length = 0;
     }
-    buffer.command = PAD_OPEN;
-    buffer.port = port;
-    buffer.slot = slot;
-    buffer.args.open.addr = addr;
+    cmd = &buffer.open;
+    cmd->command = PAD_OPEN;
+    cmd->port = port;
+    cmd->slot = slot;
+    cmd->addr = addr;
     if (PAD_RPC() < 0)
         return 0;
     PadInfo[port][slot].open = 1;
-    out = &dma_iop_data[port][slot];
     PadInfo[port][slot].input = (PadFrame *)addr;
+    PadInfo[port][slot].iop = cmd->iop;
+    PadInfo[port][slot].output = &dma_iop_data[port][slot];
+    PadInfo[port][slot].output->frame = 0;
     PadInfo[port][slot].dmaId = 0;
-    PadInfo[port][slot].iop = buffer.args.open.iop;
-    PadInfo[port][slot].output = out;
-    out->frame = 0;
-    return buffer.args.result;
+    return cmd->result;
 }
 
 /* Close an open controller slot. */
@@ -154,14 +154,14 @@ int scePadPortClose(int port, int slot)
 {
     if (!PadInfo[port][slot].open)
         return 0;
-    buffer.command = PAD_CLOSE;
-    buffer.port = port;
-    buffer.slot = slot;
-    buffer.args.close.wait = 1;
+    buffer.request.command = PAD_CLOSE;
+    buffer.request.port = port;
+    buffer.request.slot = slot;
+    buffer.request.args.close.wait = 1;
     if (PAD_RPC() < 0)
         return 0;
     PadInfo[port][slot].open = 0;
-    return buffer.args.result;
+    return buffer.request.args.result;
 }
 
 /* Synchronize both DMA buffers and select the more recent frame. */
@@ -327,16 +327,16 @@ int scePadInfoMode(int port, int slot, int term, int offs)
 /* Select and optionally lock a main mode. */
 int scePadSetMainMode(int port, int slot, int offs, int lock)
 {
-    buffer.command = PAD_SET_MODE;
-    buffer.port = port;
-    buffer.slot = slot;
-    buffer.args.mode.offset = offs;
-    buffer.args.mode.lock = lock;
+    buffer.request.command = PAD_SET_MODE;
+    buffer.request.port = port;
+    buffer.request.slot = slot;
+    buffer.request.args.mode.offset = offs;
+    buffer.request.args.mode.lock = lock;
     if (PAD_RPC() < 0)
         return 0;
-    if (buffer.args.mode.result == 1)
+    if (buffer.request.args.mode.result == 1)
         scePadSetReqState(port, slot, PAD_RSTAT_BUSY);
-    return buffer.args.mode.result;
+    return buffer.request.args.mode.result;
 }
 
 /* Send actuator values directly using the output DMA buffer. */
@@ -360,7 +360,7 @@ int scePadSetActDirect(int port, int slot, const u_char *data)
 int scePadSetActAlign(int port, int slot, const u_char *data)
 {
     int i;
-    PadCommand *cmd = &buffer;
+    PadRequest *cmd = &buffer.request;
     cmd->command = PAD_ALIGN;
     cmd->port = port;
     cmd->slot = slot;
@@ -391,15 +391,15 @@ static int scePadGetButtonMask(int port, int slot)
 /* Choose which buttons return pressure readings. */
 static int scePadSetButtonInfo(int port, int slot, int mask)
 {
-    buffer.command = PAD_SET_BUTTON;
-    buffer.port = port;
-    buffer.slot = slot;
-    buffer.args.button.mask = mask;
+    buffer.request.command = PAD_SET_BUTTON;
+    buffer.request.port = port;
+    buffer.request.slot = slot;
+    buffer.request.args.button.mask = mask;
     if (PAD_RPC() < 0)
         return 0;
-    if (buffer.args.button.result == 1)
+    if (buffer.request.args.button.result == 1)
         scePadSetReqState(port, slot, PAD_RSTAT_BUSY);
-    return buffer.args.button.result;
+    return buffer.request.args.button.result;
 }
 
 /* Test for full pressure support. */
@@ -429,51 +429,51 @@ int scePadExitPressMode(int port, int slot)
 /* Send per-button reference values. */
 static int scePadSetVrefParam(int port, int slot, const u_char *data)
 {
-    buffer.command = PAD_VREF;
-    buffer.port = port;
-    buffer.slot = slot;
-    memcpy(buffer.args.vref.data, data, PAD_BUTTONS);
+    buffer.request.command = PAD_VREF;
+    buffer.request.port = port;
+    buffer.request.slot = slot;
+    memcpy(buffer.request.args.vref.data, data, PAD_BUTTONS);
     if (PAD_RPC() < 0)
         return 0;
-    if (buffer.args.vref.result == 1)
+    if (buffer.request.args.vref.result == 1)
         scePadSetReqState(port, slot, PAD_RSTAT_BUSY);
-    return buffer.args.vref.result;
+    return buffer.request.args.vref.result;
 }
 
 /* Get the port count. */
 static int scePadGetPortMax(void)
 {
-    buffer.command = PAD_MAX_PORT;
+    buffer.request.command = PAD_MAX_PORT;
     if (PAD_RPC() < 0)
         return 0;
-    return buffer.args.result;
+    return buffer.request.args.result;
 }
 
 /* Get the slot count on one port. */
 int scePadGetSlotMax(int port)
 {
-    buffer.command = PAD_MAX_SLOT;
-    buffer.port = port;
+    buffer.request.command = PAD_MAX_SLOT;
+    buffer.request.port = port;
     if (PAD_RPC() < 0)
         return 0;
-    return buffer.args.result;
+    return buffer.request.args.result;
 }
 
 /* Get the PADMAN module version. */
 static int scePadGetModVersion(void)
 {
-    buffer.command = PAD_VERSION;
+    buffer.request.command = PAD_VERSION;
     if (PAD_RPC() < 0)
         return 0;
-    return buffer.args.result;
+    return buffer.request.args.result;
 }
 
 /* Set the IOP warning level. */
 int scePadSetWarningLevel(int level)
 {
-    buffer.command = PAD_WARNING;
-    buffer.port = level;
+    buffer.request.command = PAD_WARNING;
+    buffer.request.port = level;
     if (PAD_RPC() < 0)
         return 0;
-    return buffer.slot;
+    return buffer.request.slot;
 }

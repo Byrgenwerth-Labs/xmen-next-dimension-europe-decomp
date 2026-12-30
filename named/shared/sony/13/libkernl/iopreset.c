@@ -1,5 +1,5 @@
 /*
- * File name is ours: src/libkernl/iopreset.c
+ * iopreset.c (original name from .mdebug)
  * PlayStation 2 libkernl IOP reset and reboot synchronization routines.
  */
 
@@ -17,9 +17,8 @@ enum {
 #define SIF_REG_RPC_ADDR 0x80000002U
 #define SIF_CMD_RESET 0x80000003U
 
-extern sceSifCmdResetData rdata DMA_ALIGN;
+static sceSifCmdResetData rdata DMA_ALIGN;
 
-/* Without a name in this program (gcc2_compiled. at 0x227860); this one isn't the program's. */
 extern void sceResetttyinit(void);
 
 /* Send a SIF reset packet to reboot the IOP with the given argument string and flags. */

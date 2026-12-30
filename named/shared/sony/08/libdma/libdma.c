@@ -9,7 +9,7 @@ enum { DMA_NORMAL, DMA_CHAIN, DMA_INTERLEAVE };
 #define READ_MADR(d) ({ void *current; \
     __asm__ volatile("lw %0,%1" : "=r"(current) : "m"((d)->madr)); current; })
 
-enum { DMA_POLL = 1, DMA_TIMEOUT = 0x1000000 };
+enum { DMA_POLL = 1, DMA_TIMEOUT = 0x1000000, STALL_QUERY = ~0U };
 
 /* Set the diagnostic mode and return the former setting. */
 int sceDmaDebug(int mode)
@@ -23,8 +23,9 @@ int sceDmaDebug(int mode)
 u_int sceDmaPutStallAddr(u_int addr)
 {
     u_int old = *(u_int *)D_STADR;
-    if (addr != ~0U)
-        *(u_int *)D_STADR = addr;
+    if (addr == STALL_QUERY)
+        return old;
+    *(u_int *)D_STADR = addr;
     return old;
 }
 
@@ -123,14 +124,16 @@ void sceDmaSendM(void)
     printf("DSendM: not installed yet. sorry\n");
 }
 
-/* Poll STR or wait for the transfer to finish. */
+/* Poll STR once, or use EE channel reads to wait for completion. */
 int sceDmaSync(sceDmaChan *d, int mode, int timeoutCount)
 {
+    int busy;
     if (mode == DMA_POLL)
         return d->chcr.STR;
+    busy = CHCR_BUSY(d);
     if (!timeoutCount)
         timeoutCount = DMA_TIMEOUT;
-    if (*(u_int *)&d->chcr & DMA_STR) {
+    if (busy) {
         do {
             if (--timeoutCount < 0)
                 timeout(d);

@@ -1,38 +1,48 @@
-/* CD/DVD EE client library routines. File name is ours. */
+/* CD/DVD EE client library routines. */
 #include "libcdvd.h"
 
-extern int SCE_CD_debug;
-extern int cb_thid;
-extern int ncmd_sema_keep_cmd;
-extern int cb_semid;
-extern int Init_seq;
-extern int _sceCd_ncmd_semid;
-extern int _sceCd_scmd_semid;
-extern int _sceCd_c_cb_sem;
-extern int _icmd_bind;
-extern int _sf_bind;
-extern int _scmd_dr_bind;
-extern int sceCdCbfunc_num;
-extern int sceCdCbfunc_number;
+/* PsIIlibcdvd 2420. Initial values and linkage from .data and .mdebug. */
+int SCE_CD_debug = 0;
+static int cb_thid = 0;
+static int scmd_sema_keep_cmd = 0;
+static int ncmd_sema_keep_cmd = 0;
+static int cb_semid = -1;
+static int Init_seq = 0;
+int _sceCd_ncmd_semid = -1;
+int _sceCd_scmd_semid = -1;
+int _sceCd_c_cb_sem = 0;
+int _sceCd_ee_read_mode = 0;
+/* Remaining bind flags belong to the other eecdvd entry points. */
+static int _ncmd_bind = -1;
+static int _icmd_bind = -1;
+static int _sf_bind = -1;
+static int _scmd_dr_bind = -1;
+static int _scmd_bind = -1;
+static int _it_bind = -1;
+int sceCdCbfunc_num = 0;
+int sceCdCbfunc_number = 0;
 
-extern CdlCB sceCdCbfunc;
-extern CdlCB sceCdPoffCbfunc;
-extern void *sceCdPoffCbdata;
-extern int sceCdPoffCbfunc_num;
-extern int my_thid;
-extern struct ThreadParam my_th_info;
-extern CdSearch _sf_data;
-extern int sfrdata[16];
-extern sceSifClientData cdrdsf;
-extern sceSifClientData _sceCd_cd_ncmd;
-extern sceSifClientData _sceCd_cd_scmd;
-extern sceSifClientData cddr;
-extern int _dr_mode;
-extern int _sceCd_scmdsdata[16];
-extern int _sceCd_scmdrdata[16];
+sceSifClientData _sceCd_cd_ncmd = { { 0 } };
+int _sceCd_scmdrdata[264] DMA_ALIGN = { 0 };
+int _sceCd_scmdsdata[258] DMA_ALIGN = { 0 };
+sceSifClientData _sceCd_cd_scmd = { { 0 } };
 
-/* Alarm callback for sceCdDelayThread: signals the waiting semaphore. */
-void CB_DelayTh(int id, u_short time, void *arg)
+static CdlCB sceCdCbfunc;
+static CdlCB sceCdPoffCbfunc;
+static void *sceCdPoffCbdata;
+static int sceCdPoffCbfunc_num;
+static int my_thid;
+static struct ThreadParam my_th_info;
+static CdSearch _sf_data DMA_ALIGN;
+static int sfrdata[16] DMA_ALIGN;
+static sceSifClientData cdrdsf DMA_ALIGN;
+static sceSifClientData cddr;
+static int _dr_mode DMA_ALIGN;
+
+static int PowerOffCB(void);
+
+/* Signal the delay semaphore and use the original sync and ei interrupt exit. */
+static void CB_DelayTh(int id, u_short time, void *arg)
 {
     iSignalSema((int)arg);
     ExitHandler();
@@ -71,9 +81,9 @@ CdlCB sceCdCallback(CdlCB func)
 /* Callback thread loop: waits for CD completion events and invokes the user callback. */
 void _Cdvd_cbLoop(void)
 {
-    while (1) {
+    for (;;) {
         WaitSema(cb_semid);
-        if (sceCdCbfunc_num == -1) {
+        if (sceCdCbfunc_num == CD_CB_EXIT) {
             _sceCd_c_cb_sem = 0;
             sceCdCbfunc_num = 0;
             cb_thid = 0;
@@ -114,10 +124,10 @@ void _sceCd_cd_read_intr(SifReadEdges *edges)
 }
 
 /* Tears down libcdvd callback thread, semaphores, and power-off command handler. */
-void cdvd_exit(void)
+static void cdvd_exit(void)
 {
     if (cb_thid != 0) {
-        sceCdCbfunc_num = -1;
+        sceCdCbfunc_num = CD_CB_EXIT;
         SignalSema(cb_semid);
     }
     DeleteSema(_sceCd_ncmd_semid);
@@ -145,7 +155,7 @@ CdlCB sceCdPOffCallback(CdlCB func, void *data)
 }
 
 /* SIF command interrupt handler that dispatches the registered power-off callback. */
-void _sceCd_Poff_Intr(void *packet, void *arg)
+static void _sceCd_Poff_Intr(void *packet, void *arg)
 {
     if (sceCdPoffCbfunc != NULL && Init_seq == 0) {
         sceCdPoffCbfunc(sceCdPoffCbdata);
@@ -153,7 +163,7 @@ void _sceCd_Poff_Intr(void *packet, void *arg)
 }
 
 /* Registers the SIF command handler for power-off notifications; returns 1 (guess: status). */
-int PowerOffCB(void)
+static int PowerOffCB(void)
 {
     Init_seq = 1;
     DIntr();
@@ -176,7 +186,7 @@ int sceCdSearchFile(sceCdlFILE *file, const char *name)
     if (_sceCd_ncmd_semid != result) {
         return 0;
     }
-    ncmd_sema_keep_cmd = 1;
+    ncmd_sema_keep_cmd = CD_CMD_SEARCH;
     ReferThreadStatus(my_thid, &my_th_info);
     if (sceCdSync(CD_POLL)) {
         SignalSema(_sceCd_ncmd_semid);
@@ -185,7 +195,7 @@ int sceCdSearchFile(sceCdlFILE *file, const char *name)
     sceSifInitRpc(0);
     if (_sf_bind < 0) {
         int wait;
-        while (1) {
+        for (;;) {
             if (sceSifBindRpc(&cdrdsf, CD_SEARCH_SERVER, 0) < 0) {
                 if (SCE_CD_debug > 0) {
                     scePrintf("Libcdvd bind err CdSearchFile\n");
@@ -293,7 +303,7 @@ int sceCdDiskReady(int mode)
     sceSifInitRpc(0);
     if (_scmd_dr_bind < 0) {
         int wait;
-        while (1) {
+        for (;;) {
             if (sceSifBindRpc(&cddr, CD_DISKREADY_SERVER, 0) < 0) {
                 if (SCE_CD_debug > 0) {
                     scePrintf("Libcdvd bind err CdDiskReady\n");
@@ -349,4 +359,54 @@ int sceCdMmode(int media)
     result = *reply;
     SignalSema(_sceCd_scmd_semid);
     return result;
+}
+
+/* The streaming functions were built separately from the same source. */
+static int stm_status = 0;
+static sceCdRMode dum_mode;
+
+/* Reads sectors from the CD/DVD stream buffer in blocking (mode != 0) or non-blocking mode. */
+int sceCdStRead(u_int sectors, u_int *buf, u_int mode, u_int *err)
+{
+    u_int total, count, status, lastError;
+    int reply;
+
+    if (SCE_CD_debug > 0) {
+        scePrintf("sceCdStRead call read size= %d mode= %d\n", sectors, mode);
+    }
+    lastError = 0;
+    if (!stm_status) {
+        return 0;
+    }
+    total = 0;
+    sceSifWriteBackDCache(buf, sectors * CD_SECTOR_SIZE);
+    if (mode) {
+        do {
+            reply = sceCdStream(0, sectors - total,
+                                (u_char *)buf + total * CD_SECTOR_SIZE,
+                                CD_STREAM_READ, &dum_mode);
+            count = reply & 0xffff;
+            status = (u_int)reply >> 16;
+            total += count;
+            if (status) {
+                lastError = status;
+                if (SCE_CD_debug > 0) {
+                    scePrintf("sceCdStRead BLK Read cur_size= %d read_size= %d req_size= %d err 0x%x\n",
+                              total, count, sectors, status);
+                }
+            } else if (!count) {
+                sceCdDelayThread(CD_ST_WAIT);
+            }
+        } while (total != sectors && (!status || count));
+        if (SCE_CD_debug > 0) {
+            scePrintf("sceCdStRead BLK Read Ended\n");
+        }
+        *err = lastError;
+    } else {
+        reply = sceCdStream(0, sectors, buf, CD_STREAM_READ, &dum_mode);
+        total = reply & 0xffff;
+        status = (u_int)reply >> 16;
+        *err = status;
+    }
+    return total;
 }

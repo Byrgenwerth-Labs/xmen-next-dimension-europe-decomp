@@ -1,4 +1,5 @@
 #include "rpcpriv.h"
+#include "eeintr.h"
 
 enum { DMA_RETRY_DELAY = 0x100000 };
 
@@ -25,7 +26,6 @@ void sceSifInitRpc(u_int mode)
     sceSifInitCmd();
     DI();
     table = &_data_table;
-    table->pid = 1;
     table->packet = UNCACHED(_packet_buffer);
     table->count = RPC_COUNT;
     table->index = 0;
@@ -35,19 +35,20 @@ void sceSifInitRpc(u_int mode)
     table->free2 = UNCACHED(_free_buffer2);
     table->freeCount2 = RPC_COUNT;
     table->freeIndex = 0;
+    table->pid = 1;
     sceSifAddCmdHandler(RPC_END, _request_end, table);
     sceSifAddCmdHandler(RPC_BIND, _request_bind, table);
     sceSifAddCmdHandler(RPC_CALL, _request_call, table);
     sceSifAddCmdHandler(RPC_RDATA, _request_rdata, table);
     EI();
-    if (!sceSifGetReg(RPC_INIT)) {
-        init = &_packet_buffer[1].header;
-        init->opt = 1;
-        sceSifSendCmd(RPC_INIT, init, sizeof(*init), NULL, NULL, 0);
-        while (!sceSifGetSreg(0))
-            ;
-        sceSifSetReg(RPC_INIT, 1);
-    }
+    if (sceSifGetReg(RPC_INIT))
+        return;
+    init = &_packet_buffer[1].header;
+    init->opt = 1;
+    sceSifSendCmd(RPC_INIT, init, sizeof(*init), NULL, NULL, 0);
+    while (!sceSifGetSreg(0))
+        ;
+    sceSifSetReg(RPC_INIT, 1);
 }
 
 /* Claim an idle slot and assign its sequence number with interrupts masked. */
@@ -60,12 +61,14 @@ static RpcPacket *_sceRpcGetPacket(RpcTable *table)
     packet = table->packet;
     for (i = 0; i < table->count; i++, packet++) {
         if (!(packet->rid & RPC_BUSY)) {
-            packet->rid = (i << 16) | RPC_BUSY | RPC_INDEXED;
-            pid = ++table->pid;
-            if (pid == 1)
-                table->pid++;
-            packet->pid = pid;
+            packet->rid = (i << RPC_INDEX_SHIFT) | RPC_BUSY | RPC_INDEXED;
+            /* When issuing ID 1, advance the counter one extra step. */
+            if (++table->pid == 1)
+                pid = table->pid++;
+            else
+                pid = table->pid;
             packet->paddr = packet;
+            packet->pid = pid;
             EI();
             return packet;
         }
