@@ -1,16 +1,5 @@
 [
   {
-    "folder": "minilzo",
-    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
-    "cc1": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/cc1.exe",
-    "as": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/ps2eeas.exe",
-    "cflags": "-O2 -g -G0 -fno-exceptions -D__cplusplus -D__GNUC__=2 -D__GNUC_MINOR__=95 -DLZO_REPRODUCE_BUILD",
-    "include": [
-      "named/minilzo/include"
-    ],
-    "language": "c++"
-  },
-  {
     "files": [
       "named/newlib/libc/locale/locale.c",
       "named/newlib/libc/reent/signalr.c",
@@ -98,5 +87,426 @@
       "named/newlib/include",
       "named/newlib/libm/common"
     ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/0/libc/errno/errno.c",
+      "named/shared/newlib/0/libc/stdlib/rand.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/cc1.exe",
+    "as": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/ps2eeas.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES -DMB_CAPABLE",
+    "include": [
+      "named/shared/newlib/0/include",
+      "named/shared/newlib/0/libm/common",
+      "named/shared/newlib/0/gcc/cp",
+      "named/shared/newlib/0/libgcc"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/0/libgcc/_divdi3.c",
+      "named/shared/newlib/0/libgcc/_fixdfdi.c",
+      "named/shared/newlib/0/libgcc/_fixunsdfdi.c",
+      "named/shared/newlib/0/libgcc/_floatdidf.c",
+      "named/shared/newlib/0/libgcc/_floatdisf.c",
+      "named/shared/newlib/0/libgcc/_muldi3.c",
+      "named/shared/newlib/0/libgcc/frame.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L",
+    "include": [
+      "named/shared/newlib/0/include",
+      "named/shared/newlib/0/libm/common",
+      "named/shared/newlib/0/gcc/cp",
+      "named/shared/newlib/0/libgcc"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/0/libgcc/_eh.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fexceptions",
+    "include": [
+      "named/shared/newlib/0/include",
+      "named/shared/newlib/0/libm/common",
+      "named/shared/newlib/0/gcc/cp",
+      "named/shared/newlib/0/libgcc"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/0/libgcc/dp-bit.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -DUS_SOFTWARE_GOFAST -DFLOAT_BIT_ORDER_MISMATCH -DFINE_GRAINED_LIBRARIES -DL_pack_df -DL_unpack_df",
+    "include": [
+      "named/shared/newlib/0/include",
+      "named/shared/newlib/0/libm/common",
+      "named/shared/newlib/0/gcc/cp",
+      "named/shared/newlib/0/libgcc"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/0/libgcc/dp-ops.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -DUS_SOFTWARE_GOFAST -DFLOAT_BIT_ORDER_MISMATCH",
+    "include": [
+      "named/shared/newlib/0/include",
+      "named/shared/newlib/0/libm/common",
+      "named/shared/newlib/0/gcc/cp",
+      "named/shared/newlib/0/libgcc"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/0/libgcc/fp-bit.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -DUS_SOFTWARE_GOFAST -DFLOAT_BIT_ORDER_MISMATCH -DFLOAT",
+    "include": [
+      "named/shared/newlib/0/include",
+      "named/shared/newlib/0/libm/common",
+      "named/shared/newlib/0/gcc/cp",
+      "named/shared/newlib/0/libgcc"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/0/libgcc/libgcc2.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -DL__main",
+    "include": [
+      "named/shared/newlib/0/include",
+      "named/shared/newlib/0/libm/common",
+      "named/shared/newlib/0/gcc/cp",
+      "named/shared/newlib/0/libgcc"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/0/libm/common/s_copysign.c",
+      "named/shared/newlib/0/libm/common/s_matherr.c",
+      "named/shared/newlib/0/libm/common/s_scalbn.c",
+      "named/shared/newlib/0/libm/common/sf_copysign.c",
+      "named/shared/newlib/0/libm/common/sf_finite.c",
+      "named/shared/newlib/0/libm/common/sf_scalbn.c",
+      "named/shared/newlib/0/libm/math/ef_rem_pio2.c",
+      "named/shared/newlib/0/libm/math/k_rem_pio2.c",
+      "named/shared/newlib/0/libm/math/k_sin.c",
+      "named/shared/newlib/0/libm/math/kf_cos.c",
+      "named/shared/newlib/0/libm/math/kf_rem_pio2.c",
+      "named/shared/newlib/0/libm/math/kf_sin.c",
+      "named/shared/newlib/0/libm/math/s_cos.c",
+      "named/shared/newlib/0/libm/math/s_fabs.c",
+      "named/shared/newlib/0/libm/math/s_isnan.c",
+      "named/shared/newlib/0/libm/math/s_sin.c",
+      "named/shared/newlib/0/libm/math/sf_cos.c",
+      "named/shared/newlib/0/libm/math/sf_fabs.c",
+      "named/shared/newlib/0/libm/math/sf_floor.c",
+      "named/shared/newlib/0/libm/math/sf_isnan.c",
+      "named/shared/newlib/0/libm/math/sf_sin.c",
+      "named/shared/newlib/0/libm/math/sf_tan.c",
+      "named/shared/newlib/0/libm/math/wf_acos.c",
+      "named/shared/newlib/0/libm/math/wf_asin.c",
+      "named/shared/newlib/0/libm/math/wf_atan2.c",
+      "named/shared/newlib/0/libm/math/wf_log.c",
+      "named/shared/newlib/0/libm/math/wf_sqrt.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111b/lib/gcc-lib/ee/2.9-ee-991111/cc1.exe",
+    "as": "ee-gcc2.9-991111b/ee/bin/as.exe",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES -DMB_CAPABLE",
+    "include": [
+      "named/shared/newlib/0/include",
+      "named/shared/newlib/0/libm/common",
+      "named/shared/newlib/0/gcc/cp",
+      "named/shared/newlib/0/libgcc"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/2/libc/locale/locale.c",
+      "named/shared/newlib/2/libc/reent/closer.c",
+      "named/shared/newlib/2/libc/reent/fstatr.c",
+      "named/shared/newlib/2/libc/reent/lseekr.c",
+      "named/shared/newlib/2/libc/reent/readr.c",
+      "named/shared/newlib/2/libc/reent/sbrkr.c",
+      "named/shared/newlib/2/libc/reent/writer.c",
+      "named/shared/newlib/2/libc/stdio/findfp.c",
+      "named/shared/newlib/2/libc/stdio/fwalk.c",
+      "named/shared/newlib/2/libc/stdio/stdio.c",
+      "named/shared/newlib/2/libc/stdlib/atof.c",
+      "named/shared/newlib/2/libc/stdlib/mbtowc_r.c",
+      "named/shared/newlib/2/libc/stdlib/mlock.c",
+      "named/shared/newlib/2/libc/stdlib/mprec.c",
+      "named/shared/newlib/2/libc/string/strstr.c",
+      "named/shared/newlib/2/libm/math/s_isinf.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=95 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES",
+    "include": [
+      "named/shared/newlib/2/include",
+      "named/shared/newlib/2/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/newlib/1/libc/stdlib/assert.c",
+      "named/shared/newlib/1/libc/stdlib/atoi.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.96/lib/gcc-lib/ee/2.96-ee-001003-1/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0 -D__MIPSEL__ -D__mips64 -D__mips_eabi -D__mips_single_float -D__GNUC__=2 -D__GNUC_MINOR__=96 -D__SIZE_TYPE__=unsigned -D__PTRDIFF_TYPE__=int -D__LONG_MAX__=9223372036854775807L -fno-builtin -DMISSING_SYSCALL_NAMES",
+    "include": [
+      "named/shared/newlib/1/include",
+      "named/shared/newlib/1/libm/common"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/00/libkernl/filestub.c",
+      "named/shared/sony/00/libkernl/sifrpc.c",
+      "named/shared/sony/00/libpad/libpad.c",
+      "named/shared/sony/00/libpkt/libgifpk.c",
+      "named/shared/sony/00/libpkt/libvifpk.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/00/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/01/libkernl/klib.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/01/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/02/libcdvd/stream/eecdvd.c",
+      "named/shared/sony/02/libgraph/sync/graphdev.c",
+      "named/shared/sony/02/libkernl/initsys.c",
+      "named/shared/sony/02/libkernl/intr.c",
+      "named/shared/sony/02/libkernl/klib.c",
+      "named/shared/sony/02/libkernl/sifcmd.c",
+      "named/shared/sony/02/libkernl/thread.c",
+      "named/shared/sony/02/libpkt/libgifpk.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111-01-dtls13010/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/02/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/03/libdev/devvu0.c",
+      "named/shared/sony/03/libdev/devvu1.c",
+      "named/shared/sony/03/libkernl/eeloadfile.c",
+      "named/shared/sony/03/libkernl/iopheap.c",
+      "named/shared/sony/03/libmpeg/pack.c",
+      "named/shared/sony/03/libpkt/libgifpk.c",
+      "named/shared/sony/03/libpkt/libvifpk.c",
+      "named/shared/sony/03/libpkt/libvifpk_cnt.c",
+      "named/shared/sony/03/libpkt/libvifpk_direct.c",
+      "named/shared/sony/03/libpkt/libvifpk_init.c",
+      "named/shared/sony/03/libpkt/libvifpk_ref.c",
+      "named/shared/sony/03/libpkt/libvifpk_term.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/03/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/04/libdev/devvif0.c",
+      "named/shared/sony/04/libdev/devvif1.c",
+      "named/shared/sony/04/libdma/libdma.c",
+      "named/shared/sony/04/libgraph/graphdev.c",
+      "named/shared/sony/04/libgraph/reset/graphdev.c",
+      "named/shared/sony/04/libkernl/kprintf.c",
+      "named/shared/sony/04/libpkt/libgifpk.c",
+      "named/shared/sony/04/libpkt/libvifpk.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111-01-dtls13010/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/04/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/05/libkernl/alarm.c",
+      "named/shared/sony/05/libkernl/cache.c",
+      "named/shared/sony/05/libkernl/deci2.c",
+      "named/shared/sony/05/libkernl/glue.c",
+      "named/shared/sony/05/libkernl/libosd.c",
+      "named/shared/sony/05/libkernl/tlbfunc.c",
+      "named/shared/sony/05/libmpeg/bit.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111-01-dtls13010/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/05/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/06/libgraph/graphdev.c",
+      "named/shared/sony/06/libgraph/zbuf/graphdev.c",
+      "named/shared/sony/06/libkernl/tlbtrap.c",
+      "named/shared/sony/06/libpkt/libvifpk.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/06/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/07/libvu0/libvu0.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/07/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/08/libc/strcat.c",
+      "named/shared/sony/08/libc/strcmp.c",
+      "named/shared/sony/08/libc/strcpy.c",
+      "named/shared/sony/08/libc/strlen.c",
+      "named/shared/sony/08/libc/strncmp.c",
+      "named/shared/sony/08/libc/strncpy.c",
+      "named/shared/sony/08/libdev/devvu0.c",
+      "named/shared/sony/08/libdev/devvu1.c",
+      "named/shared/sony/08/libdma/libdma.c",
+      "named/shared/sony/08/libkernl/sifrpc.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111-01-dtls13010/lib/gcc-lib/ee/2.9-ee-991111-01/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/08/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/09/libc/memchr.c",
+      "named/shared/sony/09/libc/strchr.c",
+      "named/shared/sony/09/libmpeg/defhandler.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/09/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/10/libgraph/graphdev.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-990721/lib/gcc-lib/ee/2.9-ee-990721/cc1",
+    "as": "ee-gcc2.9-991111-01-dtls13010/ee/bin/as",
+    "cflags": "-O2 -G8",
+    "include": [
+      "named/shared/sony/10/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/12/crt0/crt0.c",
+      "named/shared/sony/12/libcdvd/cdvd.c",
+      "named/shared/sony/12/libmc/libmc.c",
+      "named/shared/sony/12/libmpeg/mpeg.c",
+      "named/shared/sony/12/libpad/libpad.c",
+      "named/shared/sony/12/libsdr/sdr_main.c",
+      "named/shared/sony/12/libvu0/vu0.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/12/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/sony/13/libkernl/execps2.c",
+      "named/shared/sony/13/libkernl/filestub.c",
+      "named/shared/sony/13/libkernl/initsys.c",
+      "named/shared/sony/13/libkernl/iopreset.c",
+      "named/shared/sony/13/libkernl/tlbfunc.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.9-991111/lib/gcc-lib/ee/2.9-ee-991111/cc1",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O2 -G0",
+    "include": [
+      "named/shared/sony/13/include"
+    ]
+  },
+  {
+    "folder": "minilzo",
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/cc1.exe",
+    "as": "ee-gcc2.95.3-114/lib/gcc-lib/ee/2.95.3/ps2eeas.exe",
+    "cflags": "-O2 -g -G0 -fno-exceptions -D__cplusplus -D__GNUC__=2 -D__GNUC_MINOR__=95 -DLZO_REPRODUCE_BUILD",
+    "include": [
+      "named/minilzo/include"
+    ],
+    "language": "c++"
   }
 ]

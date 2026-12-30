@@ -105,7 +105,7 @@ In a few places the original only shows that something stood there, not what: a 
 
 <!-- status:figures -->2,281 of 2,325 functions matched (98.11%), 1,093,108 of 1,099,288 bytes (99.44%).
 
-<!-- whole:figures -->With the libraries that the program contains: 2,368 of 3,458 functions (68.48%), 1,131,960 of 1,313,156 bytes (86.20%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/xmen-next-dimension-usa-decomp) shows these.
+<!-- whole:figures -->With the libraries that the program contains: 3,068 of 3,458 functions (88.72%), 1,226,860 of 1,313,112 bytes (93.43%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/xmen-next-dimension-usa-decomp) shows these.
 
 <!-- linked:figures -->Linked: 137 of 184 files, 654,384 of 1,099,288 bytes (59.53%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -117,12 +117,12 @@ The map and the first line of figures count the code of `src/`: 1,099,288 of the
 
 | What | Functions | Bytes | |
 |---|---|---|---|
-| Libraries that come with the tools: Sony's, the C library, GCC's | 1042 | 165,804 | part of every PS2 game |
+| Libraries that come with the tools: Sony's, the C library, GCC's | 265 | 42,600 | part of every PS2 game |
 | Without a name: the space between functions, and small pieces of the libraries |  | 7,004 |  |
 
 The programs for the vector units, 14,944 bytes, are here: 2 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLUS_000.00 vu` compares them with the original, and all are identical. The figures don't count them.
 
-More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: minilzo 1.04, the C library (newlib 1.8.2) and GCC's own functions, not all of them. Of its 91 functions 87 match (38,852 bytes), with everything they refer to; 4 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. newlib and GCC's library are other people's work under their own licences: `named/newlib/COPYING.NEWLIB`, `named/newlib/COPYING.GCC` and the heads of the files. minilzo is other people's work under the GPL; its notice stands in its files.
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: minilzo 1.04, the C library (newlib 1.8.2) and GCC's own functions, not all of them; and those parts of Sony's libraries, of the C library (newlib) and of GCC's own functions that are solved in one of these projects and have exactly the same instructions here (`named/shared/`). Of its 868 functions 787 match (133,752 bytes), with everything they refer to; 81 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. newlib and GCC's library are other people's work under their own licences: `named/newlib/COPYING.NEWLIB`, `named/newlib/COPYING.GCC` and the heads of the files. minilzo is other people's work under the GPL; its notice stands in its files. newlib and GCC's library are other people's work under their own licences: `named/shared/newlib/COPYING.NEWLIB`, `named/shared/newlib/COPYING.GCC` and the heads of the files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
@@ -135,7 +135,7 @@ More of the program's code is in [`named/`](named), compared by the functions' n
 `src/` is the original's `C:/Projects/`: `XMen3/SOURCE/Gamecode/arcade.cpp`, `PS2/Renderer/Character/ps2render.cpp`. `XMen3` is the game's own folder; `PS2`, `Paradox` and `Tools` have what draws, plays and loads. The files keep the spelling of the debug info. An inline function of a header stands in that header; its class stands in `include/types.h`.
 Ten more files hold only variables.
 
-**In `named/`:** minilzo and part of the C library. The rest of it and Sony's libraries have no debug info and are left out.
+**In `named/`:** minilzo and part of the C library. The rest of it and Sony's libraries have no debug info; a part of them is in `named/`.
 
 </details>
 <details>

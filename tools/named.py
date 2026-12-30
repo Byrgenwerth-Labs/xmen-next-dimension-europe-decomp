@@ -35,7 +35,9 @@ def compile_all(units):
             info.size = len(text)
             tar.addfile(info, io.BytesIO(text))
     for unit in units:
-        p = next(p for p in parts if (unit in p['files'] if 'files' in p else unit.startswith('named/' + p['folder'])))
+        p = next((p for p in parts if (unit in p['files'] if 'files' in p else unit.startswith('named/' + p['folder']))), None)
+        if not p:                                                     # another file includes it
+            continue
         plus = not unit.endswith('.c') or p.get('language') == 'c++'
         defines = [x for x in p['cflags'].split() if x[:2] in ('-D', '-U')]
         flags = [x for x in p['cflags'].split() if x[:2] not in ('-D', '-U')]
@@ -147,6 +149,13 @@ class Comparison:
                 wrong.append(at)
         return wrong
 
+    def fits(self, name, address, size):
+        """Does it match there? Only a try: what differences() notes about places without a name is forgotten again"""
+        noted = dict(self.places)
+        wrong = self.differences(name, address, size)
+        self.places = noted
+        return wrong == []
+
     def right(self, name, address, size, wrong):
         """Per cent of the instructions that are right. With another length: those that both have in the same order, without
         looking at addresses and constants"""
@@ -176,11 +185,11 @@ def main():
     done = matched = 0
     for r in rows:
         where = [u for u, c in comparisons.items() if r['name'] in c.functions and (not r['file'] or u == r['file'] or '--write' in sys.argv)]
-        if len(where) > 1:                                            # a name in two files: the one whose other functions are nearest
+        if len(where) > 1:                                            # a name in two files: the one that matches, then the one whose other functions are nearest
             start = int(r['address'], 16)
             end = start + int(r['size'])
-            where.sort(key=lambda u: min((min(abs(home[n][0] - end), abs(home[n][0] + sizes[home[n][0]] - start))
-                                          for n in comparisons[u].functions if len(home[n]) == 1), default=1 << 32))
+            where.sort(key=lambda u: (not comparisons[u].fits(r['name'], start, end - start), min((min(abs(home[n][0] - end), abs(home[n][0] + sizes[home[n][0]] - start))
+                                          for n in comparisons[u].functions if len(home[n]) == 1), default=1 << 32)))
         if not where:
             if not wanted or r['file'] in wanted:
                 r['state'] = 'missing'
