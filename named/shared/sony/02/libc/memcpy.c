@@ -1,0 +1,70 @@
+/* newlib libc/machine/r5900/memcpy.S, identified by the identical SLES_501.82
+ * routine. Assembly wrapped in C for fm.py. */
+
+/* Copy a2 bytes from a1 to a0. Keep the original destination in t0.
+ * Only use the wide path when both pointers are quadword aligned. */
+__asm__(
+".text\n"
+".set noreorder\n"
+".globl memcpy\n"
+".ent memcpy\n"
+"memcpy:\n"
+"    move    $8, $4\n"
+"    sltiu   $2, $6, 32\n"
+"    bnez    $2, $Lbytes\n"
+"     move   $3, $8\n"
+"    or      $2, $5, $8\n"
+"    andi    $2, $2, 15\n"
+"    bnel    $2, $0, $Ltail\n"
+"     addiu  $6, $6, -1\n"
+
+    /* Copy pairs of quadwords, advancing a3 and a1 after each one. */
+"    move    $7, $8\n"
+"$Lpairs:\n"
+"    lq      $3, 0($5)\n"
+"    addiu   $6, $6, -32\n"
+"    addiu   $5, $5, 16\n"
+"    sltiu   $4, $6, 32\n"
+"    sq      $3, 0($7)\n"
+"    addiu   $7, $7, 16\n"
+"    lq      $2, 0($5)\n"
+"    addiu   $5, $5, 16\n"
+"    sq      $2, 0($7)\n"
+"    beqz    $4, $Lpairs\n"
+"     addiu  $7, $7, 16\n"
+
+    /* Up to three doublewords remain before the byte tail. */
+"    sltiu   $2, $6, 8\n"
+"    bnez    $2, $Lbytes\n"
+"     move   $3, $7\n"
+"$Ldoubles:\n"
+"    ld      $3, 0($5)\n"
+"    addiu   $6, $6, -8\n"
+"    addiu   $5, $5, 8\n"
+"    sltiu   $2, $6, 8\n"
+"    sd      $3, 0($7)\n"
+"    beqz    $2, $Ldoubles\n"
+"     addiu  $7, $7, 8\n"
+"    move    $3, $7\n"
+
+    /* v1 is the byte destination. The count stops at -1 after predecrement. */
+"$Lbytes:\n"
+"    addiu   $6, $6, -1\n"
+"$Ltail:\n"
+"    li      $2, -1\n"
+"    beq     $6, $2, $Ldone\n"
+"     move   $4, $2\n"
+"$Lcopy:\n"
+"    lbu     $2, 0($5)\n"
+"    addiu   $6, $6, -1\n"
+"    addiu   $5, $5, 1\n"
+"    sb      $2, 0($3)\n"
+"    nop\n"
+"    bne     $6, $4, $Lcopy\n"
+"     addiu  $3, $3, 1\n"
+"$Ldone:\n"
+"    jr      $31\n"
+"     move   $2, $8\n"
+".end memcpy\n"
+".set reorder\n"
+);

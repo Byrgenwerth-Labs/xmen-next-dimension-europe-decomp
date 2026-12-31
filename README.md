@@ -107,7 +107,7 @@ A function counts as matched when its length and every instruction are identical
 
 <!-- status:figures -->2,364 of 2,413 functions matched (97.97%), 985,212 of 988,616 bytes (99.66%).
 
-<!-- whole:figures -->With the libraries that the program contains: 2,364 of 3,511 functions (67.33%), 985,212 of 1,192,700 bytes (82.60%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/xmen-next-dimension-europe-decomp) shows these.
+<!-- whole:figures -->With the libraries that the program contains: 3,174 of 3,511 functions (90.40%), 1,114,804 of 1,192,700 bytes (93.47%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/xmen-next-dimension-europe-decomp) shows these.
 
 <!-- linked:figures -->Linked: 123 of 187 files, 305,316 of 988,616 bytes (30.88%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -120,6 +120,8 @@ The map and the first line of figures count the code of `src/`: 988,616 of the 1
 | What | Functions | Bytes | |
 |---|---|---|---|
 | Code without names in this release: in the American one minilzo, Sony's and the C library stand there |  | 211,284 | libraries |
+
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: those parts of Sony's libraries, of the C library (newlib) and of GCC's own functions that are solved in one of these projects and have exactly the same instructions here (`named/shared/`). Of its 931 functions 810 match (129,592 bytes), with everything they refer to; 121 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. newlib and GCC's library are other people's work under their own licences: `named/shared/newlib/COPYING.NEWLIB`, `named/shared/newlib/COPYING.GCC` and the heads of the files.
 
 The programs for the vector units, 15,136 bytes, are here: 2 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLES_508.98 vu` compares them with the original, and all are identical. The figures don't count them.
 

@@ -69,7 +69,10 @@ def rest():
         folder, name = r['file'].split('/')[1], os.path.splitext(r['file'].split('/', 1)[1])[0]
         library = folder not in ('kjsys', 'Libraries')
         out.append(('libraries/' * library + name, 'library' if library else 'game', r['file'], r, right))
+    seen = {int(r['address'], 16) for r in chart.table('named.csv')}
     for r in chart.table('left_out.csv') or chart.table('library_names.csv'):
+        if int(r['address'], 16) in seen:
+            continue
         what = r.get('what') or 'Sony, C library, minilzo'
         library = not OWN.match(what)
         what = re.sub(r"^the (game|studio)'s own: ", '', what)
